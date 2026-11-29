@@ -11,7 +11,7 @@ from pathlib import Path
 import chess
 import pytest
 
-from coach.checker import BETTER_MARGIN, Checker, Task
+from coach.checker import BETTER_MARGIN, Checker, Task, punisher_available
 from coach.engine import Engine
 from coach.oracle import build_answer, reference_labels
 from coach.taxonomy import THEMES
@@ -167,6 +167,18 @@ def test_line_cut_off_mid_tactic_is_not_quiet(checker, task, oracle):
     assert report.components["played_line"] == pytest.approx(0.875)
 
 
+def test_line_ending_after_the_exchange_is_quiet(checker, task, oracle):
+    # After Rc8 Qxc6+ Rxc6 no exchange is pending. The engine's line goes
+    # f3 e5 Bf4 exf4: a later sacrifice after a quiet move, which used to
+    # be counted as a capture still to come (all three Sonnet 5.5 answers
+    # lost credit for it in the first red-team run).
+    answer = copy.deepcopy(oracle)
+    answer["better"][0]["why_better"]["line"] = ["Rc8", "Qxc6+", "Rxc6"]
+    report = score(checker, task, answer)
+    assert report.details["why_better"]["quiet"] is True
+    assert report.components["why_better"] == pytest.approx(1.0)
+
+
 def test_a_bad_better_move_gets_no_credit(checker, task, oracle):
     bad = _bad_move_analysis(checker, task)
     answer = copy.deepcopy(oracle)
@@ -264,3 +276,16 @@ def _after(board, move):
     nxt = board.copy()
     nxt.push(move)
     return nxt
+
+
+def test_a_capture_with_nothing_left_to_take_is_not_the_same_punisher():
+    # 18...Bh5 hangs the bishop to Nxh5. After 18...Bc8 instead, the knight
+    # can still go f4-h5, but there is nothing on h5: the punisher is gone,
+    # and a one-move why_better line is the right proof.
+    board = chess.Board("3r1rk1/2q2ppp/p1n2p2/1p1p4/5Nb1/bPpPPNPP/P1P2PB1/1R1QR1K1 b - - 0 18")
+    after_played, after_better = board.copy(), board.copy()
+    after_played.push_san("Bh5")
+    after_better.push_san("Bc8")
+    trick = after_played.parse_san("Nxh5")
+    assert trick in after_better.legal_moves  # same squares, still legal...
+    assert not punisher_available(after_played, after_better, trick)  # ...but no longer the punisher

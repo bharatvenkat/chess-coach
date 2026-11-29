@@ -59,11 +59,15 @@ def game_pgn(task: Task) -> str:
     return str(game) + "\n"
 
 
+def task_name(moment_id: str) -> str:
+    uuid, ply = moment_id.split(":")
+    return f"explain-{uuid[:8]}-{ply}"
+
+
 def write_task(task: Task, answer_json: str, out: Path) -> Path:
     board = task.board()
     side = "White" if board.turn == chess.WHITE else "Black"
-    uuid, ply = task.id.split(":")
-    name = f"explain-{uuid[:8]}-{ply}"
+    name = task_name(task.id)
     dest = out / name
     if dest.exists():
         shutil.rmtree(dest)
@@ -134,6 +138,10 @@ def main() -> None:
             if report.total < 1.0:
                 weak = {k: v for k, v in report.components.items() if v < 1.0}
                 print(f"{moment_id}: dropped, oracle scores {report.total} {report.gate or weak}", file=sys.stderr)
+                # A task built earlier must not outlive a moment that no longer passes.
+                stale = args.out / task_name(moment_id)
+                if stale.is_dir():
+                    shutil.rmtree(stale)
                 dropped += 1
                 continue
             dest = write_task(task, answer, args.out)

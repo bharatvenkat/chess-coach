@@ -210,6 +210,10 @@ Rules:
   here, shown by a line), `wins_material`, `mate`, and `other` (prose
   only, not machine-checked).
 - Lines must end at a quiet position (no favorable capture left).
+  Checked by following the engine's line from the end position only
+  through forcing moves (captures, promotions, checks, replies to
+  check); a swing of 2+ pawns there means an exchange is pending. A
+  sacrifice the engine plays after a quiet move does not count.
 - `themes` is a list scored by overlap with the tagger, since themes are
   multi-label. It may sit on any line and describes the tactic in that
   line: the punishing line for a blunder, the better line for a missed win.

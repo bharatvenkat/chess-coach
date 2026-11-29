@@ -10,8 +10,8 @@ from __future__ import annotations
 import chess
 
 from coach import themes as themes_module
-from coach.checker import Checker, Task
-from coach.material import MATERIAL_SWING
+from coach.checker import Checker, Task, punisher_available
+from coach.material import MATERIAL_SWING, material
 from coach.mistakes import classify_mistake
 from coach.schema import MAX_LINE_PLIES, Answer, BetterMove, MoveAnalysis, WhyBetter
 
@@ -28,15 +28,33 @@ TAKEAWAYS = {
 }
 
 
-def engine_line(checker: Checker, board: chess.Board, forced: list[chess.Move], min_plies: int) -> list[chess.Move]:
+def engine_line(
+    checker: Checker,
+    board: chess.Board,
+    forced: list[chess.Move],
+    min_plies: int,
+    until=None,
+) -> list[chess.Move]:
     """`forced` moves, then the engine's best move each ply, stopping at the
-    first quiet position once `min_plies` have been played."""
+    first quiet position once `min_plies` have been played.
+
+    With `until`, the line also has to reach a position where `until`
+    holds (say, the win has been cashed in) before it may stop. If that
+    never happens within ORACLE_PLIES, the plain line is used instead."""
+    if until is not None:
+        moves = _engine_line(checker, board, forced, min_plies, until)
+        if until(_end(board, moves)):
+            return moves
+    return _engine_line(checker, board, forced, min_plies, None)
+
+
+def _engine_line(checker, board, forced, min_plies, until) -> list[chess.Move]:
     moves, current = [], board.copy()
     for move in forced:
         moves.append(move)
         current.push(move)
     while len(moves) < ORACLE_PLIES and not current.is_game_over():
-        if len(moves) >= min_plies and checker.quiet(current):
+        if len(moves) >= min_plies and (until is None or until(current)) and checker.quiet(current):
             break
         move = checker.line_at(current).pv[0]
         moves.append(move)
@@ -90,12 +108,20 @@ def build_answer(checker: Checker, task: Task) -> Answer:
     played_sans = _sans(board, played_moves)
 
     best = checker.line_at(board).pv[0]
-    better_moves = engine_line(checker, board, [best], min_plies=2)
+    cashed_in = None
+    if task.shape == "missed_win":
+        # A missed win is shown by the line that collects it, not one that
+        # stops at a quiet move before the material actually falls.
+        start = material(board, player)
+        cashed_in = lambda b: b.is_checkmate() or material(b, player) - start >= MATERIAL_SWING
+    better_moves = engine_line(checker, board, [best], min_plies=2, until=cashed_in)
     better_out = checker.outcome_of(board, _end(board, better_moves), player)
     better_sans = _sans(board, better_moves)
 
     after_best = board.copy()
     after_best.push(best)
+    after_played = board.copy()
+    after_played.push(played)
     trick = played_moves[1] if len(played_moves) > 1 else None
     if task.shape == "missed_win":
         kind = "mate" if better_out.mate == "player" else "wins_material"
@@ -105,7 +131,7 @@ def build_answer(checker: Checker, task: Task) -> Answer:
             kind=kind,
             text=f"{better_sans[0]} wins on the spot: after {' '.join(better_sans)} {_describe(better_out, side)}.",
         )
-    elif trick is not None and trick in after_best.legal_moves:
+    elif trick is not None and punisher_available(after_played, after_best, trick):
         why_moves = engine_line(checker, board, [best, trick], min_plies=3)
         why_out = checker.outcome_of(board, _end(board, why_moves), player)
         why_sans = _sans(board, why_moves)
