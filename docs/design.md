@@ -125,31 +125,36 @@ between 0 and 1, give partial credit, warm-start with supervised
 fine-tuning, and move up the difficulty knobs as a curriculum. Knobs: the
 analysis level, position complexity, and how many fields are required.
 
-## Answer schema (proposed, under discussion)
+## Answer schema
+
+Defined in code in `coach/schema.py`; `coach.schema.json_schema()` exports
+it. Everything is stated from the point of view of the player who made
+the mistake.
 
 ```json
 {
   "played": {
-    "move": "Nd4",
-    "line": ["Nd4", "Bxd4", "exd4", "Qb4+", "Kf1", "Qxb2"],
-    "outcome": {"type": "loses_material", "material": "P"},
-    "themes": ["fork"]
+    "move": "Nf6",
+    "line": ["Nf6", "Qxf7#"],
+    "outcome": {"material": -1, "mate": "opponent", "assessment": "losing"},
+    "themes": []
   },
   "better": [
     {
-      "move": "Be3",
-      "line": ["Be3", "O-O", "O-O"],
-      "outcome": {"type": "eval", "assessment": "equal"},
+      "move": "g6",
+      "line": ["g6", "Qf3", "Nf6"],
+      "outcome": {"material": 0, "mate": null, "assessment": "equal"},
+      "themes": [],
       "why_better": {
         "kind": "refutation_fails",
-        "line": ["Be3", "Qb4+", "c3"],
-        "outcome": {"type": "eval", "assessment": "white_better"},
-        "text": "After Be3 the check on b4 is met by c3 and b2 stays defended."
+        "line": ["g6", "Qxf7+", "Kxf7"],
+        "outcome": {"material": 8, "mate": null, "assessment": "winning"},
+        "text": "The pawn on g6 blocks the queen's path to f7."
       }
     }
   ],
   "other_candidates": [],
-  "mistake_type": "missed_opponent_threat",
+  "mistake_type": "missed_threat",
   "explanation": "Narrative for the student.",
   "takeaway": "One reusable lesson."
 }
@@ -158,19 +163,33 @@ analysis level, position complexity, and how many fields are required.
 Rules:
 
 - `played`, `better[]` and `other_candidates[]` share one sub-schema:
-  `move`, `line`, `outcome`. Every line starts with the move itself.
+  `move`, `line`, `outcome`, `themes`. Every line starts with the move
+  itself and has at most 12 plies.
+- Every `outcome` states all three of: net material change in pawns
+  (P=1, N=B=3, R=5, Q=9), who mates if anyone, and an assessment
+  (`losing`, `worse`, `equal`, `better`, `winning`). Stating all three
+  stops the model from picking whichever claim is easiest.
 - `better` holds 1 or 2 moves. Each carries its own `why_better`, because
-  different moves can be better for different reasons.
-- Lines end at a quiet position (no favorable capture left) and are capped
-  in length.
+  different moves can be better for different reasons. Its `kind` is an
+  extensible list: `refutation_fails` (the punishing idea does not work
+  here, shown by a line), `wins_material`, `mate`, and `other` (prose
+  only, not machine-checked).
+- Lines must end at a quiet position (no favorable capture left).
 - `themes` is a list scored by overlap with the tagger, since themes are
   multi-label. It may sit on any line and describes the tactic in that
   line: the punishing line for a blunder, the better line for a missed win.
-- Moves are SAN, parsed leniently (`0-0`, missing `+`).
-- Every move mentioned in `explanation` or `takeaway` must appear in one
-  of the structured lines.
+- Moves are SAN, parsed leniently: `0-0`, a missing or extra `+`/`#`,
+  `!?` marks and leading move numbers are forgiven. Illegal and ambiguous
+  moves are not.
+- Every move mentioned in `explanation`, `takeaway` or a `text` must
+  appear in one of the structured lines. Only tokens that can only be
+  moves are checked (piece moves, captures, promotions, castling). A bare
+  square like "e4" is not, since it cannot be told apart from talking
+  about the square.
 - Field order puts analysis before conclusions, since the model writes
   left to right.
-- Which fields are required depends on the difficulty level.
+- Unknown fields are rejected.
+- Which fields are required may later depend on the difficulty level.
 
-Open questions are tracked in the conversation, not here, until settled.
+The mistake-type list in `coach/taxonomy.py` is provisional until the
+domain expert has reviewed it.

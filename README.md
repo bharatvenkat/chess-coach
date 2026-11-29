@@ -47,9 +47,15 @@ uv sync
 scripts/install_stockfish.sh
 ```
 
-The last one downloads the pinned Stockfish 17.1 into `.tools/`. Every
+```bash
+scripts/install_tagger.sh
+```
+
+The Stockfish script downloads the pinned Stockfish 17.1 into `.tools/`. Every
 evaluation in the project uses that exact build with one thread, a fixed
-node budget and a cleared hash, so results are reproducible.
+node budget and a cleared hash, so results are reproducible. The tagger script fetches Lichess's puzzle
+theme tagger (AGPL-3.0) at a pinned commit, also into `.tools/`; it is
+never committed here.
 
 ## Mine moments from your games
 
