@@ -93,8 +93,8 @@ The engine still verifies *that* the better move is better. Verifying the
 
 To keep that path open now: claim kinds are an extensible list, the
 checker is a registry mapping each claim kind to its verification
-function, and the mining pipeline tags every moment tactical or
-positional and keeps both.
+function, and the mining pipeline tags every moment tactical or other
+(positional play, endgame technique, allowed perpetuals) and keeps both.
 
 **Verifying a line: prover and defender.** A line only proves something
 if the side it is being proved against plays well. Each line has a prover

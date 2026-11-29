@@ -8,7 +8,7 @@ Every chess fact in an answer is checked by a program (legality, lines,
 outcomes, themes). Only clarity and teaching quality go to an LLM judge, and
 only at evaluation time.
 
-Status: scaffolding and design. See [docs/design.md](docs/design.md).
+Status: mining pipeline works; first task not built yet. See [docs/design.md](docs/design.md).
 
 ## Layout
 
@@ -38,6 +38,34 @@ Requires Docker and [uv](https://docs.astral.sh/uv/).
 ```bash
 uv tool install harbor==0.27.0
 ```
+
+```bash
+uv sync
+```
+
+```bash
+scripts/install_stockfish.sh
+```
+
+The last one downloads the pinned Stockfish 17.1 into `.tools/`. Every
+evaluation in the project uses that exact build with one thread, a fixed
+node budget and a cleared hash, so results are reproducible.
+
+## Mine moments from your games
+
+```bash
+uv run python -m coach.chesscom USERNAME --months 12 --out data/chesscom/games.json
+```
+
+```bash
+uv run python -m coach.mine --games data/chesscom/games.json --owner USERNAME --out data/mined
+```
+
+This writes `data/mined/games.jsonl` (every game with a quick eval of every
+position) and `data/mined/moments.jsonl` (every move that lost at least 20
+points of win probability, tagged tactical or other). About 25 minutes for
+600 rapid games on 4 cores. The run can be interrupted and resumed.
+`data/` is gitignored.
 
 ## Validate a task
 

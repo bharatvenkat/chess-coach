@@ -5,3 +5,7 @@ __pycache__/
 .env
 checkpoints/
 wandb/
+
+# Local data and tools (games contain other players' usernames)
+data/
+.tools/
