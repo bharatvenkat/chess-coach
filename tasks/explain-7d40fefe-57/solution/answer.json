@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Re5",
+    "line": [
+      "Re5",
+      "Bc4+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxe1+",
+      "line": [
+        "Qxe1+",
+        "Kh2",
+        "Qxf2",
+        "Bc4+",
+        "Rxc4",
+        "Qxc4+"
+      ],
+      "outcome": {
+        "material": 4,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "hangingPiece"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qxe1+ wins on the spot: after Qxe1+ Kh2 Qxf2 Bc4+ Rxc4 Qxc4+ Black is up 4 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Re5 was the mistake. After Re5 Bc4+ material is level and Black is losing. Qxe1+ was better: after Qxe1+ Kh2 Qxf2 Bc4+ Rxc4 Qxc4+ Black is up 4 points of material and better. Qxe1+ wins on the spot: after Qxe1+ Kh2 Qxf2 Bc4+ Rxc4 Qxc4+ Black is up 4 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

@@ -1,0 +1,45 @@
+{
+  "played": {
+    "move": "Bd6",
+    "line": [
+      "Bd6",
+      "Ne6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "e3",
+      "line": [
+        "e3",
+        "Kf1",
+        "Rf7+",
+        "Ke2",
+        "Rxf8"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "e3 wins on the spot: after e3 Kf1 Rf7+ Ke2 Rxf8 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Bd6 was the mistake. After Bd6 Ne6 material is level and Black is worse. e3 was better: after e3 Kf1 Rf7+ Ke2 Rxf8 Black is up 3 points of material and better. e3 wins on the spot: after e3 Kf1 Rf7+ Ke2 Rxf8 Black is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

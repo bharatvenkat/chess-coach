@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Qf6",
+    "line": [
+      "Qf6",
+      "Qxf6",
+      "Rd2+",
+      "Kg3",
+      "gxf6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "e5",
+      "line": [
+        "e5",
+        "b5",
+        "Rd3",
+        "Qe1",
+        "Qxe1",
+        "Rfxe1",
+        "Rd2+",
+        "Kg1",
+        "Rxb2"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "e5 wins on the spot: after e5 b5 Rd3 Qe1 Qxe1 Rfxe1 Rd2+ Kg1 Rxb2 Black is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Qf6 was the mistake. After Qf6 Qxf6 Rd2+ Kg3 gxf6 material is level and Black is better. e5 was better: after e5 b5 Rd3 Qe1 Qxe1 Rfxe1 Rd2+ Kg1 Rxb2 Black is up 3 points of material and winning. e5 wins on the spot: after e5 b5 Rd3 Qe1 Qxe1 Rfxe1 Rd2+ Kg1 Rxb2 Black is up 3 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

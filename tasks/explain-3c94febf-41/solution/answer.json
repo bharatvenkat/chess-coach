@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Rab8",
+    "line": [
+      "Rab8",
+      "a4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qa3+",
+      "line": [
+        "Qa3+",
+        "Kb1",
+        "Rab8+",
+        "Qb3",
+        "c4",
+        "Rf2",
+        "cxb3"
+      ],
+      "outcome": {
+        "material": 9,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "pin"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qa3+ wins on the spot: after Qa3+ Kb1 Rab8+ Qb3 c4 Rf2 cxb3 Black is up 9 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rab8 was the mistake. After Rab8 a4 material is level and Black is equal. Qa3+ was better: after Qa3+ Kb1 Rab8+ Qb3 c4 Rf2 cxb3 Black is up 9 points of material and winning. Qa3+ wins on the spot: after Qa3+ Kb1 Rab8+ Qb3 c4 Rf2 cxb3 Black is up 9 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

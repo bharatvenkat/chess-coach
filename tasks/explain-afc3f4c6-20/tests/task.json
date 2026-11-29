@@ -1,0 +1,30 @@
+{
+  "id": "afc3f4c6-49b1-11f1-9a81-b5f15401000f:20",
+  "start_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "history": [
+    "e2e4",
+    "c7c5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "e7e6",
+    "c2c3",
+    "g8f6",
+    "e4e5",
+    "f6g4",
+    "d2d4",
+    "c5d4",
+    "c3d4",
+    "f8b4",
+    "c1d2",
+    "b4d2",
+    "b1d2",
+    "d8b6",
+    "e1g1",
+    "c6d4"
+  ],
+  "played": "Nxd4",
+  "shape": "blunder",
+  "mistake_type": "miscalculated_capture",
+  "player_rating": 1620
+}

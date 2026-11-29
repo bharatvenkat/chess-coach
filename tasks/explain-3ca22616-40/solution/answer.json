@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Kg2",
+    "line": [
+      "Kg2",
+      "Qh3+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kg1",
+      "line": [
+        "Kg1",
+        "Nc4",
+        "dxc6+"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kg1",
+          "Qh3",
+          "dxc6+"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Kg1 the same idea Qh3 no longer works: after Kg1 Qh3 dxc6+ White is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kg2 was the mistake. After Kg2 Qh3+ material is level and White is losing. Kg1 was better: after Kg1 Nc4 dxc6+ White is up 3 points of material and winning. After Kg1 the same idea Qh3 no longer works: after Kg1 Qh3 dxc6+ White is up 3 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

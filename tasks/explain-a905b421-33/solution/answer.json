@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Rc7",
+    "line": [
+      "Rc7",
+      "b4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "f5",
+      "line": [
+        "f5",
+        "a5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "f5",
+          "b4",
+          "Bxd4",
+          "Bxd4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After f5 the same idea b4 no longer works: after f5 b4 Bxd4 Bxd4 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rc7 was the mistake. After Rc7 b4 material is level and Black is worse. f5 was better: after f5 a5 material is level and Black is equal. After f5 the same idea b4 no longer works: after f5 b4 Bxd4 Bxd4 material is level and Black is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

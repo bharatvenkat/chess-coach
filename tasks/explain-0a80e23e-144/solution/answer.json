@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Re1",
+    "line": [
+      "Re1",
+      "a2"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ra2",
+      "line": [
+        "Ra2",
+        "Kc4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ra2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Ra2 the move that punished Re1 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Re1 was the mistake. After Re1 a2 material is level and White is losing. Ra2 was better: after Ra2 Kc4 material is level and White is equal. After Ra2 the move that punished Re1 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

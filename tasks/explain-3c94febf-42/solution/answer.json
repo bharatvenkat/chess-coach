@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qxe6+",
+    "line": [
+      "Qxe6+",
+      "Kf8"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "a4",
+      "line": [
+        "a4",
+        "Kg7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "a4",
+          "Kf8",
+          "Rd1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After a4 the same idea Kf8 no longer works: after a4 Kf8 Rd1 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Qxe6+ was the mistake. After Qxe6+ Kf8 White is up 1 points of material and losing. a4 was better: after a4 Kg7 material is level and White is equal. After a4 the same idea Kf8 no longer works: after a4 Kf8 Rd1 material is level and White is equal.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

@@ -1,0 +1,51 @@
+{
+  "played": {
+    "move": "O-O-O",
+    "line": [
+      "O-O-O",
+      "Bxf3"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxh2",
+      "line": [
+        "Rxh2",
+        "Bxf3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxh2",
+          "Bxf3",
+          "Bxf3",
+          "Bxh2",
+          "Bxa8",
+          "Rxa8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Rxh2 the same idea Bxf3 no longer works: after Rxh2 Bxf3 Bxf3 Bxh2 Bxa8 Rxa8 material is level and White is worse."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "O-O-O was the mistake. After O-O-O Bxf3 White is down 3 points of material and losing. Rxh2 was better: after Rxh2 Bxf3 material is level and White is worse. After Rxh2 the same idea Bxf3 no longer works: after Rxh2 Bxf3 Bxf3 Bxh2 Bxa8 Rxa8 material is level and White is worse.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

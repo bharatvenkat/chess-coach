@@ -1,0 +1,41 @@
+{
+  "played": {
+    "move": "Be7",
+    "line": [
+      "Be7",
+      "f4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Be5",
+      "line": [
+        "Be5",
+        "hxg5",
+        "Bxa1"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Be5 wins on the spot: after Be5 hxg5 Bxa1 Black is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Be7 was the mistake. After Be7 f4 material is level and Black is equal. Be5 was better: after Be5 hxg5 Bxa1 Black is up 2 points of material and better. Be5 wins on the spot: after Be5 hxg5 Bxa1 Black is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

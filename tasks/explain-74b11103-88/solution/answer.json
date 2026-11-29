@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "g3",
+    "line": [
+      "g3",
+      "Qxg3+"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "g4",
+      "line": [
+        "g4",
+        "Bxf2+",
+        "Kxf2"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "g4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After g4 the move that punished g3 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "g3 was the mistake. After g3 Qxg3+ White is down 1 points of material and losing. g4 was better: after g4 Bxf2+ Kxf2 White is up 2 points of material and better. After g4 the move that punished g3 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

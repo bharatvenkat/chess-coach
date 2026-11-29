@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Nb5",
+    "line": [
+      "Nb5",
+      "Nxf3+",
+      "gxf3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Be2",
+      "line": [
+        "Be2",
+        "h5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Be2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Be2 the move that punished Nb5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Nb5 was the mistake. After Nb5 Nxf3+ gxf3 material is level and White is worse. Be2 was better: after Be2 h5 material is level and White is worse. After Be2 the move that punished Nb5 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

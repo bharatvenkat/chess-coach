@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "d4",
+    "line": [
+      "d4",
+      "fxe5"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ng4",
+      "line": [
+        "Ng4",
+        "Bxf4+"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ng4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Ng4 the move that punished d4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "d4 was the mistake. After d4 fxe5 White is down 3 points of material and equal. Ng4 was better: after Ng4 Bxf4+ White is down 1 points of material and better. After Ng4 the move that punished d4 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

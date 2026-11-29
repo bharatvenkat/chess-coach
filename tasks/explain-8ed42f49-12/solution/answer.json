@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Be3",
+    "line": [
+      "Be3",
+      "d5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "O-O",
+      "line": [
+        "O-O",
+        "d5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "O-O",
+          "d5",
+          "Ba2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After O-O the same idea d5 no longer works: after O-O d5 Ba2 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Be3 was the mistake. After Be3 d5 material is level and White is worse. O-O was better: after O-O d5 material is level and White is equal. After O-O the same idea d5 no longer works: after O-O d5 Ba2 material is level and White is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

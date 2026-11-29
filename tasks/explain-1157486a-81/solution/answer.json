@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Ra4+",
+    "line": [
+      "Ra4+",
+      "Ke5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "h4",
+      "line": [
+        "h4",
+        "Kc5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "h4",
+          "Ke5",
+          "h3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After h4 the same idea Ke5 no longer works: after h4 Ke5 h3 material is level and Black is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Ra4+ was the mistake. After Ra4+ Ke5 material is level and Black is equal. h4 was better: after h4 Kc5 material is level and Black is better. After h4 the same idea Ke5 no longer works: after h4 Ke5 h3 material is level and Black is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

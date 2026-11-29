@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Rc7",
+    "line": [
+      "Rc7",
+      "Nd5+",
+      "Ke5",
+      "Nxc7"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Ke5",
+      "line": [
+        "Ke5",
+        "Rh8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ke5",
+          "Nd5",
+          "Kxd5"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Ke5 the same idea Nd5 no longer works: after Ke5 Nd5 Kxd5 Black is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rc7 was the mistake. After Rc7 Nd5+ Ke5 Nxc7 Black is down 5 points of material and losing. Ke5 was better: after Ke5 Rh8 material is level and Black is equal. After Ke5 the same idea Nd5 no longer works: after Ke5 Nd5 Kxd5 Black is up 3 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

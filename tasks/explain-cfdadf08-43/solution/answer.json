@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qh4",
+    "line": [
+      "Qh4",
+      "gxh3"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxe2",
+      "line": [
+        "Qxe2",
+        "gxh3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qxe2",
+          "gxh3",
+          "Qb5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qxe2 the same idea gxh3 no longer works: after Qxe2 gxh3 Qb5 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qh4 was the mistake. After Qh4 gxh3 Black is down 3 points of material and worse. Qxe2 was better: after Qxe2 gxh3 material is level and Black is equal. After Qxe2 the same idea gxh3 no longer works: after Qxe2 gxh3 Qb5 material is level and Black is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

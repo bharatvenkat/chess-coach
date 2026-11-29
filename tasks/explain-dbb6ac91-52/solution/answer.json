@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Nh3",
+    "line": [
+      "Nh3",
+      "Qf3+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "dxe5",
+      "line": [
+        "dxe5",
+        "Qe7"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "dxe5"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After dxe5 the move that punished Nh3 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nh3 was the mistake. After Nh3 Qf3+ material is level and White is worse. dxe5 was better: after dxe5 Qe7 White is up 1 points of material and equal. After dxe5 the move that punished Nh3 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

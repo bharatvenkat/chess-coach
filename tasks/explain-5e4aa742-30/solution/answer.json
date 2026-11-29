@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Qd2",
+    "line": [
+      "Qd2",
+      "Bxc4"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bd3",
+      "line": [
+        "Bd3",
+        "Qd5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bd3",
+          "Bxc4",
+          "Bxc4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bd3 the same idea Bxc4 no longer works: after Bd3 Bxc4 Bxc4 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qd2 was the mistake. After Qd2 Bxc4 White is down 3 points of material and worse. Bd3 was better: after Bd3 Qd5 material is level and White is equal. After Bd3 the same idea Bxc4 no longer works: after Bd3 Bxc4 Bxc4 material is level and White is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

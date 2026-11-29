@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rxb5",
+    "line": [
+      "Rxb5",
+      "Rxb5+"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Kf4",
+      "line": [
+        "Kf4",
+        "Bd3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kf4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Kf4 the move that punished Rxb5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxb5 was the mistake. After Rxb5 Rxb5+ White is down 2 points of material and worse. Kf4 was better: after Kf4 Bd3 material is level and White is equal. After Kf4 the move that punished Rxb5 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

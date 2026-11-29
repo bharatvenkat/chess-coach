@@ -1,0 +1,54 @@
+{
+  "played": {
+    "move": "Rc2",
+    "line": [
+      "Rc2",
+      "Ne7",
+      "Rxd2",
+      "Nxf5"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nd5",
+      "line": [
+        "Nd5",
+        "Rxb2",
+        "Nxb6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nd5",
+          "Ne7",
+          "Nxe7+",
+          "Kh8",
+          "Bxg7+",
+          "Kxg7"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Nd5 the same idea Ne7 no longer works: after Nd5 Ne7 Nxe7+ Kh8 Bxg7+ Kxg7 White is up 1 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rc2 was the mistake. After Rc2 Ne7 Rxd2 Nxf5 White is down 4 points of material and worse. Nd5 was better: after Nd5 Rxb2 Nxb6 material is level and White is better. After Nd5 the same idea Ne7 no longer works: after Nd5 Ne7 Nxe7+ Kh8 Bxg7+ Kxg7 White is up 1 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

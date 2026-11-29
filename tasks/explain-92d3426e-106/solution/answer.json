@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Ke3",
+    "line": [
+      "Ke3",
+      "Qf3+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kxe4",
+      "line": [
+        "Kxe4",
+        "Re8+"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kxe4",
+          "Qf3+",
+          "Kxf3"
+        ],
+        "outcome": {
+          "material": 12,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Kxe4 the same idea Qf3+ no longer works: after Kxe4 Qf3+ Kxf3 White is up 12 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Ke3 was the mistake. After Ke3 Qf3+ material is level and White is losing. Kxe4 was better: after Kxe4 Re8+ White is up 3 points of material and equal. After Kxe4 the same idea Qf3+ no longer works: after Kxe4 Qf3+ Kxf3 White is up 12 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

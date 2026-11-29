@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Nb3",
+    "line": [
+      "Nb3",
+      "Bb5+",
+      "Kf8",
+      "Qxb3"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "discoveredAttack"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bc5",
+      "line": [
+        "Bc5",
+        "Qg3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bc5",
+          "Bb5+",
+          "Kf8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Bc5 the same idea Bb5+ no longer works: after Bc5 Bb5+ Kf8 material is level and Black is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nb3 was the mistake. After Nb3 Bb5+ Kf8 Qxb3 Black is down 3 points of material and worse. Bc5 was better: after Bc5 Qg3 material is level and Black is better. After Bc5 the same idea Bb5+ no longer works: after Bc5 Bb5+ Kf8 material is level and Black is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,57 @@
+{
+  "played": {
+    "move": "g4",
+    "line": [
+      "g4",
+      "Nxe3+"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rc8",
+      "line": [
+        "Rc8",
+        "Nxe3+",
+        "Kf2",
+        "Nd1+",
+        "Ke2",
+        "Rxa7",
+        "Kxd1"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rc8",
+          "Nxe3+",
+          "Kf2",
+          "Nd1+",
+          "Ke2",
+          "Rxa7",
+          "Kxd1"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rc8 the same idea Nxe3+ no longer works: after Rc8 Nxe3+ Kf2 Nd1+ Ke2 Rxa7 Kxd1 White is up 1 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "g4 was the mistake. After g4 Nxe3+ White is down 1 points of material and worse. Rc8 was better: after Rc8 Nxe3+ Kf2 Nd1+ Ke2 Rxa7 Kxd1 White is up 1 points of material and equal. After Rc8 the same idea Nxe3+ no longer works: after Rc8 Nxe3+ Kf2 Nd1+ Ke2 Rxa7 Kxd1 White is up 1 points of material and equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

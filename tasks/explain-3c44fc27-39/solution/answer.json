@@ -1,0 +1,41 @@
+{
+  "played": {
+    "move": "Bd3",
+    "line": [
+      "Bd3",
+      "e7",
+      "Nxe1"
+    ],
+    "outcome": {
+      "material": 5,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxe1",
+      "line": [
+        "Nxe1",
+        "hxg6"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nxe1 wins on the spot: after Nxe1 hxg6 Black is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Bd3 was the mistake. After Bd3 e7 Nxe1 Black is up 5 points of material and equal. Nxe1 was better: after Nxe1 hxg6 Black is up 2 points of material and better. Nxe1 wins on the spot: after Nxe1 hxg6 Black is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

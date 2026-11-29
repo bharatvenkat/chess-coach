@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rh1+",
+    "line": [
+      "Rh1+",
+      "Kg2",
+      "Rxg3+",
+      "Kxg3"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rg1",
+      "line": [
+        "Rg1",
+        "Kh2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rg1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rg1 the move that punished Rh1+ is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rh1+ was the mistake. After Rh1+ Kg2 Rxg3+ Kxg3 Black is down 4 points of material and equal. Rg1 was better: after Rg1 Kh2 material is level and Black is better. After Rg1 the move that punished Rh1+ is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Qxd6",
+    "line": [
+      "Qxd6",
+      "exd6",
+      "c8=Q+",
+      "Rxc8",
+      "Rxc8+"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "c8=R+",
+      "line": [
+        "c8=R+",
+        "Rxc8",
+        "Rxc8+"
+      ],
+      "outcome": {
+        "material": 4,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "c8=R+"
+        ],
+        "outcome": {
+          "material": 4,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After c8=R+ the move that punished Qxd6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Qxd6 was the mistake. After Qxd6 exd6 c8=Q+ Rxc8 Rxc8+ White is down 2 points of material and better. c8=R+ was better: after c8=R+ Rxc8 Rxc8+ White is up 4 points of material and winning. After c8=R+ the move that punished Qxd6 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

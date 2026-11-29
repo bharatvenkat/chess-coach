@@ -1,0 +1,51 @@
+{
+  "played": {
+    "move": "Be7",
+    "line": [
+      "Be7",
+      "Ne5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "a6",
+      "line": [
+        "a6",
+        "Bxd7+",
+        "Qxd7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "a6",
+          "Ne5",
+          "Bb4+",
+          "Ke2",
+          "axb5"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After a6 the same idea Ne5 no longer works: after a6 Ne5 Bb4+ Ke2 axb5 Black is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Be7 was the mistake. After Be7 Ne5 material is level and Black is worse. a6 was better: after a6 Bxd7+ Qxd7 material is level and Black is equal. After a6 the same idea Ne5 no longer works: after a6 Ne5 Bb4+ Ke2 axb5 Black is up 3 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

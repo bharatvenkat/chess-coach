@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Nxd4",
+    "line": [
+      "Nxd4",
+      "Qxd4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bd3",
+      "line": [
+        "Bd3",
+        "Nxf3+",
+        "Nxf3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bd3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bd3 the move that punished Nxd4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Nxd4 was the mistake. After Nxd4 Qxd4 material is level and White is worse. Bd3 was better: after Bd3 Nxf3+ Nxf3 material is level and White is equal. After Bd3 the move that punished Nxd4 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "exd6",
+    "line": [
+      "exd6",
+      "Qxf6+"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rxd6",
+      "line": [
+        "Rxd6",
+        "Qxe5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxd6"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rxd6 the move that punished exd6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "exd6 was the mistake. After exd6 Qxf6+ Black is down 4 points of material and losing. Rxd6 was better: after Rxd6 Qxe5 material is level and Black is equal. After Rxd6 the move that punished exd6 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

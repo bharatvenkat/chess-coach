@@ -1,0 +1,54 @@
+{
+  "played": {
+    "move": "cxd4",
+    "line": [
+      "cxd4",
+      "Nxc6",
+      "bxc6",
+      "Bxc6+",
+      "Bd7",
+      "Bxa8"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rc8",
+      "line": [
+        "Rc8",
+        "O-O"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rc8",
+          "Nxc6",
+          "bxc6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rc8 the same idea Nxc6 no longer works: after Rc8 Nxc6 bxc6 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "cxd4 was the mistake. After cxd4 Nxc6 bxc6 Bxc6+ Bd7 Bxa8 Black is down 5 points of material and worse. Rc8 was better: after Rc8 O-O material is level and Black is equal. After Rc8 the same idea Nxc6 no longer works: after Rc8 Nxc6 bxc6 material is level and Black is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

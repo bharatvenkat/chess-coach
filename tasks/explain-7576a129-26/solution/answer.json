@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "h3",
+    "line": [
+      "h3",
+      "Qe4+",
+      "Kf2",
+      "Qxh1"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nd2",
+      "line": [
+        "Nd2",
+        "a5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nd2",
+          "Qe4+",
+          "Nxe4",
+          "dxe4"
+        ],
+        "outcome": {
+          "material": 6,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Nd2 the same idea Qe4+ no longer works: after Nd2 Qe4+ Nxe4 dxe4 White is up 6 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "h3 was the mistake. After h3 Qe4+ Kf2 Qxh1 White is down 5 points of material and worse. Nd2 was better: after Nd2 a5 material is level and White is equal. After Nd2 the same idea Qe4+ no longer works: after Nd2 Qe4+ Nxe4 dxe4 White is up 6 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

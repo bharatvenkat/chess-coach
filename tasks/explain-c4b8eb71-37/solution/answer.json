@@ -1,0 +1,44 @@
+{
+  "played": {
+    "move": "Qxf7",
+    "line": [
+      "Qxf7",
+      "Qxd6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kh8",
+      "line": [
+        "Kh8",
+        "Bxe8",
+        "Bxc7",
+        "Bxc6"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [
+        "trappedPiece"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Kh8 wins on the spot: after Kh8 Bxe8 Bxc7 Bxc6 Black is up 3 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Qxf7 was the mistake. After Qxf7 Qxd6 material is level and Black is losing. Kh8 was better: after Kh8 Bxe8 Bxc7 Bxc6 Black is up 3 points of material and equal. Kh8 wins on the spot: after Kh8 Bxe8 Bxc7 Bxc6 Black is up 3 points of material and equal.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

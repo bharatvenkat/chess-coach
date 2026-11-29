@@ -1,0 +1,42 @@
+{
+  "played": {
+    "move": "Qxa4",
+    "line": [
+      "Qxa4",
+      "Ra1"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxe1+",
+      "line": [
+        "Qxe1+",
+        "Kh2"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "hangingPiece"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qxe1+ wins on the spot: after Qxe1+ Kh2 Black is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Qxa4 was the mistake. After Qxa4 Ra1 Black is up 1 points of material and equal. Qxe1+ was better: after Qxe1+ Kh2 Black is up 5 points of material and winning. Qxe1+ wins on the spot: after Qxe1+ Kh2 Black is up 5 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

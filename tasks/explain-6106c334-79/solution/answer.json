@@ -1,0 +1,51 @@
+{
+  "played": {
+    "move": "Rxf2+",
+    "line": [
+      "Rxf2+",
+      "Kxf2"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Raf8",
+      "line": [
+        "Raf8",
+        "Nxd5",
+        "Rxf2+",
+        "Kh3",
+        "Kxg7"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Raf8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Raf8 the move that punished Rxf2+ is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxf2+ was the mistake. After Rxf2+ Kxf2 Black is down 4 points of material and losing. Raf8 was better: after Raf8 Nxd5 Rxf2+ Kh3 Kxg7 Black is up 3 points of material and equal. After Raf8 the move that punished Rxf2+ is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

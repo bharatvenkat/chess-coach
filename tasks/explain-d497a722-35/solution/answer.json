@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Bh5",
+    "line": [
+      "Bh5",
+      "Nxh5"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bc8",
+      "line": [
+        "Bc8",
+        "Nd4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bc8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bc8 the move that punished Bh5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Bh5 was the mistake. After Bh5 Nxh5 Black is down 3 points of material and worse. Bc8 was better: after Bc8 Nd4 material is level and Black is equal. After Bc8 the move that punished Bh5 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

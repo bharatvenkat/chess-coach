@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Kf5",
+    "line": [
+      "Kf5",
+      "Ke3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kd4",
+      "line": [
+        "Kd4",
+        "g6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kd4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Kd4 the move that punished Kf5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Kf5 was the mistake. After Kf5 Ke3 material is level and Black is losing. Kd4 was better: after Kd4 g6 material is level and Black is better. After Kd4 the move that punished Kf5 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

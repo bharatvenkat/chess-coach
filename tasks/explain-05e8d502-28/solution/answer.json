@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Bf1",
+    "line": [
+      "Bf1",
+      "Qxd4"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Na4",
+      "line": [
+        "Na4",
+        "Qa5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Na4",
+          "Qxd4",
+          "c3",
+          "Bxc3",
+          "Bxc3"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Na4 the same idea Qxd4 no longer works: after Na4 Qxd4 c3 Bxc3 Bxc3 White is up 1 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Bf1 was the mistake. After Bf1 Qxd4 White is down 1 points of material and worse. Na4 was better: after Na4 Qa5 material is level and White is equal. After Na4 the same idea Qxd4 no longer works: after Na4 Qxd4 c3 Bxc3 Bxc3 White is up 1 points of material and better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

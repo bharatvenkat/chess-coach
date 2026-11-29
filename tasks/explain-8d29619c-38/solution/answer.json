@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rd1",
+    "line": [
+      "Rd1",
+      "Nxc3"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Be1",
+      "line": [
+        "Be1",
+        "Nd6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Be1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Be1 the move that punished Rd1 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Rd1 was the mistake. After Rd1 Nxc3 White is down 3 points of material and worse. Be1 was better: after Be1 Nd6 material is level and White is better. After Be1 the move that punished Rd1 is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

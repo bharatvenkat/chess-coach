@@ -1,0 +1,58 @@
+{
+  "played": {
+    "move": "Nf4",
+    "line": [
+      "Nf4",
+      "Nf6+",
+      "Kh8",
+      "Qxh6+",
+      "gxh6",
+      "Nxd5+",
+      "f6",
+      "Nxf4"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "discoveredAttack",
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "f5",
+      "line": [
+        "f5",
+        "Nf6+",
+        "gxf6"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "f5",
+          "Nf6+",
+          "gxf6"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After f5 the same idea Nf6+ no longer works: after f5 Nf6+ gxf6 Black is up 3 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nf4 was the mistake. After Nf4 Nf6+ Kh8 Qxh6+ gxh6 Nxd5+ f6 Nxf4 Black is down 4 points of material and worse. f5 was better: after f5 Nf6+ gxf6 Black is up 3 points of material and equal. After f5 the same idea Nf6+ no longer works: after f5 Nf6+ gxf6 Black is up 3 points of material and equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

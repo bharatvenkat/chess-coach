@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Rb8",
+    "line": [
+      "Rb8",
+      "Nxg6",
+      "fxg6",
+      "Bxb8"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "discoveredAttack"
+    ]
+  },
+  "better": [
+    {
+      "move": "a3",
+      "line": [
+        "a3",
+        "Rfb1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "a3",
+          "Nxg6",
+          "fxg6"
+        ],
+        "outcome": {
+          "material": 2,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After a3 the same idea Nxg6 no longer works: after a3 Nxg6 fxg6 Black is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rb8 was the mistake. After Rb8 Nxg6 fxg6 Bxb8 Black is down 3 points of material and worse. a3 was better: after a3 Rfb1 material is level and Black is equal. After a3 the same idea Nxg6 no longer works: after a3 Nxg6 fxg6 Black is up 2 points of material and better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

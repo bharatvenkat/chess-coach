@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "fxe4",
+    "line": [
+      "fxe4",
+      "Qxa1+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kh2",
+      "line": [
+        "Kh2",
+        "Qc2",
+        "Nxh5",
+        "Qxg2+",
+        "Kxg2"
+      ],
+      "outcome": {
+        "material": 11,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Kh2 wins on the spot: after Kh2 Qc2 Nxh5 Qxg2+ Kxg2 White is up 11 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "fxe4 was the mistake. After fxe4 Qxa1+ material is level and White is worse. Kh2 was better: after Kh2 Qc2 Nxh5 Qxg2+ Kxg2 White is up 11 points of material and winning. Kh2 wins on the spot: after Kh2 Qc2 Nxh5 Qxg2+ Kxg2 White is up 11 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

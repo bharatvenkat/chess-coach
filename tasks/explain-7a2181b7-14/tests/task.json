@@ -1,0 +1,24 @@
+{
+  "id": "7a2181b7-83ed-11f1-958f-35f4f601000f:14",
+  "start_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "history": [
+    "d2d4",
+    "d7d5",
+    "b1c3",
+    "g8f6",
+    "c1f4",
+    "c8f5",
+    "d1d2",
+    "e7e6",
+    "f2f3",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "a2a3",
+    "d8b6"
+  ],
+  "played": "b3",
+  "shape": "blunder",
+  "mistake_type": "missed_threat",
+  "player_rating": 1657
+}

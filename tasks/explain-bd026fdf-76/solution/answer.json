@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "Ne4",
+    "line": [
+      "Ne4",
+      "Rb2"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bc4+",
+      "line": [
+        "Bc4+",
+        "Kf8",
+        "Bxb3"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Bc4+ wins on the spot: after Bc4+ Kf8 Bxb3 White is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Ne4 was the mistake. After Ne4 Rb2 material is level and White is better. Bc4+ was better: after Bc4+ Kf8 Bxb3 White is up 5 points of material and winning. Bc4+ wins on the spot: after Bc4+ Kf8 Bxb3 White is up 5 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

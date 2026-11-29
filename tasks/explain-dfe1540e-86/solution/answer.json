@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kf1",
+    "line": [
+      "Kf1",
+      "Qh4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ke2",
+      "line": [
+        "Ke2",
+        "Bd7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ke2",
+          "Qh4",
+          "Bxe8"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Ke2 the same idea Qh4 no longer works: after Ke2 Qh4 Bxe8 White is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kf1 was the mistake. After Kf1 Qh4 material is level and White is worse. Ke2 was better: after Ke2 Bd7 material is level and White is better. After Ke2 the same idea Qh4 no longer works: after Ke2 Qh4 Bxe8 White is up 3 points of material and better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "e5",
+    "line": [
+      "e5",
+      "cxd5"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bg6",
+      "line": [
+        "Bg6",
+        "cxd5"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bg6",
+          "cxd5",
+          "exd5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bg6 the same idea cxd5 no longer works: after Bg6 cxd5 exd5 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "e5 was the mistake. After e5 cxd5 Black is down 1 points of material and worse. Bg6 was better: after Bg6 cxd5 Black is down 1 points of material and equal. After Bg6 the same idea cxd5 no longer works: after Bg6 cxd5 exd5 material is level and Black is equal.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "a5",
+    "line": [
+      "a5",
+      "Qg8#"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": "opponent",
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ne7",
+      "line": [
+        "Ne7",
+        "Qf2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ne7",
+          "Qg8+",
+          "Nxg8"
+        ],
+        "outcome": {
+          "material": 9,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Ne7 the same idea Qg8+ no longer works: after Ne7 Qg8+ Nxg8 Black is up 9 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "a5 was the mistake. After a5 Qg8# Black is checkmated. Ne7 was better: after Ne7 Qf2 material is level and Black is equal. After Ne7 the same idea Qg8+ no longer works: after Ne7 Qg8+ Nxg8 Black is up 9 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rb1",
+    "line": [
+      "Rb1",
+      "O-O"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "b3",
+      "line": [
+        "b3",
+        "a5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "b3",
+          "O-O",
+          "bxc4"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After b3 the same idea O-O no longer works: after b3 O-O bxc4 White is up 1 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rb1 was the mistake. After Rb1 O-O material is level and White is equal. b3 was better: after b3 a5 material is level and White is better. After b3 the same idea O-O no longer works: after b3 O-O bxc4 White is up 1 points of material and better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

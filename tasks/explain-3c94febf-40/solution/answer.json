@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "bxc3",
+    "line": [
+      "bxc3",
+      "Qa3+"
+    ],
+    "outcome": {
+      "material": 3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxc3",
+      "line": [
+        "Qxc3",
+        "Qxa2"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qxc3",
+          "Qa3",
+          "Qxa3"
+        ],
+        "outcome": {
+          "material": 12,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qxc3 the same idea Qa3 no longer works: after Qxc3 Qa3 Qxa3 White is up 12 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "bxc3 was the mistake. After bxc3 Qa3+ White is up 3 points of material and losing. Qxc3 was better: after Qxc3 Qxa2 White is up 2 points of material and equal. After Qxc3 the same idea Qa3 no longer works: after Qxc3 Qa3 Qxa3 White is up 12 points of material and winning.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

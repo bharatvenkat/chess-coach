@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "b6",
+    "line": [
+      "b6",
+      "Be4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bd7",
+      "line": [
+        "Bd7",
+        "Rh3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bd7",
+          "Be4",
+          "Qe5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Bd7 the same idea Be4 no longer works: after Bd7 Be4 Qe5 material is level and Black is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "b6 was the mistake. After b6 Be4 material is level and Black is worse. Bd7 was better: after Bd7 Rh3 material is level and Black is equal. After Bd7 the same idea Be4 no longer works: after Bd7 Be4 Qe5 material is level and Black is better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

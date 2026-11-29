@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Ne5",
+    "line": [
+      "Ne5",
+      "Bd4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "a5",
+      "line": [
+        "a5",
+        "a3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "a5",
+          "Bd4",
+          "e5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After a5 the same idea Bd4 no longer works: after a5 Bd4 e5 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Ne5 was the mistake. After Ne5 Bd4 material is level and Black is losing. a5 was better: after a5 a3 material is level and Black is equal. After a5 the same idea Bd4 no longer works: after a5 Bd4 e5 material is level and Black is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

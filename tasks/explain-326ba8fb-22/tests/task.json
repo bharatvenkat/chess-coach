@@ -1,0 +1,32 @@
+{
+  "id": "326ba8fb-893e-11f1-9b45-dcc5ba01000f:22",
+  "start_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "history": [
+    "e2e4",
+    "c7c5",
+    "b1c3",
+    "b8c6",
+    "f1b5",
+    "a7a6",
+    "b5c6",
+    "b7c6",
+    "f2f4",
+    "g8f6",
+    "g1f3",
+    "d7d6",
+    "e1g1",
+    "c8g4",
+    "d2d3",
+    "e7e6",
+    "d1e1",
+    "f8e7",
+    "e1g3",
+    "e8g8",
+    "e4e5",
+    "g4f3"
+  ],
+  "played": "Rxf3",
+  "shape": "missed_win",
+  "mistake_type": "missed_win",
+  "player_rating": 1702
+}

@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "Qxg6",
+    "line": [
+      "Qxg6",
+      "Bxc3+",
+      "Ke2",
+      "Nxg3+"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork",
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nd2",
+      "line": [
+        "Nd2",
+        "Qa5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nd2",
+          "Bxc3",
+          "Qxc3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nd2 the same idea Bxc3 no longer works: after Nd2 Bxc3 Qxc3 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Qxg6 was the mistake. After Qxg6 Bxc3+ Ke2 Nxg3+ White is down 5 points of material and worse. Nd2 was better: after Nd2 Qa5 material is level and White is equal. After Nd2 the same idea Bxc3 no longer works: after Nd2 Bxc3 Qxc3 material is level and White is equal.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Qxd5",
+    "line": [
+      "Qxd5",
+      "Bc4",
+      "Qxc4",
+      "Rxc4"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Ba6",
+      "line": [
+        "Ba6",
+        "h4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ba6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Ba6 the move that punished Qxd5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Qxd5 was the mistake. After Qxd5 Bc4 Qxc4 Rxc4 Black is down 5 points of material and worse. Ba6 was better: after Ba6 h4 material is level and Black is better. After Ba6 the move that punished Qxd5 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

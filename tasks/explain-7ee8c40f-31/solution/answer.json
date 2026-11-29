@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Nxe3",
+    "line": [
+      "Nxe3",
+      "fxe3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxf3+",
+      "line": [
+        "Nxf3+",
+        "gxf3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nxf3+"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Nxf3+ the move that punished Nxe3 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Nxe3 was the mistake. After Nxe3 fxe3 material is level and Black is equal. Nxf3+ was better: after Nxf3+ gxf3 material is level and Black is better. After Nxf3+ the move that punished Nxe3 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

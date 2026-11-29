@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Rg5",
+    "line": [
+      "Rg5",
+      "Nf7+",
+      "Kg7",
+      "Nxg5"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Kg7",
+      "line": [
+        "Kg7",
+        "Nxg8"
+      ],
+      "outcome": {
+        "material": -3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kg7",
+          "Nf7",
+          "Bxf7"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Kg7 the same idea Nf7 no longer works: after Kg7 Nf7 Bxf7 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rg5 was the mistake. After Rg5 Nf7+ Kg7 Nxg5 Black is down 5 points of material and losing. Kg7 was better: after Kg7 Nxg8 Black is down 3 points of material and equal. After Kg7 the same idea Nf7 no longer works: after Kg7 Nf7 Bxf7 Black is up 3 points of material and better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

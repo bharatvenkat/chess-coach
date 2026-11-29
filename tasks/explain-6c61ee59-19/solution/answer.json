@@ -1,0 +1,45 @@
+{
+  "played": {
+    "move": "O-O",
+    "line": [
+      "O-O",
+      "Bf4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxg5",
+      "line": [
+        "Nxg5",
+        "Nxg5",
+        "dxc4",
+        "Qb4",
+        "Qxg5"
+      ],
+      "outcome": {
+        "material": 4,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "discoveredAttack"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nxg5 wins on the spot: after Nxg5 Nxg5 dxc4 Qb4 Qxg5 Black is up 4 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "O-O was the mistake. After O-O Bf4 material is level and Black is equal. Nxg5 was better: after Nxg5 Nxg5 dxc4 Qb4 Qxg5 Black is up 4 points of material and winning. Nxg5 wins on the spot: after Nxg5 Nxg5 dxc4 Qb4 Qxg5 Black is up 4 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

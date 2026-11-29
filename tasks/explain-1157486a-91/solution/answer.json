@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Re4+",
+    "line": [
+      "Re4+",
+      "Kf6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kc7",
+      "line": [
+        "Kc7",
+        "Kf6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kc7",
+          "Kf6",
+          "Ra6+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Kc7 the same idea Kf6 no longer works: after Kc7 Kf6 Ra6+ material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Re4+ was the mistake. After Re4+ Kf6 material is level and Black is losing. Kc7 was better: after Kc7 Kf6 material is level and Black is equal. After Kc7 the same idea Kf6 no longer works: after Kc7 Kf6 Ra6+ material is level and Black is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

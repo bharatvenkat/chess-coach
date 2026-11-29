@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Rc5+",
+    "line": [
+      "Rc5+",
+      "Ka4",
+      "Bc6+",
+      "Kxb3"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rb8+",
+      "line": [
+        "Rb8+",
+        "Ka6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rb8+",
+          "Ka4",
+          "Bc6#"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": "player",
+          "assessment": "winning"
+        },
+        "text": "After Rb8+ the same idea Ka4 no longer works: after Rb8+ Ka4 Bc6# Black delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rc5+ was the mistake. After Rc5+ Ka4 Bc6+ Kxb3 Black is down 3 points of material and equal. Rb8+ was better: after Rb8+ Ka6 material is level and Black is winning. After Rb8+ the same idea Ka4 no longer works: after Rb8+ Ka4 Bc6# Black delivers checkmate.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

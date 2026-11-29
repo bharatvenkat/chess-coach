@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Qc2",
+    "line": [
+      "Qc2",
+      "Qf2+",
+      "Kh1",
+      "Qxe2"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "g3",
+      "line": [
+        "g3",
+        "Rg6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "g3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After g3 the move that punished Qc2 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qc2 was the mistake. After Qc2 Qf2+ Kh1 Qxe2 White is down 3 points of material and worse. g3 was better: after g3 Rg6 material is level and White is equal. After g3 the move that punished Qc2 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

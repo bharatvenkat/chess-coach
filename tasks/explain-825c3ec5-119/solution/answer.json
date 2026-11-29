@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qd7",
+    "line": [
+      "Qd7",
+      "Qxd7+"
+    ],
+    "outcome": {
+      "material": -9,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "h4",
+      "line": [
+        "h4",
+        "gxh4"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "h4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After h4 the move that punished Qd7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Qd7 was the mistake. After Qd7 Qxd7+ Black is down 9 points of material and losing. h4 was better: after h4 gxh4 Black is down 1 points of material and equal. After h4 the move that punished Qd7 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

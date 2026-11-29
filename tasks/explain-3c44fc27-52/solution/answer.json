@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "hxg6",
+    "line": [
+      "hxg6",
+      "hxg6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kf5",
+      "line": [
+        "Kf5",
+        "Nc4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kf5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Kf5 the move that punished hxg6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "hxg6 was the mistake. After hxg6 hxg6 material is level and White is worse. Kf5 was better: after Kf5 Nc4 material is level and White is better. After Kf5 the move that punished hxg6 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

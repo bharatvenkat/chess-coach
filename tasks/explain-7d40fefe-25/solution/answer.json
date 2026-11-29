@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "bxc6",
+    "line": [
+      "bxc6",
+      "Nf5"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "dxc6",
+      "line": [
+        "dxc6",
+        "O-O"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "dxc6",
+          "Nf5",
+          "Bxf5",
+          "Bxf5"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After dxc6 the same idea Nf5 no longer works: after dxc6 Nf5 Bxf5 Bxf5 Black is up 1 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "bxc6 was the mistake. After bxc6 Nf5 Black is up 1 points of material and worse. dxc6 was better: after dxc6 O-O Black is up 1 points of material and equal. After dxc6 the same idea Nf5 no longer works: after dxc6 Nf5 Bxf5 Bxf5 Black is up 1 points of material and better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

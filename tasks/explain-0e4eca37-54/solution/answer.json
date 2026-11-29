@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Kb6",
+    "line": [
+      "Kb6",
+      "Rc6+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ka4",
+      "line": [
+        "Ka4",
+        "Bc6+",
+        "Kxb3"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ka4",
+          "Rc6",
+          "Qxg7#"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": "player",
+          "assessment": "winning"
+        },
+        "text": "After Ka4 the same idea Rc6 no longer works: after Ka4 Rc6 Qxg7# White delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kb6 was the mistake. After Kb6 Rc6+ material is level and White is losing. Ka4 was better: after Ka4 Bc6+ Kxb3 White is up 3 points of material and equal. After Ka4 the same idea Rc6 no longer works: after Ka4 Rc6 Qxg7# White delivers checkmate.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

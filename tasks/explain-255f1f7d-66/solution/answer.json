@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kc1",
+    "line": [
+      "Kc1",
+      "Qc6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ka1",
+      "line": [
+        "Ka1",
+        "Ke7",
+        "Qc7+",
+        "Rd7",
+        "Rg7+",
+        "Kf6",
+        "Rxd7"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "deflection",
+        "skewer"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Ka1 wins on the spot: after Ka1 Ke7 Qc7+ Rd7 Rg7+ Kf6 Rxd7 White is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Kc1 was the mistake. After Kc1 Qc6 material is level and White is equal. Ka1 was better: after Ka1 Ke7 Qc7+ Rd7 Rg7+ Kf6 Rxd7 White is up 5 points of material and winning. Ka1 wins on the spot: after Ka1 Ke7 Qc7+ Rd7 Rg7+ Kf6 Rxd7 White is up 5 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

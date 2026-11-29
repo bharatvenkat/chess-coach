@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Re1",
+    "line": [
+      "Re1",
+      "d4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bg5",
+      "line": [
+        "Bg5",
+        "Be6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bg5",
+          "d4",
+          "Bxf6",
+          "Qxf6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bg5 the same idea d4 no longer works: after Bg5 d4 Bxf6 Qxf6 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Re1 was the mistake. After Re1 d4 material is level and White is worse. Bg5 was better: after Bg5 Be6 material is level and White is equal. After Bg5 the same idea d4 no longer works: after Bg5 d4 Bxf6 Qxf6 material is level and White is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Kc3",
+    "line": [
+      "Kc3",
+      "Qg7+",
+      "Kd3",
+      "Qxa1"
+    ],
+    "outcome": {
+      "material": -9,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "skewer"
+    ]
+  },
+  "better": [
+    {
+      "move": "Ka3",
+      "line": [
+        "Ka3",
+        "Qa7+"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ka3",
+          "Qg7",
+          "Qxg7"
+        ],
+        "outcome": {
+          "material": 9,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Ka3 the same idea Qg7 no longer works: after Ka3 Qg7 Qxg7 Black is up 9 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kc3 was the mistake. After Kc3 Qg7+ Kd3 Qxa1 Black is down 9 points of material and losing. Ka3 was better: after Ka3 Qa7+ material is level and Black is equal. After Ka3 the same idea Qg7 no longer works: after Ka3 Qg7 Qxg7 Black is up 9 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

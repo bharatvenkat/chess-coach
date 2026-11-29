@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "Ke2",
+    "line": [
+      "Ke2",
+      "Rd2+",
+      "Kxe3",
+      "Rxh2"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "skewer"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rc2",
+      "line": [
+        "Rc2",
+        "Rdd8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rc2",
+          "Rd2",
+          "Rxd2",
+          "exd2+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rc2 the same idea Rd2 no longer works: after Rc2 Rd2 Rxd2 exd2+ material is level and White is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Ke2 was the mistake. After Ke2 Rd2+ Kxe3 Rxh2 White is down 4 points of material and worse. Rc2 was better: after Rc2 Rdd8 material is level and White is better. After Rc2 the same idea Rd2 no longer works: after Rc2 Rd2 Rxd2 exd2+ material is level and White is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

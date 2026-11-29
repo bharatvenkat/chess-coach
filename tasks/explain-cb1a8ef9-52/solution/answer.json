@@ -1,0 +1,40 @@
+{
+  "played": {
+    "move": "Nxd6",
+    "line": [
+      "Nxd6",
+      "Rxe1+"
+    ],
+    "outcome": {
+      "material": 4,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxe5",
+      "line": [
+        "Rxe5",
+        "Qd7"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Rxe5 wins on the spot: after Rxe5 Qd7 White is up 5 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Nxd6 was the mistake. After Nxd6 Rxe1+ White is up 4 points of material and losing. Rxe5 was better: after Rxe5 Qd7 White is up 5 points of material and equal. Rxe5 wins on the spot: after Rxe5 Qd7 White is up 5 points of material and equal.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Bf1",
+    "line": [
+      "Bf1",
+      "Kg1"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kd2",
+      "line": [
+        "Kd2",
+        "Kh3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kd2",
+          "Kg1",
+          "Bd1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Kd2 the same idea Kg1 no longer works: after Kd2 Kg1 Bd1 material is level and White is winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Bf1 was the mistake. After Bf1 Kg1 material is level and White is equal. Kd2 was better: after Kd2 Kh3 material is level and White is winning. After Kd2 the same idea Kg1 no longer works: after Kd2 Kg1 Bd1 material is level and White is winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

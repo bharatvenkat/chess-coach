@@ -1,0 +1,21 @@
+{
+  "id": "b6cd5f26-771f-11f1-b375-f31baa01000f:11",
+  "start_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "history": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "c8f5",
+    "b1c3",
+    "d5c4",
+    "e2e3",
+    "e7e6",
+    "f1c4",
+    "d8g5",
+    "c4f1"
+  ],
+  "played": "Nf6",
+  "shape": "blunder",
+  "mistake_type": "missed_threat",
+  "player_rating": 1616
+}

@@ -1,0 +1,24 @@
+{
+  "id": "8c53ffb3-7e29-11f1-abdb-e063eb01000f:14",
+  "start_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "history": [
+    "e2e4",
+    "c7c5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "e7e6",
+    "e4e5",
+    "d7d5",
+    "e5d6",
+    "f8d6",
+    "e1g1",
+    "g8f6",
+    "d2d4",
+    "c5d4"
+  ],
+  "played": "Nxd4",
+  "shape": "blunder",
+  "mistake_type": "miscalculated_capture",
+  "player_rating": 1508
+}

@@ -1,0 +1,55 @@
+{
+  "played": {
+    "move": "Rf6",
+    "line": [
+      "Rf6",
+      "h4",
+      "Qxg4+",
+      "Bxg4",
+      "Rxg6"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "trappedPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "fxg4",
+      "line": [
+        "fxg4",
+        "Nxf8",
+        "Kxf8"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "fxg4",
+          "h4",
+          "Qxh5",
+          "Nxf8"
+        ],
+        "outcome": {
+          "material": -1,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After fxg4 the same idea h4 no longer works: after fxg4 h4 Qxh5 Nxf8 Black is down 1 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rf6 was the mistake. After Rf6 h4 Qxg4+ Bxg4 Rxg6 Black is down 5 points of material and worse. fxg4 was better: after fxg4 Nxf8 Kxf8 Black is down 1 points of material and better. After fxg4 the same idea h4 no longer works: after fxg4 h4 Qxh5 Nxf8 Black is down 1 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

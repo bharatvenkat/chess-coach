@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "e3",
+    "line": [
+      "e3",
+      "Nf3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bf4",
+      "line": [
+        "Bf4",
+        "Kf2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bf4",
+          "Nf3",
+          "exf3"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Bf4 the same idea Nf3 no longer works: after Bf4 Nf3 exf3 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "e3 was the mistake. After e3 Nf3 material is level and Black is worse. Bf4 was better: after Bf4 Kf2 material is level and Black is equal. After Bf4 the same idea Nf3 no longer works: after Bf4 Nf3 exf3 Black is up 3 points of material and better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

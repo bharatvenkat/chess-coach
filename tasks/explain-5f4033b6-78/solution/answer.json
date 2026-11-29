@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Qb4",
+    "line": [
+      "Qb4",
+      "Qxg2#"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": "opponent",
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qe4",
+      "line": [
+        "Qe4",
+        "Qxc5"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qe4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qe4 the move that punished Qb4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Qb4 was the mistake. After Qb4 Qxg2# White is checkmated. Qe4 was better: after Qe4 Qxc5 White is down 1 points of material and equal. After Qe4 the move that punished Qb4 is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

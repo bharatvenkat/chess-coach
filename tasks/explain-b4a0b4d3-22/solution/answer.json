@@ -1,0 +1,41 @@
+{
+  "played": {
+    "move": "O-O",
+    "line": [
+      "O-O",
+      "O-O"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ne5",
+      "line": [
+        "Ne5",
+        "f6",
+        "Nxd7"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Ne5 wins on the spot: after Ne5 f6 Nxd7 White is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "O-O was the mistake. After O-O O-O material is level and White is equal. Ne5 was better: after Ne5 f6 Nxd7 White is up 3 points of material and better. Ne5 wins on the spot: after Ne5 f6 Nxd7 White is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

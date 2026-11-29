@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rf8",
+    "line": [
+      "Rf8",
+      "Rd2"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Be5",
+      "line": [
+        "Be5",
+        "h3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Be5",
+          "Rd2",
+          "Bf4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Be5 the same idea Rd2 no longer works: after Be5 Rd2 Bf4 material is level and Black is winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rf8 was the mistake. After Rf8 Rd2 material is level and Black is worse. Be5 was better: after Be5 h3 material is level and Black is better. After Be5 the same idea Rd2 no longer works: after Be5 Rd2 Bf4 material is level and Black is winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Nf3",
+    "line": [
+      "Nf3",
+      "Qg2",
+      "Nxe5",
+      "Qxh1+"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ne4",
+      "line": [
+        "Ne4",
+        "Be7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ne4",
+          "Qg2",
+          "Rf1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Ne4 the same idea Qg2 no longer works: after Ne4 Qg2 Rf1 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nf3 was the mistake. After Nf3 Qg2 Nxe5 Qxh1+ White is down 2 points of material and worse. Ne4 was better: after Ne4 Be7 material is level and White is worse. After Ne4 the same idea Qg2 no longer works: after Ne4 Qg2 Rf1 material is level and White is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

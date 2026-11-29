@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Rd8",
+    "line": [
+      "Rd8",
+      "Re7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxe1+",
+      "line": [
+        "Rxe1+",
+        "Nxe1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxe1+"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rxe1+ the move that punished Rd8 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rd8 was the mistake. After Rd8 Re7 material is level and Black is worse. Rxe1+ was better: after Rxe1+ Nxe1 material is level and Black is equal. After Rxe1+ the move that punished Rd8 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

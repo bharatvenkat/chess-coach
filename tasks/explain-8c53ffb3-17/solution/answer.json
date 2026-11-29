@@ -1,0 +1,51 @@
+{
+  "played": {
+    "move": "Nxc2",
+    "line": [
+      "Nxc2",
+      "Bb5+",
+      "Bd7",
+      "Bxd7+"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "h6",
+      "line": [
+        "h6",
+        "Bxf6",
+        "Qxf6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "h6",
+          "Bb5+",
+          "Nxb5"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After h6 the same idea Bb5+ no longer works: after h6 Bb5+ Nxb5 Black is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Nxc2 was the mistake. After Nxc2 Bb5+ Bd7 Bxd7+ Black is down 2 points of material and better. h6 was better: after h6 Bxf6 Qxf6 material is level and Black is winning. After h6 the same idea Bb5+ no longer works: after h6 Bb5+ Nxb5 Black is up 3 points of material and winning.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

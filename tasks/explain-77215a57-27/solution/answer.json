@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "b5",
+    "line": [
+      "b5",
+      "Nxd5",
+      "exd5"
+    ],
+    "outcome": {
+      "material": 2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bd7",
+      "line": [
+        "Bd7",
+        "Be2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bd7",
+          "Nxd5",
+          "exd5"
+        ],
+        "outcome": {
+          "material": 2,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Bd7 the same idea Nxd5 no longer works: after Bd7 Nxd5 exd5 Black is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "b5 was the mistake. After b5 Nxd5 exd5 Black is up 2 points of material and worse. Bd7 was better: after Bd7 Be2 material is level and Black is better. After Bd7 the same idea Nxd5 no longer works: after Bd7 Nxd5 exd5 Black is up 2 points of material and better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

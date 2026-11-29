@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Nb6",
+    "line": [
+      "Nb6",
+      "Rab8"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Re3",
+      "line": [
+        "Re3",
+        "Ne5",
+        "Bxf7+",
+        "Rxf7",
+        "Rxa3",
+        "Rxf5",
+        "exf5"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "discoveredAttack"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Re3 wins on the spot: after Re3 Ne5 Bxf7+ Rxf7 Rxa3 Rxf5 exf5 White is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Nb6 was the mistake. After Nb6 Rab8 material is level and White is equal. Re3 was better: after Re3 Ne5 Bxf7+ Rxf7 Rxa3 Rxf5 exf5 White is up 3 points of material and better. Re3 wins on the spot: after Re3 Ne5 Bxf7+ Rxf7 Rxa3 Rxf5 exf5 White is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

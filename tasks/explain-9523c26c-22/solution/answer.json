@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Bb5",
+    "line": [
+      "Bb5",
+      "Qa5+",
+      "c3",
+      "Qxb5"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Be2",
+      "line": [
+        "Be2",
+        "h6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Be2",
+          "Qa5+",
+          "c3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Be2 the same idea Qa5+ no longer works: after Be2 Qa5+ c3 material is level and White is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Bb5 was the mistake. After Bb5 Qa5+ c3 Qxb5 White is down 3 points of material and worse. Be2 was better: after Be2 h6 material is level and White is equal. After Be2 the same idea Qa5+ no longer works: after Be2 Qa5+ c3 material is level and White is better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

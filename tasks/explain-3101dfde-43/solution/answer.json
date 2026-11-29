@@ -1,0 +1,40 @@
+{
+  "played": {
+    "move": "Rxe5",
+    "line": [
+      "Rxe5",
+      "Rxg7+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxe5",
+      "line": [
+        "Bxe5",
+        "Qf3"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Bxe5 wins on the spot: after Bxe5 Qf3 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rxe5 was the mistake. After Rxe5 Rxg7+ material is level and Black is worse. Bxe5 was better: after Bxe5 Qf3 Black is up 3 points of material and better. Bxe5 wins on the spot: after Bxe5 Qf3 Black is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

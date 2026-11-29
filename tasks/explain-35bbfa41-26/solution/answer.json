@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Nh4",
+    "line": [
+      "Nh4",
+      "Bxh4"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Ne2",
+      "line": [
+        "Ne2",
+        "f6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ne2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Ne2 the move that punished Nh4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Nh4 was the mistake. After Nh4 Bxh4 White is down 3 points of material and losing. Ne2 was better: after Ne2 f6 material is level and White is worse. After Ne2 the move that punished Nh4 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

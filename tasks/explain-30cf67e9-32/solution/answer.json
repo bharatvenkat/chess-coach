@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qb3",
+    "line": [
+      "Qb3",
+      "Nc5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "c5",
+      "line": [
+        "c5",
+        "c6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "c5",
+          "Nxc5",
+          "Bc4+"
+        ],
+        "outcome": {
+          "material": -1,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After c5 the same idea Nxc5 no longer works: after c5 Nxc5 Bc4+ White is down 1 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qb3 was the mistake. After Qb3 Nc5 material is level and White is worse. c5 was better: after c5 c6 material is level and White is better. After c5 the same idea Nxc5 no longer works: after c5 Nxc5 Bc4+ White is down 1 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

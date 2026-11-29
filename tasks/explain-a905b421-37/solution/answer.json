@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Rfc8",
+    "line": [
+      "Rfc8",
+      "Nxe7+",
+      "Rxe7",
+      "Bxb6"
+    ],
+    "outcome": {
+      "material": -9,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "d4",
+      "line": [
+        "d4",
+        "Nxd4"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "d4",
+          "Nxe7+",
+          "Rxe7"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After d4 the same idea Nxe7+ no longer works: after d4 Nxe7+ Rxe7 material is level and Black is worse."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rfc8 was the mistake. After Rfc8 Nxe7+ Rxe7 Bxb6 Black is down 9 points of material and losing. d4 was better: after d4 Nxd4 Black is down 1 points of material and worse. After d4 the same idea Nxe7+ no longer works: after d4 Nxe7+ Rxe7 material is level and Black is worse.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

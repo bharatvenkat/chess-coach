@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rxe8",
+    "line": [
+      "Rxe8",
+      "Qxf1#"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": "opponent",
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qxe2",
+      "line": [
+        "Qxe2",
+        "Rxe2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qxe2"
+        ],
+        "outcome": {
+          "material": 9,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qxe2 the move that punished Rxe8 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rxe8 was the mistake. After Rxe8 Qxf1# White is checkmated. Qxe2 was better: after Qxe2 Rxe2 material is level and White is equal. After Qxe2 the move that punished Rxe8 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "a1=Q",
+    "line": [
+      "a1=Q",
+      "fxe5"
+    ],
+    "outcome": {
+      "material": 7,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rb1",
+      "line": [
+        "Rb1",
+        "Bc1",
+        "a1=Q"
+      ],
+      "outcome": {
+        "material": 8,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "promotion"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Rb1 wins on the spot: after Rb1 Bc1 a1=Q Black is up 8 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "a1=Q was the mistake. After a1=Q fxe5 Black is up 7 points of material and equal. Rb1 was better: after Rb1 Bc1 a1=Q Black is up 8 points of material and better. Rb1 wins on the spot: after Rb1 Bc1 a1=Q Black is up 8 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

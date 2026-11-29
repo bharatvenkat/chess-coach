@@ -1,0 +1,51 @@
+{
+  "played": {
+    "move": "Rd7",
+    "line": [
+      "Rd7",
+      "Qxa1+",
+      "Rd1",
+      "Qxd1#"
+    ],
+    "outcome": {
+      "material": -10,
+      "mate": "opponent",
+      "assessment": "losing"
+    },
+    "themes": [
+      "backRankMate",
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rab1",
+      "line": [
+        "Rab1",
+        "f5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rab1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Rab1 the move that punished Rd7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Rd7 was the mistake. After Rd7 Qxa1+ Rd1 Qxd1# White is checkmated. Rab1 was better: after Rab1 f5 material is level and White is winning. After Rab1 the move that punished Rd7 is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

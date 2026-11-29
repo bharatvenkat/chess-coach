@@ -1,0 +1,20 @@
+{
+  "id": "ade82b91-8c97-11f1-ba7e-2e34cd01000f:10",
+  "start_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "history": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "e7e5",
+    "c4d5",
+    "e5e4",
+    "e2e3",
+    "g8f6",
+    "b1c3",
+    "f8b4"
+  ],
+  "played": "a3",
+  "shape": "missed_win",
+  "mistake_type": "missed_win",
+  "player_rating": 1693
+}

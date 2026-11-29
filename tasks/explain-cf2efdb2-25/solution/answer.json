@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "b6",
+    "line": [
+      "b6",
+      "Nxe4",
+      "Qxe4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxe5",
+      "line": [
+        "Nxe5",
+        "Nxe4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nxe5",
+          "Nxe4",
+          "fxe4",
+          "dxe5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Nxe5 the same idea Nxe4 no longer works: after Nxe5 Nxe4 fxe4 dxe5 material is level and Black is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "b6 was the mistake. After b6 Nxe4 Qxe4 material is level and Black is equal. Nxe5 was better: after Nxe5 Nxe4 material is level and Black is better. After Nxe5 the same idea Nxe4 no longer works: after Nxe5 Nxe4 fxe4 dxe5 material is level and Black is better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

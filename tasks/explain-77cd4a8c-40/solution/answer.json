@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qd3",
+    "line": [
+      "Qd3",
+      "Qxe1+"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qd1",
+      "line": [
+        "Qd1",
+        "Red8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qd1",
+          "Qxe1+",
+          "Qxe1"
+        ],
+        "outcome": {
+          "material": 4,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qd1 the same idea Qxe1+ no longer works: after Qd1 Qxe1+ Qxe1 White is up 4 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Qd3 was the mistake. After Qd3 Qxe1+ White is down 5 points of material and losing. Qd1 was better: after Qd1 Red8 material is level and White is better. After Qd1 the same idea Qxe1+ no longer works: after Qd1 Qxe1+ Qxe1 White is up 4 points of material and winning.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Qf5",
+    "line": [
+      "Qf5",
+      "Qxg2#"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": "opponent",
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qh3",
+      "line": [
+        "Qh3",
+        "Re8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qh3",
+          "Qxg2+",
+          "Qxg2",
+          "Rxg2+",
+          "Kxg2"
+        ],
+        "outcome": {
+          "material": 4,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qh3 the same idea Qxg2+ no longer works: after Qh3 Qxg2+ Qxg2 Rxg2+ Kxg2 White is up 4 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Qf5 was the mistake. After Qf5 Qxg2# White is checkmated. Qh3 was better: after Qh3 Re8 material is level and White is worse. After Qh3 the same idea Qxg2+ no longer works: after Qh3 Qxg2+ Qxg2 Rxg2+ Kxg2 White is up 4 points of material and winning.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

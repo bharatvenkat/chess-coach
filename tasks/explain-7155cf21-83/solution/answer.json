@@ -1,0 +1,45 @@
+{
+  "played": {
+    "move": "Rb5",
+    "line": [
+      "Rb5",
+      "Ra6+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxg3+",
+      "line": [
+        "Rxg3+",
+        "Kf2",
+        "Ra3",
+        "Ng4",
+        "Kh5",
+        "Ne5",
+        "Kxh4"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Rxg3+ wins on the spot: after Rxg3+ Kf2 Ra3 Ng4 Kh5 Ne5 Kxh4 Black is up 2 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rb5 was the mistake. After Rb5 Ra6+ material is level and Black is worse. Rxg3+ was better: after Rxg3+ Kf2 Ra3 Ng4 Kh5 Ne5 Kxh4 Black is up 2 points of material and equal. Rxg3+ wins on the spot: after Rxg3+ Kf2 Ra3 Ng4 Kh5 Ne5 Kxh4 Black is up 2 points of material and equal.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

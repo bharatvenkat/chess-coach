@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Nc4",
+    "line": [
+      "Nc4",
+      "e6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ra4+",
+      "line": [
+        "Ra4+",
+        "Kd3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ra4+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Ra4+ the move that punished Nc4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nc4 was the mistake. After Nc4 e6 material is level and Black is worse. Ra4+ was better: after Ra4+ Kd3 material is level and Black is equal. After Ra4+ the move that punished Nc4 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Ne4",
+    "line": [
+      "Ne4",
+      "dxe4"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "b5",
+      "line": [
+        "b5",
+        "Bb6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "b5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After b5 the move that punished Ne4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Ne4 was the mistake. After Ne4 dxe4 White is down 3 points of material and worse. b5 was better: after b5 Bb6 material is level and White is equal. After b5 the move that punished Ne4 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

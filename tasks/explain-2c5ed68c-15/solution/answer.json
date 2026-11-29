@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Na5",
+    "line": [
+      "Na5",
+      "Bd2"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "d5",
+      "line": [
+        "d5",
+        "Bb5",
+        "d4",
+        "Bxc6",
+        "bxc6",
+        "e5",
+        "Nd7",
+        "Bd2",
+        "dxc3"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "d5 wins on the spot: after d5 Bb5 d4 Bxc6 bxc6 e5 Nd7 Bd2 dxc3 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Na5 was the mistake. After Na5 Bd2 material is level and Black is equal. d5 was better: after d5 Bb5 d4 Bxc6 bxc6 e5 Nd7 Bd2 dxc3 Black is up 3 points of material and better. d5 wins on the spot: after d5 Bb5 d4 Bxc6 bxc6 e5 Nd7 Bd2 dxc3 Black is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

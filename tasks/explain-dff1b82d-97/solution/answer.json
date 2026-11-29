@@ -1,0 +1,41 @@
+{
+  "played": {
+    "move": "Rg2",
+    "line": [
+      "Rg2",
+      "Bg3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rh7",
+      "line": [
+        "Rh7",
+        "Kd2",
+        "Rxc7"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Rh7 wins on the spot: after Rh7 Kd2 Rxc7 Black is up 3 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rg2 was the mistake. After Rg2 Bg3 material is level and Black is worse. Rh7 was better: after Rh7 Kd2 Rxc7 Black is up 3 points of material and equal. Rh7 wins on the spot: after Rh7 Kd2 Rxc7 Black is up 3 points of material and equal.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

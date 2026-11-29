@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "O-O",
+    "line": [
+      "O-O",
+      "Bxf7+",
+      "Rxf7",
+      "Qxd6"
+    ],
+    "outcome": {
+      "material": -7,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "discoveredAttack"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qb4+",
+      "line": [
+        "Qb4+",
+        "Qd2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qb4+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qb4+ the move that punished O-O is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "O-O was the mistake. After O-O Bxf7+ Rxf7 Qxd6 Black is down 7 points of material and losing. Qb4+ was better: after Qb4+ Qd2 material is level and Black is equal. After Qb4+ the move that punished O-O is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

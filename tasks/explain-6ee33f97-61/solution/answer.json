@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Qc1",
+    "line": [
+      "Qc1",
+      "Qb8"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qb4",
+      "line": [
+        "Qb4",
+        "Bxd5"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qb4",
+          "Qb8",
+          "Qxb8+"
+        ],
+        "outcome": {
+          "material": 9,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qb4 the same idea Qb8 no longer works: after Qb4 Qb8 Qxb8+ Black is up 9 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qc1 was the mistake. After Qc1 Qb8 material is level and Black is equal. Qb4 was better: after Qb4 Bxd5 Black is down 1 points of material and winning. After Qb4 the same idea Qb8 no longer works: after Qb4 Qb8 Qxb8+ Black is up 9 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

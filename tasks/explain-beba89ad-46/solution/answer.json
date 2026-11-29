@@ -1,0 +1,44 @@
+{
+  "played": {
+    "move": "Qxa8",
+    "line": [
+      "Qxa8",
+      "Rxd3",
+      "cxd3"
+    ],
+    "outcome": {
+      "material": 5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxf6",
+      "line": [
+        "Qxf6",
+        "Rg4",
+        "Rd8+",
+        "Qxd8",
+        "Qxd8#"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": "player",
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "mate",
+        "line": null,
+        "outcome": null,
+        "text": "Qxf6 wins on the spot: after Qxf6 Rg4 Rd8+ Qxd8 Qxd8# White delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Qxa8 was the mistake. After Qxa8 Rxd3 cxd3 White is up 5 points of material and worse. Qxf6 was better: after Qxf6 Rg4 Rd8+ Qxd8 Qxd8# White delivers checkmate. Qxf6 wins on the spot: after Qxf6 Rg4 Rd8+ Qxd8 Qxd8# White delivers checkmate.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

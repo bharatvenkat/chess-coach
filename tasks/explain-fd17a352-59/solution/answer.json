@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "g6",
+    "line": [
+      "g6",
+      "Qxg3"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bh4",
+      "line": [
+        "Bh4",
+        "Ba3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bh4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bh4 the move that punished g6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "g6 was the mistake. After g6 Qxg3 Black is down 3 points of material and worse. Bh4 was better: after Bh4 Ba3 material is level and Black is equal. After Bh4 the move that punished g6 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

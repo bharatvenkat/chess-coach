@@ -1,0 +1,44 @@
+{
+  "played": {
+    "move": "a3",
+    "line": [
+      "a3",
+      "Bxc3+",
+      "bxc3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qa4+",
+      "line": [
+        "Qa4+",
+        "Nc6",
+        "dxc6"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qa4+ wins on the spot: after Qa4+ Nc6 dxc6 White is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "a3 was the mistake. After a3 Bxc3+ bxc3 material is level and White is equal. Qa4+ was better: after Qa4+ Nc6 dxc6 White is up 3 points of material and better. Qa4+ wins on the spot: after Qa4+ Nc6 dxc6 White is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

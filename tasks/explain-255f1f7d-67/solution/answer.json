@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Nc4",
+    "line": [
+      "Nc4",
+      "Qf6#"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": "opponent",
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qc6",
+      "line": [
+        "Qc6",
+        "Qxc6",
+        "Nxc6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qc6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qc6 the move that punished Nc4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Nc4 was the mistake. After Nc4 Qf6# Black is checkmated. Qc6 was better: after Qc6 Qxc6 Nxc6 material is level and Black is equal. After Qc6 the move that punished Nc4 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Kc4",
+    "line": [
+      "Kc4",
+      "Nd2+",
+      "Kxd4",
+      "Nxb1"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bf5",
+      "line": [
+        "Bf5",
+        "Nd2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bf5",
+          "Nd2",
+          "Ka4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bf5 the same idea Nd2 no longer works: after Bf5 Nd2 Ka4 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kc4 was the mistake. After Kc4 Nd2+ Kxd4 Nxb1 Black is down 2 points of material and worse. Bf5 was better: after Bf5 Nd2 material is level and Black is worse. After Bf5 the same idea Nd2 no longer works: after Bf5 Nd2 Ka4 material is level and Black is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

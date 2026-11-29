@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Kf8",
+    "line": [
+      "Kf8",
+      "Nd7+",
+      "Rxd7",
+      "Qxd7"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "g6",
+      "line": [
+        "g6",
+        "g3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "g6",
+          "Nd7",
+          "Qg5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After g6 the same idea Nd7 no longer works: after g6 Nd7 Qg5 material is level and Black is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kf8 was the mistake. After Kf8 Nd7+ Rxd7 Qxd7 Black is down 2 points of material and worse. g6 was better: after g6 g3 material is level and Black is equal. After g6 the same idea Nd7 no longer works: after g6 Nd7 Qg5 material is level and Black is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,40 @@
+{
+  "played": {
+    "move": "Rxc7",
+    "line": [
+      "Rxc7",
+      "Ra1+"
+    ],
+    "outcome": {
+      "material": 5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxc7",
+      "line": [
+        "Nxc7",
+        "Ra2"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nxc7 wins on the spot: after Nxc7 Ra2 White is up 5 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rxc7 was the mistake. After Rxc7 Ra1+ White is up 5 points of material and worse. Nxc7 was better: after Nxc7 Ra2 White is up 5 points of material and better. Nxc7 wins on the spot: after Nxc7 Ra2 White is up 5 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

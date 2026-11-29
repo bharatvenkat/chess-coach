@@ -19,6 +19,27 @@ Installs Harbor, deps, Stockfish and the tagger, starts Docker, and builds
 a local stand-in base image (containers in the cloud sandbox cannot reach
 the network).
 
+## On the owner's Mac (Apple Silicon)
+
+Repo at `~/projects/Chess Coach`. Start Docker Desktop (`open -a Docker`),
+then `uv tool install harbor==0.27.0`, `uv sync`,
+`scripts/install_stockfish.sh` (fetches the macOS arm64 build),
+`scripts/install_tagger.sh`.
+
+- Docker Desktop 4.100.1 (engine 29.9.3, VM kernel 7.0.14), Rosetta on.
+  Updated 2026-11-29 from 4.22.1, whose in-app updater was stuck. The
+  old version could not enforce `no-network` (kernel lacked
+  `CONFIG_NFT_FIB_INET`) and its QEMU emulation had no AVX, which made
+  Claude Code segfault in the container. Both fixed by the update.
+- Task images are pinned to `linux/amd64` (no Linux ARM Stockfish build)
+  and run under Rosetta. `install_engine.py` uses the AVX2 build when the
+  CPU has it, else SSE4.1. Every 17.1 build gives bench signature 2030154,
+  so results match the cloud.
+- The subscription token is `CLAUDE_CODE_OAUTH_TOKEN`, exported in
+  `~/.zshrc`. Claude Code's Bash tool does not load `.zshrc`; wrap runs
+  that need it in `zsh -i -c '...'`. Harbor reads it from the environment,
+  so never pass it with `--ae`.
+
 ## Checks
 
 ```bash
@@ -51,18 +72,74 @@ schema, checker with a hack suite, oracle, generator, first task
 
 Next:
 
-1. Run a frontier model on the first task and read its answers against
-   the verifier breakdown (first red-team pass). The owner has a Claude
-   Code subscription token from `claude setup-token`, stored in the
-   environment variable `HARBOR_CLAUDE_OAUTH_TOKEN`. Pass it to Harbor's
-   `claude-code` agent as `CLAUDE_CODE_OAUTH_TOKEN` with
-   `CLAUDE_FORCE_OAUTH=1`. Never print the token. The task is
-   `no-network`, so the agent phase needs an allowlist for the API host.
-   Containers in this sandbox may be unable to reach the network at all;
-   if so, say so and the run moves to the owner's own machine.
+1. First red-team pass done 2026-11-29 (jobs/2026-11-29__00-07-54):
+   Sonnet 5.5 via `claude-code`, k=3, network-isolated. All three scored
+   0.975 with near-identical answers. Findings, each checked with
+   python-chess or the engine:
+   - Checker bug, fixed: `why_better` lost 0.125 in all three because
+     the line ending after Rc8 Qxc6+ Rxc6 was judged "not quiet" (the
+     4-ply lookahead caught a later desperado, f3 e5 Bf4 exf4). The
+     quiet check now follows only forcing moves. Re-scored, all three
+     answers get 1.0; the oracle no longer pads its line with f3.
+   - Prose errors the checker cannot see (judge territory): one answer
+     says Ng4 "hits White's queen" (Ng4 attacks f2 h2 e3 e5 f6 h6; the
+     queen is on f3). None says why Ng4 tempted: it threatens Qxh2#.
+     The real lesson is that White's checks come first. Seed examples
+     for judge calibration.
+   - Task is at ceiling for Sonnet on facts. Harder moments and levels
+     are needed before baselines mean much.
+   Run command (from an interactive zsh so the token loads):
+   `CLAUDE_FORCE_OAUTH=1 harbor run -p tasks/<t> -a claude-code -m
+   anthropic/claude-sonnet-5-5 --ak disable_web_search=true
+   --allow-environment-host deb.debian.org --allow-environment-host
+   downloads.claude.ai -k 3 -o jobs`. The two hosts are for installing
+   Claude Code during setup; Harbor adds the API host for the agent.
 2. Build a blind labeling page so the owner can label ~50-100 moments by
    mistake type, then score the rules in `coach/mistakes.py` against them.
-3. Generate tasks for all tactical moments; build levels L0-L2.
+3. Tasks generated for all 823 tactical moments (2026-11-29): 763
+   built, 52 dropped because the oracle cannot reach 1.0 (mostly
+   `why_better`). By type: missed_threat 229, missed_win 203,
+   walked_into_tactic 162, miscalculated_capture 80, hung_piece 55,
+   removed_defender 34. Two fixes made this possible: the oracle's
+   missed-win line now continues until the win is collected (missed
+   wins built went 170 -> 203), and the generator deletes the folder
+   of a moment that no longer passes. Rebuild in 8 parallel shards
+   (~3 s per moment). Not yet decided: whether to commit all 763
+   folders (~100 MB, ~20k files, mostly copies of `coach`).
+   Still to do: levels L0-L2.
+   Sonnet 5.5 sample (2026-11-29): 30 tasks, 5 per mistake type,
+   seeded, one attempt each. Mean 0.708 (0.727 re-scored after the
+   hung-piece fix). Of the points lost: 57% format gate (5 answers
+   scored 0: lines over 12 moves, missing `why_better` or its text),
+   16% themes, 13% why_better, 7% played_line, 6% mistake_type. It
+   never lost points on better_move or better_line: with `analyze`,
+   finding moves is easy; the format and the explaining are not.
+   Fixed from this run: a capture that no longer captures anything
+   after the better move (Nxh5 with h5 empty) is no longer treated
+   as the same punishing move (`punisher_available`, used by checker
+   and oracle); the instruction now says `why_better.text` is always
+   required and that a line over 12 moves voids the answer.
+   Rerun with the clarified instruction (jobs/2026-11-29__12-39-35):
+   valid answers 25/30 -> 29/30, mean 0.708 -> 0.853, score on valid
+   answers 0.850 -> 0.883. All five earlier format failures came from
+   two ambiguous sentences ("12 moves" read as full moves; "leave line
+   and outcome out" read as leaving out more), not model carelessness.
+   This rerun is the Sonnet 5.5 baseline. Report two numbers from now
+   on: valid-answer rate, and score on valid answers (chess quality).
+   Points still lost on valid answers: themes 1.20, why_better 0.68,
+   mistake_type 0.65, played_line 0.56, prose_grounded 0.30.
+   Open, for the owner: (a) a format-only `check-answer` command in
+   the agent environment (deprioritized: format compliance is measured
+   as its own number instead); (b) themes: in 7 of 25 answers the tagger
+   found nothing while the model named a theme, scored 0; (c) the
+   model disagrees with the rule-based mistake type in 11 of 25.
+5. Running Claude Code on many tasks: mount a prebuilt Linux binary
+   instead of letting Harbor install it per trial (the 384 MB download
+   timed out 11 of 30 trials at 6-way concurrency). Build it once
+   into `.tools/claude-code/claude` from a `linux/amd64` container
+   (bootstrap.sh, then `cp -L ~/.local/bin/claude`), then add
+   `--mounts '[{"type":"bind","source":"<repo>/.tools/claude-code/claude","target":"/root/.local/bin/claude","read_only":true}]'`.
+   Harbor then skips the install, and no setup hosts are needed.
 4. Baselines table, then RL as SageMaker training jobs on `ml.g5.4xlarge`
    (see `rl/README.md`).
 

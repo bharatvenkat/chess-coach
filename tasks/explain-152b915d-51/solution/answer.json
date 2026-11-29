@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "f5",
+    "line": [
+      "f5",
+      "Rxg6"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Ne5",
+      "line": [
+        "Ne5",
+        "Rh4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ne5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Ne5 the move that punished f5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "f5 was the mistake. After f5 Rxg6 Black is down 3 points of material and equal. Ne5 was better: after Ne5 Rh4 material is level and Black is winning. After Ne5 the move that punished f5 is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

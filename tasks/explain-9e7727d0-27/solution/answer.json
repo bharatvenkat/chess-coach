@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Bb7",
+    "line": [
+      "Bb7",
+      "Qxf8#"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": "opponent",
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rd8",
+      "line": [
+        "Rd8",
+        "Ne2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rd8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rd8 the move that punished Bb7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Bb7 was the mistake. After Bb7 Qxf8# Black is checkmated. Rd8 was better: after Rd8 Ne2 material is level and Black is better. After Rd8 the move that punished Bb7 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

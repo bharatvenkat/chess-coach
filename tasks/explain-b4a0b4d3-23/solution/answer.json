@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "a6",
+    "line": [
+      "a6",
+      "Bc6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "O-O",
+      "line": [
+        "O-O",
+        "Rfc1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "O-O",
+          "Bc6",
+          "Rac8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After O-O the same idea Bc6 no longer works: after O-O Bc6 Rac8 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "a6 was the mistake. After a6 Bc6 material is level and Black is worse. O-O was better: after O-O Rfc1 material is level and Black is equal. After O-O the same idea Bc6 no longer works: after O-O Bc6 Rac8 material is level and Black is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

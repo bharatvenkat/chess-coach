@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "f5",
+    "line": [
+      "f5",
+      "Ng3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rc2",
+      "line": [
+        "Rc2",
+        "Rb1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rc2",
+          "Ng3",
+          "Rxb2"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rc2 the same idea Ng3 no longer works: after Rc2 Ng3 Rxb2 Black is up 1 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "f5 was the mistake. After f5 Ng3 material is level and Black is worse. Rc2 was better: after Rc2 Rb1 material is level and Black is equal. After Rc2 the same idea Ng3 no longer works: after Rc2 Ng3 Rxb2 Black is up 1 points of material and equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

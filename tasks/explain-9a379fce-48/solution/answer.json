@@ -1,0 +1,44 @@
+{
+  "played": {
+    "move": "Bf3",
+    "line": [
+      "Bf3",
+      "a3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bc7",
+      "line": [
+        "Bc7",
+        "Rab5",
+        "Bxb5",
+        "Nxb5"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "trappedPiece"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Bc7 wins on the spot: after Bc7 Rab5 Bxb5 Nxb5 White is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Bf3 was the mistake. After Bf3 a3 material is level and White is worse. Bc7 was better: after Bc7 Rab5 Bxb5 Nxb5 White is up 2 points of material and better. Bc7 wins on the spot: after Bc7 Rab5 Bxb5 Nxb5 White is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

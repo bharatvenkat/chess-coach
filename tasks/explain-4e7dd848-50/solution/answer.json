@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "Kh2",
+    "line": [
+      "Kh2",
+      "Qg3+",
+      "Kg1",
+      "Rc1+",
+      "Qd1",
+      "Rxd1+"
+    ],
+    "outcome": {
+      "material": -9,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qf3",
+      "line": [
+        "Qf3",
+        "Qg3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qf3",
+          "Qg3",
+          "Qxg3",
+          "Rxg3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Qf3 the same idea Qg3 no longer works: after Qf3 Qg3 Qxg3 Rxg3 material is level and White is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kh2 was the mistake. After Kh2 Qg3+ Kg1 Rc1+ Qd1 Rxd1+ White is down 9 points of material and losing. Qf3 was better: after Qf3 Qg3 material is level and White is better. After Qf3 the same idea Qg3 no longer works: after Qf3 Qg3 Qxg3 Rxg3 material is level and White is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rxf4",
+    "line": [
+      "Rxf4",
+      "g5"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "exf4",
+      "line": [
+        "exf4",
+        "Qe2"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "exf4",
+          "g5",
+          "fxe5"
+        ],
+        "outcome": {
+          "material": 10,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After exf4 the same idea g5 no longer works: after exf4 g5 fxe5 White is up 10 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxf4 was the mistake. After Rxf4 g5 White is up 1 points of material and losing. exf4 was better: after exf4 Qe2 White is up 1 points of material and worse. After exf4 the same idea g5 no longer works: after exf4 g5 fxe5 White is up 10 points of material and winning.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Rxe6",
+    "line": [
+      "Rxe6",
+      "fxe6"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qc7",
+      "line": [
+        "Qc7",
+        "Re8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qc7"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qc7 the move that punished Rxe6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxe6 was the mistake. After Rxe6 fxe6 White is down 2 points of material and worse. Qc7 was better: after Qc7 Re8 material is level and White is equal. After Qc7 the move that punished Rxe6 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Bg5",
+    "line": [
+      "Bg5",
+      "O-O"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxg7+",
+      "line": [
+        "Nxg7+",
+        "Ke7"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nxg7+"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Nxg7+ the move that punished Bg5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Bg5 was the mistake. After Bg5 O-O material is level and White is equal. Nxg7+ was better: after Nxg7+ Ke7 White is up 1 points of material and better. After Nxg7+ the move that punished Bg5 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

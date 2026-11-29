@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Nxd5",
+    "line": [
+      "Nxd5",
+      "cxd5",
+      "Bxd3"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "e4",
+      "line": [
+        "e4",
+        "Be2",
+        "g5",
+        "Nf3",
+        "exf3"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "trappedPiece"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "e4 wins on the spot: after e4 Be2 g5 Nf3 exf3 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Nxd5 was the mistake. After Nxd5 cxd5 Bxd3 Black is up 1 points of material and equal. e4 was better: after e4 Be2 g5 Nf3 exf3 Black is up 3 points of material and better. e4 wins on the spot: after e4 Be2 g5 Nf3 exf3 Black is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

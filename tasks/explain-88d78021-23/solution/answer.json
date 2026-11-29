@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "e5",
+    "line": [
+      "e5",
+      "Bb5+",
+      "Bd7",
+      "Qxd4",
+      "Bxb5"
+    ],
+    "outcome": {
+      "material": -6,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "discoveredAttack"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qd5",
+      "line": [
+        "Qd5",
+        "f4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qd5",
+          "Bb5+",
+          "Qxb5"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Qd5 the same idea Bb5+ no longer works: after Qd5 Bb5+ Qxb5 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "e5 was the mistake. After e5 Bb5+ Bd7 Qxd4 Bxb5 Black is down 6 points of material and losing. Qd5 was better: after Qd5 f4 material is level and Black is equal. After Qd5 the same idea Bb5+ no longer works: after Qd5 Bb5+ Qxb5 Black is up 3 points of material and better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

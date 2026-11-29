@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "Rc2",
+    "line": [
+      "Rc2",
+      "Rxg4+",
+      "Kf1",
+      "Rxg6",
+      "hxg6"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "f3",
+      "line": [
+        "f3",
+        "Re6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "f3",
+          "Rxg4+",
+          "Qxg4"
+        ],
+        "outcome": {
+          "material": 4,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After f3 the same idea Rxg4+ no longer works: after f3 Rxg4+ Qxg4 White is up 4 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rc2 was the mistake. After Rc2 Rxg4+ Kf1 Rxg6 hxg6 White is down 5 points of material and losing. f3 was better: after f3 Re6 material is level and White is equal. After f3 the same idea Rxg4+ no longer works: after f3 Rxg4+ Qxg4 White is up 4 points of material and better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

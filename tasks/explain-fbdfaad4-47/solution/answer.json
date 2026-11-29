@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "Nxa4",
+    "line": [
+      "Nxa4",
+      "Rxc2"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ne2+",
+      "line": [
+        "Ne2+",
+        "Kf1",
+        "Nxc1"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Ne2+ wins on the spot: after Ne2+ Kf1 Nxc1 Black is up 5 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Nxa4 was the mistake. After Nxa4 Rxc2 material is level and Black is worse. Ne2+ was better: after Ne2+ Kf1 Nxc1 Black is up 5 points of material and better. Ne2+ wins on the spot: after Ne2+ Kf1 Nxc1 Black is up 5 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

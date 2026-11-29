@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qb6",
+    "line": [
+      "Qb6",
+      "Rd7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qc7",
+      "line": [
+        "Qc7",
+        "Rc1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qc7",
+          "Rd7",
+          "Qxd7"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qc7 the same idea Rd7 no longer works: after Qc7 Rd7 Qxd7 Black is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qb6 was the mistake. After Qb6 Rd7 material is level and Black is worse. Qc7 was better: after Qc7 Rc1 material is level and Black is equal. After Qc7 the same idea Rd7 no longer works: after Qc7 Rd7 Qxd7 Black is up 5 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

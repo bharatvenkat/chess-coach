@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Rd1",
+    "line": [
+      "Rd1",
+      "Rxc1"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "b3",
+      "line": [
+        "b3",
+        "Rxc1",
+        "Rbxc1"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "b3",
+          "Rxc1",
+          "Rbxc1"
+        ],
+        "outcome": {
+          "material": 2,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After b3 the same idea Rxc1 no longer works: after b3 Rxc1 Rbxc1 White is up 2 points of material and worse."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rd1 was the mistake. After Rd1 Rxc1 White is down 3 points of material and losing. b3 was better: after b3 Rxc1 Rbxc1 White is up 2 points of material and worse. After b3 the same idea Rxc1 no longer works: after b3 Rxc1 Rbxc1 White is up 2 points of material and worse.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "f5",
+    "line": [
+      "f5",
+      "exf5"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bd7",
+      "line": [
+        "Bd7",
+        "Bc4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bd7"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bd7 the move that punished f5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "f5 was the mistake. After f5 exf5 Black is down 1 points of material and worse. Bd7 was better: after Bd7 Bc4 material is level and Black is equal. After Bd7 the move that punished f5 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

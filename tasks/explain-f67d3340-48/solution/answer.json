@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Nxa6",
+    "line": [
+      "Nxa6",
+      "e4"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nb3",
+      "line": [
+        "Nb3",
+        "Ba5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nb3",
+          "e4",
+          "Nxd2"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Nb3 the same idea e4 no longer works: after Nb3 e4 Nxd2 White is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Nxa6 was the mistake. After Nxa6 e4 White is up 1 points of material and worse. Nb3 was better: after Nb3 Ba5 material is level and White is better. After Nb3 the same idea e4 no longer works: after Nb3 e4 Nxd2 White is up 3 points of material and better.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

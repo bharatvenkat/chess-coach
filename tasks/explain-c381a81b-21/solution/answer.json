@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "f6",
+    "line": [
+      "f6",
+      "d5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "cxd4",
+      "line": [
+        "cxd4",
+        "exd4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "cxd4"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After cxd4 the move that punished f6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "f6 was the mistake. After f6 d5 material is level and Black is worse. cxd4 was better: after cxd4 exd4 material is level and Black is equal. After cxd4 the move that punished f6 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

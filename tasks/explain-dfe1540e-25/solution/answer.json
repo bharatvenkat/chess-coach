@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "e6",
+    "line": [
+      "e6",
+      "Bxd6"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "cxb4",
+      "line": [
+        "cxb4",
+        "Ne2"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "cxb4",
+          "Bxd6",
+          "exd6"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After cxb4 the same idea Bxd6 no longer works: after cxb4 Bxd6 exd6 Black is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "e6 was the mistake. After e6 Bxd6 Black is down 1 points of material and worse. cxb4 was better: after cxb4 Ne2 Black is up 1 points of material and better. After cxb4 the same idea Bxd6 no longer works: after cxb4 Bxd6 exd6 Black is up 3 points of material and winning.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

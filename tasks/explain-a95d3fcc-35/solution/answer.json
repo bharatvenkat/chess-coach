@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Be6",
+    "line": [
+      "Be6",
+      "Bxa8",
+      "Rxa8"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rb8",
+      "line": [
+        "Rb8",
+        "c4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rb8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rb8 the move that punished Be6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Be6 was the mistake. After Be6 Bxa8 Rxa8 Black is down 2 points of material and losing. Rb8 was better: after Rb8 c4 material is level and Black is equal. After Rb8 the move that punished Be6 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

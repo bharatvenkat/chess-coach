@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Re7",
+    "line": [
+      "Re7",
+      "Nxe7+",
+      "Nxe7"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rcc8",
+      "line": [
+        "Rcc8",
+        "Rcb1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rcc8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rcc8 the move that punished Re7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Re7 was the mistake. After Re7 Nxe7+ Nxe7 Black is down 2 points of material and worse. Rcc8 was better: after Rcc8 Rcb1 material is level and Black is equal. After Rcc8 the move that punished Re7 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

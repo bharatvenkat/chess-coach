@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kf6",
+    "line": [
+      "Kf6",
+      "Rxb4"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rb5",
+      "line": [
+        "Rb5",
+        "Ra4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rb5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rb5 the move that punished Kf6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Kf6 was the mistake. After Kf6 Rxb4 Black is down 5 points of material and losing. Rb5 was better: after Rb5 Ra4 material is level and Black is equal. After Rb5 the move that punished Kf6 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

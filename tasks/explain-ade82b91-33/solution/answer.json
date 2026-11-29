@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Nh4",
+    "line": [
+      "Nh4",
+      "Qc3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qg5",
+      "line": [
+        "Qg5",
+        "Nd4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qg5",
+          "Qc3",
+          "Qh6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qg5 the same idea Qc3 no longer works: after Qg5 Qc3 Qh6 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nh4 was the mistake. After Nh4 Qc3 material is level and Black is worse. Qg5 was better: after Qg5 Nd4 material is level and Black is equal. After Qg5 the same idea Qc3 no longer works: after Qg5 Qc3 Qh6 material is level and Black is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

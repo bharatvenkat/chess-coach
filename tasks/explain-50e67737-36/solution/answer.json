@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Rxd7",
+    "line": [
+      "Rxd7",
+      "Nb6"
+    ],
+    "outcome": {
+      "material": 3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qb3",
+      "line": [
+        "Qb3",
+        "Rb8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qb3",
+          "N5b6",
+          "Rxb6",
+          "Nxb6",
+          "Qxb6"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Qb3 the same idea N5b6 no longer works: after Qb3 N5b6 Rxb6 Nxb6 Qxb6 White is up 1 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxd7 was the mistake. After Rxd7 Nb6 White is up 3 points of material and worse. Qb3 was better: after Qb3 Rb8 material is level and White is better. After Qb3 the same idea N5b6 no longer works: after Qb3 N5b6 Rxb6 Nxb6 Qxb6 White is up 1 points of material and better.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

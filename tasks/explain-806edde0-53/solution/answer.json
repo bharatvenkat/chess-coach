@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "Kd7",
+    "line": [
+      "Kd7",
+      "Rd1"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ne2+",
+      "line": [
+        "Ne2+",
+        "Kf1",
+        "Nxc1"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Ne2+ wins on the spot: after Ne2+ Kf1 Nxc1 Black is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Kd7 was the mistake. After Kd7 Rd1 material is level and Black is better. Ne2+ was better: after Ne2+ Kf1 Nxc1 Black is up 5 points of material and winning. Ne2+ wins on the spot: after Ne2+ Kf1 Nxc1 Black is up 5 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

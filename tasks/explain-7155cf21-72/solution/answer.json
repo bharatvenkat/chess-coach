@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Nh6",
+    "line": [
+      "Nh6",
+      "Re6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "g4",
+      "line": [
+        "g4",
+        "Be6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "g4",
+          "Re6",
+          "Rc8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After g4 the same idea Re6 no longer works: after g4 Re6 Rc8 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nh6 was the mistake. After Nh6 Re6 material is level and White is worse. g4 was better: after g4 Be6 material is level and White is equal. After g4 the same idea Re6 no longer works: after g4 Re6 Rc8 material is level and White is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

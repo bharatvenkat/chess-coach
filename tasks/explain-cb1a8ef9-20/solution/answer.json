@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Re1",
+    "line": [
+      "Re1",
+      "Qxe1+"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "c5",
+      "line": [
+        "c5",
+        "Re8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "c5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After c5 the move that punished Re1 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Re1 was the mistake. After Re1 Qxe1+ White is down 5 points of material and worse. c5 was better: after c5 Re8 material is level and White is better. After c5 the move that punished Re1 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

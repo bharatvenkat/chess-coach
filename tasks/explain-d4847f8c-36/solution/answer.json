@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rfd1",
+    "line": [
+      "Rfd1",
+      "Rxc1",
+      "Rxc1",
+      "Nxd3"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxc8",
+      "line": [
+        "Rxc8",
+        "Qxc8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxc8"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rxc8 the move that punished Rfd1 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rfd1 was the mistake. After Rfd1 Rxc1 Rxc1 Nxd3 White is down 3 points of material and losing. Rxc8 was better: after Rxc8 Qxc8 material is level and White is equal. After Rxc8 the move that punished Rfd1 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

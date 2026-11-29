@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "a3",
+    "line": [
+      "a3",
+      "Bxc3+"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bb5+",
+      "line": [
+        "Bb5+",
+        "Bd7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bb5+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bb5+ the move that punished a3 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "a3 was the mistake. After a3 Bxc3+ White is down 3 points of material and worse. Bb5+ was better: after Bb5+ Bd7 material is level and White is equal. After Bb5+ the move that punished a3 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

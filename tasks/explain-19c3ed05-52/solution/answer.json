@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Nd7",
+    "line": [
+      "Nd7",
+      "Rxb3"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "e5",
+      "line": [
+        "e5",
+        "Nxe5"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "e5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After e5 the move that punished Nd7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nd7 was the mistake. After Nd7 Rxb3 White is down 3 points of material and worse. e5 was better: after e5 Nxe5 White is down 1 points of material and equal. After e5 the move that punished Nd7 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

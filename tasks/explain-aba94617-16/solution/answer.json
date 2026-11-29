@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "h4",
+    "line": [
+      "h4",
+      "Nd4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Na3",
+      "line": [
+        "Na3",
+        "h6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Na3",
+          "Nd4",
+          "Qg2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Na3 the same idea Nd4 no longer works: after Na3 Nd4 Qg2 material is level and White is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "h4 was the mistake. After h4 Nd4 material is level and White is worse. Na3 was better: after Na3 h6 material is level and White is equal. After Na3 the same idea Nd4 no longer works: after Na3 Nd4 Qg2 material is level and White is better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

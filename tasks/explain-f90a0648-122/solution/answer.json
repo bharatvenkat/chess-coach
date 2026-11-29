@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rxg2",
+    "line": [
+      "Rxg2",
+      "Qxc7"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "R7c3",
+      "line": [
+        "R7c3",
+        "g5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "R7c3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After R7c3 the move that punished Rxg2 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxg2 was the mistake. After Rxg2 Qxc7 White is down 4 points of material and worse. R7c3 was better: after R7c3 g5 material is level and White is equal. After R7c3 the move that punished Rxg2 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

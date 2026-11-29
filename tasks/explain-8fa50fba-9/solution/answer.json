@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "e6",
+    "line": [
+      "e6",
+      "Qa4+",
+      "Nc6",
+      "Qxg4"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nc6",
+      "line": [
+        "Nc6",
+        "Nc3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nc6",
+          "Qa4",
+          "Qd7"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nc6 the same idea Qa4 no longer works: after Nc6 Qa4 Qd7 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "e6 was the mistake. After e6 Qa4+ Nc6 Qxg4 Black is down 3 points of material and worse. Nc6 was better: after Nc6 Nc3 material is level and Black is equal. After Nc6 the same idea Qa4 no longer works: after Nc6 Qa4 Qd7 material is level and Black is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rc8",
+    "line": [
+      "Rc8",
+      "Qg3+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "h6",
+      "line": [
+        "h6",
+        "Qb7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "h6",
+          "Qg3+",
+          "Kh7"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After h6 the same idea Qg3+ no longer works: after h6 Qg3+ Kh7 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rc8 was the mistake. After Rc8 Qg3+ material is level and Black is worse. h6 was better: after h6 Qb7 material is level and Black is equal. After h6 the same idea Qg3+ no longer works: after h6 Qg3+ Kh7 material is level and Black is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

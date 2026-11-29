@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qe2",
+    "line": [
+      "Qe2",
+      "Nxf3+"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rg3",
+      "line": [
+        "Rg3",
+        "d5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rg3",
+          "Nxf3+",
+          "Qxf3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rg3 the same idea Nxf3+ no longer works: after Rg3 Nxf3+ Qxf3 material is level and White is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qe2 was the mistake. After Qe2 Nxf3+ White is down 3 points of material and worse. Rg3 was better: after Rg3 d5 material is level and White is better. After Rg3 the same idea Nxf3+ no longer works: after Rg3 Nxf3+ Qxf3 material is level and White is better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

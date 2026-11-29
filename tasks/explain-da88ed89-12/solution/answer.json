@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qb3",
+    "line": [
+      "Qb3",
+      "Na5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "d5",
+      "line": [
+        "d5",
+        "Na5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "d5",
+          "Na5",
+          "Bd3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After d5 the same idea Na5 no longer works: after d5 Na5 Bd3 material is level and White is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qb3 was the mistake. After Qb3 Na5 material is level and White is equal. d5 was better: after d5 Na5 material is level and White is better. After d5 the same idea Na5 no longer works: after d5 Na5 Bd3 material is level and White is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

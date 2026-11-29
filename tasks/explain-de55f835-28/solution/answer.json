@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "fxe5",
+    "line": [
+      "fxe5",
+      "Nxe2+"
+    ],
+    "outcome": {
+      "material": -8,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qf2",
+      "line": [
+        "Qf2",
+        "Nf5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qf2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qf2 the move that punished fxe5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "fxe5 was the mistake. After fxe5 Nxe2+ White is down 8 points of material and losing. Qf2 was better: after Qf2 Nf5 material is level and White is equal. After Qf2 the move that punished fxe5 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

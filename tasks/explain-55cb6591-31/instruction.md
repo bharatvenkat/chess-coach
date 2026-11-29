@@ -57,7 +57,7 @@ Everything is from Black's point of view, since Black made the mistake.
 - Every line starts from the position before the mistake, and its first move is the move being discussed.
 - A line is evidence only if the side it argues against plays well. In `played.line`, Black's moves after the mistake must be good defensive moves. In `better[].line` and `why_better.line`, the opponent's moves must be good moves. The exception is the opponent's punishing move in `why_better.line`, which is the move being tested.
 - `played.line` must show the opponent getting as much out of the mistake as the engine says is possible. `better[].line` must show Black holding what the engine says the better move is worth.
-- End each line at a quiet position, after any exchange of pieces has finished. At most 12 moves per line.
+- End each line at a quiet position, after any exchange of pieces has finished. At most 12 moves per line, counting both sides' moves (a line longer than 12 makes the whole answer invalid).
 
 ### Outcomes
 
@@ -71,8 +71,8 @@ Each `outcome` describes the position at the end of its line:
 
 - `better` holds one or two moves. Each must be about as good as the engine's best move, and not the move that was played.
 - `why_better.kind` is one of:
-  - `refutation_fails`: the reply that punished the mistake does not work after the better move. `why_better.line` is the better move, then that same reply, then how Black deals with it. If the reply is no longer a legal move at all, the line is just the better move.
-  - `wins_material` or `mate`: the better move wins by force. The evidence is the better move's own `line` and `outcome`, so leave `why_better.line` and `why_better.outcome` out.
+  - `refutation_fails`: the reply that punished the mistake does not work after the better move. `why_better.line` is the better move, then that same reply, then how Black deals with it. If the reply can no longer be played (it is illegal, or it was a capture and the piece it took is no longer there), the line can be just the better move.
+  - `wins_material` or `mate`: the better move wins by force. The evidence is the better move's own `line` and `outcome`, so leave `why_better.line` and `why_better.outcome` out. Keep `why_better.kind` and `why_better.text`: every `better` move needs a `why_better` with both.
   - `other`: none of the above. This earns no credit for the "why".
 - A second better move and `other_candidates` (tempting moves that also fail, each with a line showing why) are optional. They earn nothing extra, and a false one costs points.
 

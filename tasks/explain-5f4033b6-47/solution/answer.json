@@ -1,0 +1,55 @@
+{
+  "played": {
+    "move": "Qg4",
+    "line": [
+      "Qg4",
+      "Qc8+",
+      "Rd8",
+      "Ne7+",
+      "Bxe7",
+      "Qxg4"
+    ],
+    "outcome": {
+      "material": -6,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "discoveredAttack",
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rbd2",
+      "line": [
+        "Rbd2",
+        "Rae1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rbd2",
+          "Qc8+",
+          "Rd8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rbd2 the same idea Qc8+ no longer works: after Rbd2 Qc8+ Rd8 material is level and Black is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qg4 was the mistake. After Qg4 Qc8+ Rd8 Ne7+ Bxe7 Qxg4 Black is down 6 points of material and losing. Rbd2 was better: after Rbd2 Rae1 material is level and Black is equal. After Rbd2 the same idea Qc8+ no longer works: after Rbd2 Qc8+ Rd8 material is level and Black is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

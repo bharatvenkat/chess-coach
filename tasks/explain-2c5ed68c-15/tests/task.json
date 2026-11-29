@@ -1,0 +1,25 @@
+{
+  "id": "2c5ed68c-1e6c-11f1-8095-cd1a0401000f:15",
+  "start_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "history": [
+    "g1f3",
+    "c7c5",
+    "b1c3",
+    "b8c6",
+    "e2e4",
+    "d7d6",
+    "f1c4",
+    "e7e6",
+    "d2d3",
+    "g8f6",
+    "h2h3",
+    "f8e7",
+    "e1g1",
+    "e8g8",
+    "c1e3"
+  ],
+  "played": "Na5",
+  "shape": "missed_win",
+  "mistake_type": "missed_win",
+  "player_rating": 1637
+}

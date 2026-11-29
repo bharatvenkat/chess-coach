@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Qxc5",
+    "line": [
+      "Qxc5",
+      "Rxc5"
+    ],
+    "outcome": {
+      "material": -8,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qc7+",
+      "line": [
+        "Qc7+",
+        "Kg6",
+        "Qxe5"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qc7+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qc7+ the move that punished Qxc5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Qxc5 was the mistake. After Qxc5 Rxc5 White is down 8 points of material and losing. Qc7+ was better: after Qc7+ Kg6 Qxe5 White is up 1 points of material and winning. After Qc7+ the move that punished Qxc5 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

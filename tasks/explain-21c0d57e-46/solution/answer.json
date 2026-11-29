@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "f3",
+    "line": [
+      "f3",
+      "Nd6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ra1",
+      "line": [
+        "Ra1",
+        "Rg6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ra1",
+          "Nd6",
+          "Bf3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Ra1 the same idea Nd6 no longer works: after Ra1 Nd6 Bf3 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "f3 was the mistake. After f3 Nd6 material is level and White is worse. Ra1 was better: after Ra1 Rg6 material is level and White is equal. After Ra1 the same idea Nd6 no longer works: after Ra1 Nd6 Bf3 material is level and White is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

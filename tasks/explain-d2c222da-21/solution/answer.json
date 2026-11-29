@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Nxe5",
+    "line": [
+      "Nxe5",
+      "Qxa8+"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qxe5",
+      "line": [
+        "Qxe5",
+        "Rc1"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qxe5"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qxe5 the move that punished Nxe5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Nxe5 was the mistake. After Nxe5 Qxa8+ Black is down 4 points of material and losing. Qxe5 was better: after Qxe5 Rc1 Black is up 1 points of material and equal. After Qxe5 the move that punished Nxe5 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

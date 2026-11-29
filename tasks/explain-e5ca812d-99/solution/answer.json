@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Ke8",
+    "line": [
+      "Ke8",
+      "Qxd2"
+    ],
+    "outcome": {
+      "material": -9,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qxh6",
+      "line": [
+        "Qxh6",
+        "Ra8+"
+      ],
+      "outcome": {
+        "material": 9,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qxh6"
+        ],
+        "outcome": {
+          "material": 9,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Qxh6 the move that punished Ke8 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Ke8 was the mistake. After Ke8 Qxd2 Black is down 9 points of material and losing. Qxh6 was better: after Qxh6 Ra8+ Black is up 9 points of material and better. After Qxh6 the move that punished Ke8 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Re4+",
+    "line": [
+      "Re4+",
+      "Kxe4"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Ra5",
+      "line": [
+        "Ra5",
+        "Rd7+"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ra5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Ra5 the move that punished Re4+ is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Re4+ was the mistake. After Re4+ Kxe4 Black is down 5 points of material and losing. Ra5 was better: after Ra5 Rd7+ material is level and Black is worse. After Ra5 the move that punished Re4+ is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

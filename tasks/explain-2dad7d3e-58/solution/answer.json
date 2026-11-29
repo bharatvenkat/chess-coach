@@ -1,0 +1,45 @@
+{
+  "played": {
+    "move": "g3",
+    "line": [
+      "g3",
+      "Rxe6"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "e7+",
+      "line": [
+        "e7+",
+        "Kg8",
+        "exd8=Q+",
+        "Rxd8"
+      ],
+      "outcome": {
+        "material": 4,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "fork",
+        "promotion"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "e7+ wins on the spot: after e7+ Kg8 exd8=Q+ Rxd8 White is up 4 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "g3 was the mistake. After g3 Rxe6 White is down 1 points of material and equal. e7+ was better: after e7+ Kg8 exd8=Q+ Rxd8 White is up 4 points of material and winning. e7+ wins on the spot: after e7+ Kg8 exd8=Q+ Rxd8 White is up 4 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

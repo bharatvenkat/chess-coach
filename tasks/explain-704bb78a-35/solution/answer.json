@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Bb7",
+    "line": [
+      "Bb7",
+      "Rd7",
+      "Bxe4",
+      "Rxe4"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Ng6",
+      "line": [
+        "Ng6",
+        "h4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ng6",
+          "Rd7",
+          "Bxd7"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Ng6 the same idea Rd7 no longer works: after Ng6 Rd7 Bxd7 Black is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Bb7 was the mistake. After Bb7 Rd7 Bxe4 Rxe4 Black is down 2 points of material and losing. Ng6 was better: after Ng6 h4 material is level and Black is equal. After Ng6 the same idea Rd7 no longer works: after Ng6 Rd7 Bxd7 Black is up 5 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Nxb4",
+    "line": [
+      "Nxb4",
+      "Ne5"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxf3",
+      "line": [
+        "Bxf3",
+        "Bxf3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bxf3"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bxf3 the move that punished Nxb4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Nxb4 was the mistake. After Nxb4 Ne5 Black is up 1 points of material and losing. Bxf3 was better: after Bxf3 Bxf3 material is level and Black is equal. After Bxf3 the move that punished Nxb4 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

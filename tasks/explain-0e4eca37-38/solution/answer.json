@@ -1,0 +1,55 @@
+{
+  "played": {
+    "move": "Nb1",
+    "line": [
+      "Nb1",
+      "Na1+",
+      "Kd2",
+      "Ne4+",
+      "Kd3",
+      "Nxg5",
+      "hxg5"
+    ],
+    "outcome": {
+      "material": -6,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "h5",
+      "line": [
+        "h5",
+        "f6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "h5",
+          "Na1+",
+          "Kb1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After h5 the same idea Na1+ no longer works: after h5 Na1+ Kb1 material is level and White is winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nb1 was the mistake. After Nb1 Na1+ Kd2 Ne4+ Kd3 Nxg5 hxg5 White is down 6 points of material and worse. h5 was better: after h5 f6 material is level and White is winning. After h5 the same idea Na1+ no longer works: after h5 Na1+ Kb1 material is level and White is winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

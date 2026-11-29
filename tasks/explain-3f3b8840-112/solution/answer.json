@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Rxh5",
+    "line": [
+      "Rxh5",
+      "Bf3+",
+      "Kxf5",
+      "Bxh5"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "discoveredAttack"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nxe4",
+      "line": [
+        "Nxe4",
+        "Rxe4+"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nxe4"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nxe4 the move that punished Rxh5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxh5 was the mistake. After Rxh5 Bf3+ Kxf5 Bxh5 White is down 3 points of material and worse. Nxe4 was better: after Nxe4 Rxe4+ material is level and White is equal. After Nxe4 the move that punished Rxh5 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

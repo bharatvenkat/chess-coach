@@ -1,0 +1,44 @@
+{
+  "played": {
+    "move": "Rxf3",
+    "line": [
+      "Rxf3",
+      "Nd7"
+    ],
+    "outcome": {
+      "material": 3,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "exf6",
+      "line": [
+        "exf6",
+        "Bxf6",
+        "Rxf3"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "intermezzo",
+        "pin"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "exf6 wins on the spot: after exf6 Bxf6 Rxf3 White is up 5 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rxf3 was the mistake. After Rxf3 Nd7 White is up 3 points of material and equal. exf6 was better: after exf6 Bxf6 Rxf3 White is up 5 points of material and better. exf6 wins on the spot: after exf6 Bxf6 Rxf3 White is up 5 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

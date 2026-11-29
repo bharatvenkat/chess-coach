@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Qxb2",
+    "line": [
+      "Qxb2",
+      "Bxh7+",
+      "Kxh7",
+      "Qxd8"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "discoveredAttack"
+    ]
+  },
+  "better": [
+    {
+      "move": "Na6",
+      "line": [
+        "Na6",
+        "Qb1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Na6",
+          "Bxh7+",
+          "Kxh7"
+        ],
+        "outcome": {
+          "material": 2,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Na6 the same idea Bxh7+ no longer works: after Na6 Bxh7+ Kxh7 Black is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Qxb2 was the mistake. After Qxb2 Bxh7+ Kxh7 Qxd8 Black is down 2 points of material and worse. Na6 was better: after Na6 Qb1 material is level and Black is equal. After Na6 the same idea Bxh7+ no longer works: after Na6 Bxh7+ Kxh7 Black is up 2 points of material and better.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

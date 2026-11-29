@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Kf1",
+    "line": [
+      "Kf1",
+      "Rh8",
+      "Rxf3",
+      "exf3"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxf3",
+      "line": [
+        "Rxf3",
+        "exf3+"
+      ],
+      "outcome": {
+        "material": -2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxf3",
+          "Rh8",
+          "Rf7"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Rxf3 the same idea Rh8 no longer works: after Rxf3 Rh8 Rf7 White is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kf1 was the mistake. After Kf1 Rh8 Rxf3 exf3 White is down 2 points of material and equal. Rxf3 was better: after Rxf3 exf3+ White is down 2 points of material and better. After Rxf3 the same idea Rh8 no longer works: after Rxf3 Rh8 Rf7 White is up 3 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Rf1",
+    "line": [
+      "Rf1",
+      "Rad8"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bc5",
+      "line": [
+        "Bc5",
+        "Rfd8",
+        "Qxd8+",
+        "Rxd8",
+        "Bxb4",
+        "axb4"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Bc5 wins on the spot: after Bc5 Rfd8 Qxd8+ Rxd8 Bxb4 axb4 White is up 2 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rf1 was the mistake. After Rf1 Rad8 material is level and White is worse. Bc5 was better: after Bc5 Rfd8 Qxd8+ Rxd8 Bxb4 axb4 White is up 2 points of material and equal. Bc5 wins on the spot: after Bc5 Rfd8 Qxd8+ Rxd8 Bxb4 axb4 White is up 2 points of material and equal.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

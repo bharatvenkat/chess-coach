@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Nxd4",
+    "line": [
+      "Nxd4",
+      "Qa4+",
+      "Bd7",
+      "Qxd4"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "e6",
+      "line": [
+        "e6",
+        "Re1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "e6",
+          "Qa4",
+          "Bd7"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After e6 the same idea Qa4 no longer works: after e6 Qa4 Bd7 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Nxd4 was the mistake. After Nxd4 Qa4+ Bd7 Qxd4 Black is down 2 points of material and worse. e6 was better: after e6 Re1 material is level and Black is equal. After e6 the same idea Qa4 no longer works: after e6 Qa4 Bd7 material is level and Black is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

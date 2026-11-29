@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "O-O",
+    "line": [
+      "O-O",
+      "Qf6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxf7+",
+      "line": [
+        "Bxf7+",
+        "Rxf7",
+        "Qxd6"
+      ],
+      "outcome": {
+        "material": 7,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "discoveredAttack"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Bxf7+ wins on the spot: after Bxf7+ Rxf7 Qxd6 White is up 7 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "O-O was the mistake. After O-O Qf6 material is level and White is equal. Bxf7+ was better: after Bxf7+ Rxf7 Qxd6 White is up 7 points of material and winning. Bxf7+ wins on the spot: after Bxf7+ Rxf7 Qxd6 White is up 7 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kb5",
+    "line": [
+      "Kb5",
+      "Rc8"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kd6",
+      "line": [
+        "Kd6",
+        "e5+"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kd6",
+          "Rc8",
+          "Ra3+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Kd6 the same idea Rc8 no longer works: after Kd6 Rc8 Ra3+ material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kb5 was the mistake. After Kb5 Rc8 material is level and Black is worse. Kd6 was better: after Kd6 e5+ material is level and Black is equal. After Kd6 the same idea Rc8 no longer works: after Kd6 Rc8 Ra3+ material is level and Black is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

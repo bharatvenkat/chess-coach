@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Ke8",
+    "line": [
+      "Ke8",
+      "e6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rh1",
+      "line": [
+        "Rh1",
+        "e6",
+        "c1=R"
+      ],
+      "outcome": {
+        "material": 4,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rh1",
+          "e6",
+          "c1=R"
+        ],
+        "outcome": {
+          "material": 4,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rh1 the same idea e6 no longer works: after Rh1 e6 c1=R Black is up 4 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Ke8 was the mistake. After Ke8 e6 material is level and Black is losing. Rh1 was better: after Rh1 e6 c1=R Black is up 4 points of material and better. After Rh1 the same idea e6 no longer works: after Rh1 e6 c1=R Black is up 4 points of material and better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

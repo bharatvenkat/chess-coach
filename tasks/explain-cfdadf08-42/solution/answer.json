@@ -1,0 +1,41 @@
+{
+  "played": {
+    "move": "Nh2",
+    "line": [
+      "Nh2",
+      "Qxe2",
+      "gxh3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "gxh3",
+      "line": [
+        "gxh3",
+        "Qxh3"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "gxh3 wins on the spot: after gxh3 Qxh3 White is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Nh2 was the mistake. After Nh2 Qxe2 gxh3 material is level and White is equal. gxh3 was better: after gxh3 Qxh3 White is up 2 points of material and better. gxh3 wins on the spot: after gxh3 Qxh3 White is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

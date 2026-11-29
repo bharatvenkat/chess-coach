@@ -1,0 +1,62 @@
+{
+  "played": {
+    "move": "Qd1",
+    "line": [
+      "Qd1",
+      "Nxg6+",
+      "hxg6",
+      "g3+",
+      "Kg4",
+      "Qxg6+",
+      "Kf3",
+      "Qxh5+",
+      "Kxe3",
+      "Qxd1"
+    ],
+    "outcome": {
+      "material": -10,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "deflection",
+      "intermezzo",
+      "sacrifice",
+      "skewer"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qg7",
+      "line": [
+        "Qg7",
+        "Qxg7",
+        "Nxg7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qg7",
+          "Nxg6+",
+          "hxg6"
+        ],
+        "outcome": {
+          "material": 2,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qg7 the same idea Nxg6+ no longer works: after Qg7 Nxg6+ hxg6 Black is up 2 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qd1 was the mistake. After Qd1 Nxg6+ hxg6 g3+ Kg4 Qxg6+ Kf3 Qxh5+ Kxe3 Qxd1 Black is down 10 points of material and losing. Qg7 was better: after Qg7 Qxg7 Nxg7 material is level and Black is better. After Qg7 the same idea Nxg6+ no longer works: after Qg7 Nxg6+ hxg6 Black is up 2 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

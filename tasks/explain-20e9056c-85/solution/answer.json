@@ -1,0 +1,51 @@
+{
+  "played": {
+    "move": "a5",
+    "line": [
+      "a5",
+      "Qh8+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kg7",
+      "line": [
+        "Kg7",
+        "Qxa6"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kg7",
+          "Qh8+",
+          "Kxh8",
+          "Nxg6+",
+          "Kg7",
+          "Nxe7"
+        ],
+        "outcome": {
+          "material": -1,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Kg7 the same idea Qh8+ no longer works: after Kg7 Qh8+ Kxh8 Nxg6+ Kg7 Nxe7 Black is down 1 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "a5 was the mistake. After a5 Qh8+ material is level and Black is losing. Kg7 was better: after Kg7 Qxa6 Black is down 1 points of material and equal. After Kg7 the same idea Qh8+ no longer works: after Kg7 Qh8+ Kxh8 Nxg6+ Kg7 Nxe7 Black is down 1 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

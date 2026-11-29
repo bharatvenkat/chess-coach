@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rh4",
+    "line": [
+      "Rh4",
+      "Bg3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxe6",
+      "line": [
+        "Rxe6",
+        "Qf7"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxe6",
+          "Bg3",
+          "fxg3"
+        ],
+        "outcome": {
+          "material": 4,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rxe6 the same idea Bg3 no longer works: after Rxe6 Bg3 fxg3 White is up 4 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rh4 was the mistake. After Rh4 Bg3 material is level and White is worse. Rxe6 was better: after Rxe6 Qf7 White is up 1 points of material and equal. After Rxe6 the same idea Bg3 no longer works: after Rxe6 Bg3 fxg3 White is up 4 points of material and better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

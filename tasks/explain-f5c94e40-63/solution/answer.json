@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "axb6",
+    "line": [
+      "axb6",
+      "Ra8+",
+      "Rb8",
+      "Rxb8+"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxb6",
+      "line": [
+        "Rxb6",
+        "Rxb6",
+        "axb6"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxb6"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rxb6 the move that punished axb6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "axb6 was the mistake. After axb6 Ra8+ Rb8 Rxb8+ Black is down 4 points of material and losing. Rxb6 was better: after Rxb6 Rxb6 axb6 Black is up 1 points of material and equal. After Rxb6 the move that punished axb6 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

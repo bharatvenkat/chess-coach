@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "f6",
+    "line": [
+      "f6",
+      "g4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nf6",
+      "line": [
+        "Nf6",
+        "Ng5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nf6",
+          "g4",
+          "Ne7"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nf6 the same idea g4 no longer works: after Nf6 g4 Ne7 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "f6 was the mistake. After f6 g4 material is level and Black is worse. Nf6 was better: after Nf6 Ng5 material is level and Black is equal. After Nf6 the same idea g4 no longer works: after Nf6 g4 Ne7 material is level and Black is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

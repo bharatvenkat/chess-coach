@@ -1,0 +1,41 @@
+{
+  "played": {
+    "move": "Bxf6",
+    "line": [
+      "Bxf6",
+      "Bxh2+"
+    ],
+    "outcome": {
+      "material": 2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bb5+",
+      "line": [
+        "Bb5+",
+        "Bd7",
+        "Bxd7+"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Bb5+ wins on the spot: after Bb5+ Bd7 Bxd7+ White is up 3 points of material and worse."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Bxf6 was the mistake. After Bxf6 Bxh2+ White is up 2 points of material and worse. Bb5+ was better: after Bb5+ Bd7 Bxd7+ White is up 3 points of material and worse. Bb5+ wins on the spot: after Bb5+ Bd7 Bxd7+ White is up 3 points of material and worse.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Rf8+",
+    "line": [
+      "Rf8+",
+      "Rxf8",
+      "Nxf8"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxg7",
+      "line": [
+        "Rxg7",
+        "Kxg7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxg7"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rxg7 the move that punished Rf8+ is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Rf8+ was the mistake. After Rf8+ Rxf8 Nxf8 material is level and White is worse. Rxg7 was better: after Rxg7 Kxg7 material is level and White is better. After Rxg7 the move that punished Rf8+ is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

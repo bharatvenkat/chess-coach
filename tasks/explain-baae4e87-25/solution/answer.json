@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Qe7",
+    "line": [
+      "Qe7",
+      "Ng6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qd8",
+      "line": [
+        "Qd8",
+        "Nf3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qd8",
+          "Ng6",
+          "Nxd2",
+          "Qxd2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Qd8 the same idea Ng6 no longer works: after Qd8 Ng6 Nxd2 Qxd2 material is level and Black is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qe7 was the mistake. After Qe7 Ng6 material is level and Black is equal. Qd8 was better: after Qd8 Nf3 material is level and Black is better. After Qd8 the same idea Ng6 no longer works: after Qd8 Ng6 Nxd2 Qxd2 material is level and Black is better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

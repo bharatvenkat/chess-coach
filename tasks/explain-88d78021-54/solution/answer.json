@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "Rcd3",
+    "line": [
+      "Rcd3",
+      "Bc5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bc7+",
+      "line": [
+        "Bc7+",
+        "Ka6",
+        "Bxd8"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Bc7+ wins on the spot: after Bc7+ Ka6 Bxd8 White is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rcd3 was the mistake. After Rcd3 Bc5 material is level and White is equal. Bc7+ was better: after Bc7+ Ka6 Bxd8 White is up 5 points of material and winning. Bc7+ wins on the spot: after Bc7+ Ka6 Bxd8 White is up 5 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

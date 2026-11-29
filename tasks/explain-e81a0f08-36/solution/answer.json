@@ -1,0 +1,42 @@
+{
+  "played": {
+    "move": "dxc5",
+    "line": [
+      "dxc5",
+      "Qg6+"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxe8",
+      "line": [
+        "Qxe8",
+        "Ne7"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "hangingPiece"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qxe8 wins on the spot: after Qxe8 Ne7 White is up 5 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "dxc5 was the mistake. After dxc5 Qg6+ White is up 1 points of material and losing. Qxe8 was better: after Qxe8 Ne7 White is up 5 points of material and better. Qxe8 wins on the spot: after Qxe8 Ne7 White is up 5 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

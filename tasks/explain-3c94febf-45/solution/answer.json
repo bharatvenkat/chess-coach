@@ -1,0 +1,39 @@
+{
+  "played": {
+    "move": "Qxc3",
+    "line": [
+      "Qxc3",
+      "Qe5+"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qa3#",
+      "line": [
+        "Qa3#"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": "player",
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "mate",
+        "line": null,
+        "outcome": null,
+        "text": "Qa3# wins on the spot: after Qa3# Black delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Qxc3 was the mistake. After Qxc3 Qe5+ Black is up 1 points of material and equal. Qa3# was better: after Qa3# Black delivers checkmate. Qa3# wins on the spot: after Qa3# Black delivers checkmate.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

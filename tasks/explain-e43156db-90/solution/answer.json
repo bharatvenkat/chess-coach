@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qa2",
+    "line": [
+      "Qa2",
+      "Be5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxf6",
+      "line": [
+        "Rxf6",
+        "Qxd2+",
+        "Kf3",
+        "g4+"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxf6"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rxf6 the move that punished Qa2 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qa2 was the mistake. After Qa2 Be5 material is level and White is losing. Rxf6 was better: after Rxf6 Qxd2+ Kf3 g4+ material is level and White is equal. After Rxf6 the move that punished Qa2 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

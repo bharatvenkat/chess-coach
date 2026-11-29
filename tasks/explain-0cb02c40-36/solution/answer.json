@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Nf3",
+    "line": [
+      "Nf3",
+      "Bb3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ng4",
+      "line": [
+        "Ng4",
+        "Rd8",
+        "Nxf6+"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ng4",
+          "Bb3",
+          "Nxh6+"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Ng4 the same idea Bb3 no longer works: after Ng4 Bb3 Nxh6+ White is up 1 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nf3 was the mistake. After Nf3 Bb3 material is level and White is equal. Ng4 was better: after Ng4 Rd8 Nxf6+ White is up 1 points of material and winning. After Ng4 the same idea Bb3 no longer works: after Ng4 Bb3 Nxh6+ White is up 1 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

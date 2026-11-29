@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Nc3",
+    "line": [
+      "Nc3",
+      "Bxc3",
+      "Bxc3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nd2+",
+      "line": [
+        "Nd2+",
+        "Bxd2",
+        "Rxd2",
+        "Be2",
+        "Bxg2+",
+        "Kxg2",
+        "Rxe2+",
+        "Kg3",
+        "Rxa2"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "attraction",
+        "deflection",
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nd2+ wins on the spot: after Nd2+ Bxd2 Rxd2 Be2 Bxg2+ Kxg2 Rxe2+ Kg3 Rxa2 Black is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Nc3 was the mistake. After Nc3 Bxc3 Bxc3 material is level and Black is equal. Nd2+ was better: after Nd2+ Bxd2 Rxd2 Be2 Bxg2+ Kxg2 Rxe2+ Kg3 Rxa2 Black is up 2 points of material and better. Nd2+ wins on the spot: after Nd2+ Bxd2 Rxd2 Be2 Bxg2+ Kxg2 Rxe2+ Kg3 Rxa2 Black is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

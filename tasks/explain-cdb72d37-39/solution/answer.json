@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Nd2",
+    "line": [
+      "Nd2",
+      "Qxf5"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bg6",
+      "line": [
+        "Bg6",
+        "Rfc1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bg6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Bg6 the move that punished Nd2 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Nd2 was the mistake. After Nd2 Qxf5 Black is down 3 points of material and worse. Bg6 was better: after Bg6 Rfc1 material is level and Black is equal. After Bg6 the move that punished Nd2 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

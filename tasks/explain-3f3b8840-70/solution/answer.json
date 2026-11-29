@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Kf4",
+    "line": [
+      "Kf4",
+      "Bxg2"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "f3",
+      "line": [
+        "f3",
+        "Kg8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "f3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After f3 the move that punished Kf4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Kf4 was the mistake. After Kf4 Bxg2 White is down 1 points of material and worse. f3 was better: after f3 Kg8 material is level and White is equal. After f3 the move that punished Kf4 is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

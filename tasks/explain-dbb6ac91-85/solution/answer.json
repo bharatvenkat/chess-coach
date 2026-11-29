@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rxh4+",
+    "line": [
+      "Rxh4+",
+      "gxh4"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rxf4",
+      "line": [
+        "Rxf4",
+        "gxf4"
+      ],
+      "outcome": {
+        "material": -2,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxf4"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rxf4 the move that punished Rxh4+ is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxh4+ was the mistake. After Rxh4+ gxh4 Black is down 4 points of material and losing. Rxf4 was better: after Rxf4 gxf4 Black is down 2 points of material and equal. After Rxf4 the move that punished Rxh4+ is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

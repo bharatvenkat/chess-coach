@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Kh7",
+    "line": [
+      "Kh7",
+      "h4",
+      "Nxf3+",
+      "gxf3"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "trappedPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nh7",
+      "line": [
+        "Nh7",
+        "Kd2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nh7",
+          "h4",
+          "Nf6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nh7 the same idea h4 no longer works: after Nh7 h4 Nf6 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kh7 was the mistake. After Kh7 h4 Nxf3+ gxf3 Black is down 2 points of material and worse. Nh7 was better: after Nh7 Kd2 material is level and Black is equal. After Nh7 the same idea h4 no longer works: after Nh7 h4 Nf6 material is level and Black is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Nf2",
+    "line": [
+      "Nf2",
+      "Bxg5"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxe7",
+      "line": [
+        "Bxe7",
+        "Qxe7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bxe7"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bxe7 the move that punished Nf2 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Nf2 was the mistake. After Nf2 Bxg5 White is down 3 points of material and losing. Bxe7 was better: after Bxe7 Qxe7 material is level and White is equal. After Bxe7 the move that punished Nf2 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

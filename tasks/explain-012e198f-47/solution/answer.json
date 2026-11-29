@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Qxb2",
+    "line": [
+      "Qxb2",
+      "Qxd8+"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rd1",
+      "line": [
+        "Rd1",
+        "Rxd1",
+        "Qxd1+"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rd1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rd1 the move that punished Qxb2 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qxb2 was the mistake. After Qxb2 Qxd8+ Black is down 4 points of material and losing. Rd1 was better: after Rd1 Rxd1 Qxd1+ material is level and Black is equal. After Rd1 the move that punished Qxb2 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

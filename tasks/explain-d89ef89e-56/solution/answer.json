@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qa6",
+    "line": [
+      "Qa6",
+      "Rc1+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "f4",
+      "line": [
+        "f4",
+        "f6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "f4",
+          "Rc1+",
+          "Kh2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After f4 the same idea Rc1+ no longer works: after f4 Rc1+ Kh2 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qa6 was the mistake. After Qa6 Rc1+ material is level and White is worse. f4 was better: after f4 f6 material is level and White is equal. After f4 the same idea Rc1+ no longer works: after f4 Rc1+ Kh2 material is level and White is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

@@ -1,0 +1,58 @@
+{
+  "played": {
+    "move": "Kg1",
+    "line": [
+      "Kg1",
+      "h3",
+      "gxh3",
+      "Qd4+",
+      "Kh1",
+      "Qd1+",
+      "Kg2",
+      "Qd2+",
+      "Kg3",
+      "Qxa5"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Kf1",
+      "line": [
+        "Kf1",
+        "Qb1+"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kf1",
+          "h3",
+          "gxh3"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Kf1 the same idea h3 no longer works: after Kf1 h3 gxh3 White is up 1 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kg1 was the mistake. After Kg1 h3 gxh3 Qd4+ Kh1 Qd1+ Kg2 Qd2+ Kg3 Qxa5 White is down 4 points of material and worse. Kf1 was better: after Kf1 Qb1+ material is level and White is equal. After Kf1 the same idea h3 no longer works: after Kf1 h3 gxh3 White is up 1 points of material and equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

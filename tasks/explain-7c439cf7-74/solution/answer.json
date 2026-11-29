@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "g3+",
+    "line": [
+      "g3+",
+      "Kg4",
+      "Nxh5"
+    ],
+    "outcome": {
+      "material": 3,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxg6+",
+      "line": [
+        "Nxg6+",
+        "hxg6",
+        "g3+",
+        "Kg4",
+        "Qxg6+",
+        "Kf3",
+        "Qxh5+",
+        "Kxe3",
+        "Qxd1"
+      ],
+      "outcome": {
+        "material": 10,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "deflection",
+        "intermezzo",
+        "sacrifice",
+        "skewer"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nxg6+ wins on the spot: after Nxg6+ hxg6 g3+ Kg4 Qxg6+ Kf3 Qxh5+ Kxe3 Qxd1 White is up 10 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "g3+ was the mistake. After g3+ Kg4 Nxh5 White is up 3 points of material and equal. Nxg6+ was better: after Nxg6+ hxg6 g3+ Kg4 Qxg6+ Kf3 Qxh5+ Kxe3 Qxd1 White is up 10 points of material and winning. Nxg6+ wins on the spot: after Nxg6+ hxg6 g3+ Kg4 Qxg6+ Kf3 Qxh5+ Kxe3 Qxd1 White is up 10 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

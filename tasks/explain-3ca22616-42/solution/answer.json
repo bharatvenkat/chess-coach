@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Nd4",
+    "line": [
+      "Nd4",
+      "Qh3+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "e6+",
+      "line": [
+        "e6+",
+        "Kc8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "e6+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After e6+ the move that punished Nd4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Nd4 was the mistake. After Nd4 Qh3+ material is level and White is losing. e6+ was better: after e6+ Kc8 material is level and White is winning. After e6+ the move that punished Nd4 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

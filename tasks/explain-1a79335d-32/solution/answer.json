@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Qxa7",
+    "line": [
+      "Qxa7",
+      "Rxc1+",
+      "Bxc1"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxc8+",
+      "line": [
+        "Rxc8+",
+        "Ke7",
+        "Bb4+",
+        "Qd6",
+        "Bxd6+",
+        "Kxd6"
+      ],
+      "outcome": {
+        "material": 11,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "pin"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Rxc8+ wins on the spot: after Rxc8+ Ke7 Bb4+ Qd6 Bxd6+ Kxd6 White is up 11 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Qxa7 was the mistake. After Qxa7 Rxc1+ Bxc1 White is up 1 points of material and equal. Rxc8+ was better: after Rxc8+ Ke7 Bb4+ Qd6 Bxd6+ Kxd6 White is up 11 points of material and winning. Rxc8+ wins on the spot: after Rxc8+ Ke7 Bb4+ Qd6 Bxd6+ Kxd6 White is up 11 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

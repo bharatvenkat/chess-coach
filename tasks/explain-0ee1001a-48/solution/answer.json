@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Rfd1",
+    "line": [
+      "Rfd1",
+      "Bxg2"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "f3",
+      "line": [
+        "f3",
+        "Rb8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "f3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After f3 the move that punished Rfd1 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rfd1 was the mistake. After Rfd1 Bxg2 White is down 1 points of material and worse. f3 was better: after f3 Rb8 material is level and White is equal. After f3 the move that punished Rfd1 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

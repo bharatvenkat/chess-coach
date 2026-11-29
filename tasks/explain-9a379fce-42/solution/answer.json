@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "Rfc1",
+    "line": [
+      "Rfc1",
+      "Rb2"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxg6",
+      "line": [
+        "Nxg6",
+        "fxg6",
+        "Bxb8"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "discoveredAttack"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nxg6 wins on the spot: after Nxg6 fxg6 Bxb8 White is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rfc1 was the mistake. After Rfc1 Rb2 material is level and White is equal. Nxg6 was better: after Nxg6 fxg6 Bxb8 White is up 3 points of material and better. Nxg6 wins on the spot: after Nxg6 fxg6 Bxb8 White is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

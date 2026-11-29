@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "b5",
+    "line": [
+      "b5",
+      "Bxa8"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rb8",
+      "line": [
+        "Rb8",
+        "Nc3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rb8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rb8 the move that punished b5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "b5 was the mistake. After b5 Bxa8 Black is down 5 points of material and worse. Rb8 was better: after Rb8 Nc3 material is level and Black is better. After Rb8 the move that punished b5 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

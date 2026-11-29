@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kc7",
+    "line": [
+      "Kc7",
+      "Kxh6"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rxh5",
+      "line": [
+        "Rxh5",
+        "Kg6"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxh5"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rxh5 the move that punished Kc7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Kc7 was the mistake. After Kc7 Kxh6 White is down 5 points of material and worse. Rxh5 was better: after Rxh5 Kg6 White is up 5 points of material and equal. After Rxh5 the move that punished Kc7 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

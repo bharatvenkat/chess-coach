@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kb4",
+    "line": [
+      "Kb4",
+      "a3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "g4",
+      "line": [
+        "g4",
+        "d5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "g4",
+          "a3",
+          "Kc2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After g4 the same idea a3 no longer works: after g4 a3 Kc2 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kb4 was the mistake. After Kb4 a3 material is level and White is losing. g4 was better: after g4 d5 material is level and White is equal. After g4 the same idea a3 no longer works: after g4 a3 Kc2 material is level and White is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

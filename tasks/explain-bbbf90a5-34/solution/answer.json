@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "h3",
+    "line": [
+      "h3",
+      "Qxg3+"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qe2",
+      "line": [
+        "Qe2",
+        "Qh3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qe2",
+          "Qxg3+",
+          "hxg3"
+        ],
+        "outcome": {
+          "material": 8,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qe2 the same idea Qxg3+ no longer works: after Qe2 Qxg3+ hxg3 White is up 8 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "h3 was the mistake. After h3 Qxg3+ White is down 1 points of material and losing. Qe2 was better: after Qe2 Qh3 material is level and White is worse. After Qe2 the same idea Qxg3+ no longer works: after Qe2 Qxg3+ hxg3 White is up 8 points of material and winning.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

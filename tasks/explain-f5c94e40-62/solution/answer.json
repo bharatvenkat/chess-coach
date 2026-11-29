@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "b6",
+    "line": [
+      "b6",
+      "Rxb6"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "c5",
+      "line": [
+        "c5",
+        "Rc7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "c5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After c5 the move that punished b6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "b6 was the mistake. After b6 Rxb6 White is down 1 points of material and equal. c5 was better: after c5 Rc7 material is level and White is better. After c5 the move that punished b6 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

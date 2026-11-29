@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Rc4",
+    "line": [
+      "Rc4",
+      "Nc3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxe4",
+      "line": [
+        "Bxe4",
+        "Nxe4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bxe4"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Bxe4 the move that punished Rc4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rc4 was the mistake. After Rc4 Nc3 material is level and White is equal. Bxe4 was better: after Bxe4 Nxe4 material is level and White is winning. After Bxe4 the move that punished Rc4 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

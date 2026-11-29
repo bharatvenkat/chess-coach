@@ -1,0 +1,45 @@
+{
+  "played": {
+    "move": "g6",
+    "line": [
+      "g6",
+      "a3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxb4",
+      "line": [
+        "Bxb4",
+        "Be1",
+        "f5",
+        "Kf1",
+        "Bc5",
+        "e4",
+        "fxe4"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Bxb4 wins on the spot: after Bxb4 Be1 f5 Kf1 Bc5 e4 fxe4 Black is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "g6 was the mistake. After g6 a3 material is level and Black is equal. Bxb4 was better: after Bxb4 Be1 f5 Kf1 Bc5 e4 fxe4 Black is up 2 points of material and better. Bxb4 wins on the spot: after Bxb4 Be1 f5 Kf1 Bc5 e4 fxe4 Black is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

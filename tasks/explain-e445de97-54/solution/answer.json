@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qb7",
+    "line": [
+      "Qb7",
+      "Rh1+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "g3",
+      "line": [
+        "g3",
+        "Ra2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "g3",
+          "Rh1+",
+          "Kg2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After g3 the same idea Rh1+ no longer works: after g3 Rh1+ Kg2 material is level and White is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qb7 was the mistake. After Qb7 Rh1+ material is level and White is losing. g3 was better: after g3 Ra2 material is level and White is worse. After g3 the same idea Rh1+ no longer works: after g3 Rh1+ Kg2 material is level and White is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

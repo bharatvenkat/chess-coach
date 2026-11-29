@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "f5",
+    "line": [
+      "f5",
+      "Qg6+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ra7",
+      "line": [
+        "Ra7",
+        "Qxh6"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ra7",
+          "Qg6+",
+          "fxg6"
+        ],
+        "outcome": {
+          "material": 9,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Ra7 the same idea Qg6+ no longer works: after Ra7 Qg6+ fxg6 Black is up 9 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "f5 was the mistake. After f5 Qg6+ material is level and Black is losing. Ra7 was better: after Ra7 Qxh6 Black is down 1 points of material and equal. After Ra7 the same idea Qg6+ no longer works: after Ra7 Qg6+ fxg6 Black is up 9 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

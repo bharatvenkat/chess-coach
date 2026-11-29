@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qa5",
+    "line": [
+      "Qa5",
+      "Bxc7"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qa3",
+      "line": [
+        "Qa3",
+        "Bxc7"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qa3",
+          "Bxc7",
+          "Rd2"
+        ],
+        "outcome": {
+          "material": -1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qa3 the same idea Bxc7 no longer works: after Qa3 Bxc7 Rd2 Black is down 1 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qa5 was the mistake. After Qa5 Bxc7 Black is down 1 points of material and worse. Qa3 was better: after Qa3 Bxc7 Black is down 1 points of material and equal. After Qa3 the same idea Bxc7 no longer works: after Qa3 Bxc7 Rd2 Black is down 1 points of material and equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

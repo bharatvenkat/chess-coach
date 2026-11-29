@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "Rh6",
+    "line": [
+      "Rh6",
+      "Nf1"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qf2+",
+      "line": [
+        "Qf2+",
+        "Kh1",
+        "Qxe2"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qf2+ wins on the spot: after Qf2+ Kh1 Qxe2 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rh6 was the mistake. After Rh6 Nf1 material is level and Black is better. Qf2+ was better: after Qf2+ Kh1 Qxe2 Black is up 3 points of material and better. Qf2+ wins on the spot: after Qf2+ Kh1 Qxe2 Black is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

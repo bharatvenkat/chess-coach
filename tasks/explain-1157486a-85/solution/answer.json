@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kf7",
+    "line": [
+      "Kf7",
+      "Ra7+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kg7",
+      "line": [
+        "Kg7",
+        "Kd5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kg7",
+          "Ra7+",
+          "Kh6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Kg7 the same idea Ra7+ no longer works: after Kg7 Ra7+ Kh6 material is level and Black is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kf7 was the mistake. After Kf7 Ra7+ material is level and Black is equal. Kg7 was better: after Kg7 Kd5 material is level and Black is better. After Kg7 the same idea Ra7+ no longer works: after Kg7 Ra7+ Kh6 material is level and Black is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Nh5",
+    "line": [
+      "Nh5",
+      "Qxd7"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ne5",
+      "line": [
+        "Ne5",
+        "Qe2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ne5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Ne5 the move that punished Nh5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Nh5 was the mistake. After Nh5 Qxd7 Black is down 3 points of material and worse. Ne5 was better: after Ne5 Qe2 material is level and Black is equal. After Ne5 the move that punished Nh5 is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

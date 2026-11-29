@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Qa3",
+    "line": [
+      "Qa3",
+      "Bxe4",
+      "Nxe4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nc3",
+      "line": [
+        "Nc3",
+        "Qa6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nc3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Nc3 the move that punished Qa3 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qa3 was the mistake. After Qa3 Bxe4 Nxe4 material is level and Black is losing. Nc3 was better: after Nc3 Qa6 material is level and Black is worse. After Nc3 the move that punished Qa3 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

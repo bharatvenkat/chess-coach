@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "f4",
+    "line": [
+      "f4",
+      "Qe4+",
+      "Qd3",
+      "Qxh1+"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rhd1",
+      "line": [
+        "Rhd1",
+        "Nd7",
+        "Rxd7"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rhd1",
+          "Qe4+",
+          "fxe4"
+        ],
+        "outcome": {
+          "material": 9,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Rhd1 the same idea Qe4+ no longer works: after Rhd1 Qe4+ fxe4 White is up 9 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "f4 was the mistake. After f4 Qe4+ Qd3 Qxh1+ White is down 5 points of material and better. Rhd1 was better: after Rhd1 Nd7 Rxd7 White is up 3 points of material and winning. After Rhd1 the same idea Qe4+ no longer works: after Rhd1 Qe4+ fxe4 White is up 9 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

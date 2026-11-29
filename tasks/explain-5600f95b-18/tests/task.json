@@ -1,0 +1,28 @@
+{
+  "id": "5600f95b-00b9-11f1-88d7-5c068501000f:18",
+  "start_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "history": [
+    "e2e4",
+    "c7c5",
+    "f1c4",
+    "e7e6",
+    "d2d4",
+    "c5d4",
+    "d1d4",
+    "b8c6",
+    "d4d1",
+    "g8f6",
+    "b1c3",
+    "f8b4",
+    "d1d3",
+    "b4c3",
+    "b2c3",
+    "c6e5",
+    "d3d4",
+    "e5c4"
+  ],
+  "played": "Bg5",
+  "shape": "missed_win",
+  "mistake_type": "missed_win",
+  "player_rating": 1563
+}

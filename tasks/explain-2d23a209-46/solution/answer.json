@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "dxc5",
+    "line": [
+      "dxc5",
+      "Qxe5+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qd2",
+      "line": [
+        "Qd2",
+        "Rh8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qd2",
+          "Qxe5+",
+          "dxe5"
+        ],
+        "outcome": {
+          "material": 8,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qd2 the same idea Qxe5+ no longer works: after Qd2 Qxe5+ dxe5 White is up 8 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "dxc5 was the mistake. After dxc5 Qxe5+ material is level and White is losing. Qd2 was better: after Qd2 Rh8 material is level and White is equal. After Qd2 the same idea Qxe5+ no longer works: after Qd2 Qxe5+ dxe5 White is up 8 points of material and winning.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

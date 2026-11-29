@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "h3",
+    "line": [
+      "h3",
+      "Re1#"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": "opponent",
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rc1",
+      "line": [
+        "Rc1",
+        "Re2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rc1",
+          "Re1+",
+          "Rxe1"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Rc1 the same idea Re1+ no longer works: after Rc1 Re1+ Rxe1 White is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "h3 was the mistake. After h3 Re1# White is checkmated. Rc1 was better: after Rc1 Re2 material is level and White is equal. After Rc1 the same idea Re1+ no longer works: after Rc1 Re1+ Rxe1 White is up 5 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

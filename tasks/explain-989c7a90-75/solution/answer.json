@@ -1,0 +1,51 @@
+{
+  "played": {
+    "move": "Rc2",
+    "line": [
+      "Rc2",
+      "Rg7+",
+      "Kh6",
+      "Re7+",
+      "Kg6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "discoveredAttack"
+    ]
+  },
+  "better": [
+    {
+      "move": "h4+",
+      "line": [
+        "h4+",
+        "Kg4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "h4+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After h4+ the move that punished Rc2 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rc2 was the mistake. After Rc2 Rg7+ Kh6 Re7+ Kg6 material is level and Black is worse. h4+ was better: after h4+ Kg4 material is level and Black is equal. After h4+ the move that punished Rc2 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

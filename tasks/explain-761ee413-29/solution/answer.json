@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "Qf6",
+    "line": [
+      "Qf6",
+      "Bxa8"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Be5",
+      "line": [
+        "Be5",
+        "Bxe5",
+        "Nxe5",
+        "Bxa8",
+        "Qxa8"
+      ],
+      "outcome": {
+        "material": -2,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Be5",
+          "Bxa8",
+          "Bxd6"
+        ],
+        "outcome": {
+          "material": -2,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Be5 the same idea Bxa8 no longer works: after Be5 Bxa8 Bxd6 Black is down 2 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Qf6 was the mistake. After Qf6 Bxa8 Black is down 5 points of material and losing. Be5 was better: after Be5 Bxe5 Nxe5 Bxa8 Qxa8 Black is down 2 points of material and equal. After Be5 the same idea Bxa8 no longer works: after Be5 Bxa8 Bxd6 Black is down 2 points of material and equal.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

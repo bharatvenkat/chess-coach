@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "cxb7",
+    "line": [
+      "cxb7",
+      "Qxb7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qc5",
+      "line": [
+        "Qc5",
+        "Kg7",
+        "Nd7",
+        "Nd6",
+        "cxb7",
+        "Qxd7",
+        "b8=Q"
+      ],
+      "outcome": {
+        "material": 6,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "promotion"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qc5 wins on the spot: after Qc5 Kg7 Nd7 Nd6 cxb7 Qxd7 b8=Q White is up 6 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "cxb7 was the mistake. After cxb7 Qxb7 material is level and White is equal. Qc5 was better: after Qc5 Kg7 Nd7 Nd6 cxb7 Qxd7 b8=Q White is up 6 points of material and winning. Qc5 wins on the spot: after Qc5 Kg7 Nd7 Nd6 cxb7 Qxd7 b8=Q White is up 6 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

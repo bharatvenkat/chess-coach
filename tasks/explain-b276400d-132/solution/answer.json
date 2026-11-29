@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Kb6",
+    "line": [
+      "Kb6",
+      "Nd7+",
+      "Kc7",
+      "Kxh6"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rd6",
+      "line": [
+        "Rd6",
+        "Rxh5"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rd6",
+          "Nd7",
+          "Kxd7"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rd6 the same idea Nd7 no longer works: after Rd6 Nd7 Kxd7 White is up 3 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kb6 was the mistake. After Kb6 Nd7+ Kc7 Kxh6 White is down 5 points of material and losing. Rd6 was better: after Rd6 Rxh5 White is down 1 points of material and equal. After Rd6 the same idea Nd7 no longer works: after Rd6 Nd7 Kxd7 White is up 3 points of material and equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

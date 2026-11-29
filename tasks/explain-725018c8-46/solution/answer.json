@@ -1,0 +1,56 @@
+{
+  "played": {
+    "move": "Rf1",
+    "line": [
+      "Rf1",
+      "Qxd1",
+      "Bxd1",
+      "Bxf1",
+      "Kxf1"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rc1",
+      "line": [
+        "Rc1",
+        "Qxc1",
+        "Nxc1",
+        "Bxe1",
+        "Qxe1"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rc1",
+          "Qxd1",
+          "Rxc8+",
+          "Nf8",
+          "Bxd1"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rc1 the same idea Qxd1 no longer works: after Rc1 Qxd1 Rxc8+ Nf8 Bxd1 White is up 5 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rf1 was the mistake. After Rf1 Qxd1 Bxd1 Bxf1 Kxf1 White is down 2 points of material and losing. Rc1 was better: after Rc1 Qxc1 Nxc1 Bxe1 Qxe1 White is up 2 points of material and equal. After Rc1 the same idea Qxd1 no longer works: after Rc1 Qxd1 Rxc8+ Nf8 Bxd1 White is up 5 points of material and better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

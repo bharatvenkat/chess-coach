@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Bxb7",
+    "line": [
+      "Bxb7",
+      "Qxb7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "e6",
+      "line": [
+        "e6",
+        "Nxe6"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "e6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After e6 the move that punished Bxb7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Bxb7 was the mistake. After Bxb7 Qxb7 material is level and White is worse. e6 was better: after e6 Nxe6 White is down 1 points of material and equal. After e6 the move that punished Bxb7 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

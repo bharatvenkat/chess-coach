@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rxe3+",
+    "line": [
+      "Rxe3+",
+      "Nxe3"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nd6",
+      "line": [
+        "Nd6",
+        "Rb6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nd6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nd6 the move that punished Rxe3+ is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxe3+ was the mistake. After Rxe3+ Nxe3 Black is down 4 points of material and worse. Nd6 was better: after Nd6 Rb6 material is level and Black is equal. After Nd6 the move that punished Rxe3+ is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

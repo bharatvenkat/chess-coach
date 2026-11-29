@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "a5",
+    "line": [
+      "a5",
+      "Nxa2"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bb3",
+      "line": [
+        "Bb3",
+        "Re1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bb3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bb3 the move that punished a5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "a5 was the mistake. After a5 Nxa2 Black is down 3 points of material and worse. Bb3 was better: after Bb3 Re1 material is level and Black is equal. After Bb3 the move that punished a5 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

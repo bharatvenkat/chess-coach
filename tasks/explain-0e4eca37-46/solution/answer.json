@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Kc3",
+    "line": [
+      "Kc3",
+      "Nc5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ke3",
+      "line": [
+        "Ke3",
+        "Nd4",
+        "h6",
+        "Nf5+",
+        "Ke2",
+        "Nxh6",
+        "Rxh6"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "pin"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Ke3 wins on the spot: after Ke3 Nd4 h6 Nf5+ Ke2 Nxh6 Rxh6 White is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Kc3 was the mistake. After Kc3 Nc5 material is level and White is worse. Ke3 was better: after Ke3 Nd4 h6 Nf5+ Ke2 Nxh6 Rxh6 White is up 2 points of material and better. Ke3 wins on the spot: after Ke3 Nd4 h6 Nf5+ Ke2 Nxh6 Rxh6 White is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

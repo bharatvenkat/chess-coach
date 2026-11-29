@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Rc2",
+    "line": [
+      "Rc2",
+      "Rxc2+",
+      "Kxc2"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rb2+",
+      "line": [
+        "Rb2+",
+        "Ka5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rb2+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rb2+ the move that punished Rc2 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Rc2 was the mistake. After Rc2 Rxc2+ Kxc2 material is level and White is worse. Rb2+ was better: after Rb2+ Ka5 material is level and White is equal. After Rb2+ the move that punished Rc2 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

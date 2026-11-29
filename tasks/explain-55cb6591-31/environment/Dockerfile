@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM --platform=linux/amd64 python:3.12-slim
 
 ENV PIP_DISABLE_PIP_VERSION_CHECK=1 \
     COACH_STOCKFISH=/opt/stockfish/stockfish \

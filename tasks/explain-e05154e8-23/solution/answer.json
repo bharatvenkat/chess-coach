@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "exd4",
+    "line": [
+      "exd4",
+      "Qxb7+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxb3",
+      "line": [
+        "Qxb3",
+        "Rxb3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qxb3"
+        ],
+        "outcome": {
+          "material": 9,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qxb3 the move that punished exd4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "exd4 was the mistake. After exd4 Qxb7+ material is level and Black is losing. Qxb3 was better: after Qxb3 Rxb3 material is level and Black is equal. After Qxb3 the move that punished exd4 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

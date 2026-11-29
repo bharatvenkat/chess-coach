@@ -1,0 +1,45 @@
+{
+  "played": {
+    "move": "Ne5",
+    "line": [
+      "Ne5",
+      "Qc3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nd4",
+      "line": [
+        "Nd4",
+        "Qh5",
+        "c6",
+        "Bd3",
+        "cxd5"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nd4 wins on the spot: after Nd4 Qh5 c6 Bd3 cxd5 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Ne5 was the mistake. After Ne5 Qc3 material is level and Black is worse. Nd4 was better: after Nd4 Qh5 c6 Bd3 cxd5 Black is up 3 points of material and better. Nd4 wins on the spot: after Nd4 Qh5 c6 Bd3 cxd5 Black is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

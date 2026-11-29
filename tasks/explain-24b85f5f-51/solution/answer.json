@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "Rxe1+",
+    "line": [
+      "Rxe1+",
+      "Kxe1"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxg2+",
+      "line": [
+        "Bxg2+",
+        "Kxg2",
+        "Rxe1"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "deflection"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Bxg2+ wins on the spot: after Bxg2+ Kxg2 Rxe1 Black is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rxe1+ was the mistake. After Rxe1+ Kxe1 material is level and Black is equal. Bxg2+ was better: after Bxg2+ Kxg2 Rxe1 Black is up 3 points of material and winning. Bxg2+ wins on the spot: after Bxg2+ Kxg2 Rxe1 Black is up 3 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

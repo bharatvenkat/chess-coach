@@ -1,0 +1,41 @@
+{
+  "played": {
+    "move": "Nxc3",
+    "line": [
+      "Nxc3",
+      "Nxg7+"
+    ],
+    "outcome": {
+      "material": 2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "exf5",
+      "line": [
+        "exf5",
+        "Nxe4",
+        "fxe4"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "exf5 wins on the spot: after exf5 Nxe4 fxe4 Black is up 3 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Nxc3 was the mistake. After Nxc3 Nxg7+ Black is up 2 points of material and worse. exf5 was better: after exf5 Nxe4 fxe4 Black is up 3 points of material and equal. exf5 wins on the spot: after exf5 Nxe4 fxe4 Black is up 3 points of material and equal.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

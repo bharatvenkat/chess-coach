@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Nfe4",
+    "line": [
+      "Nfe4",
+      "Nxe4"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bf5",
+      "line": [
+        "Bf5",
+        "Qc1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bf5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Bf5 the move that punished Nfe4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Nfe4 was the mistake. After Nfe4 Nxe4 Black is down 3 points of material and worse. Bf5 was better: after Bf5 Qc1 material is level and Black is better. After Bf5 the move that punished Nfe4 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

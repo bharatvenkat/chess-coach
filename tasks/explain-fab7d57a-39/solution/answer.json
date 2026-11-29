@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "b5",
+    "line": [
+      "b5",
+      "cxb5"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rac8",
+      "line": [
+        "Rac8",
+        "c5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rac8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rac8 the move that punished b5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "b5 was the mistake. After b5 cxb5 Black is down 1 points of material and losing. Rac8 was better: after Rac8 c5 material is level and Black is equal. After Rac8 the move that punished b5 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

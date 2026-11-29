@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Bc3",
+    "line": [
+      "Bc3",
+      "Qa3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "f4",
+      "line": [
+        "f4",
+        "Bf6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "f4",
+          "Qa3",
+          "Qxa3"
+        ],
+        "outcome": {
+          "material": 9,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After f4 the same idea Qa3 no longer works: after f4 Qa3 Qxa3 White is up 9 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Bc3 was the mistake. After Bc3 Qa3 material is level and White is equal. f4 was better: after f4 Bf6 material is level and White is better. After f4 the same idea Qa3 no longer works: after f4 Qa3 Qxa3 White is up 9 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

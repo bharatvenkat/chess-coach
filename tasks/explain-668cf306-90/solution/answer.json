@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "Nc5",
+    "line": [
+      "Nc5",
+      "Kxd4"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nd2+",
+      "line": [
+        "Nd2+",
+        "Kxd4",
+        "Nxb1"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nd2+ wins on the spot: after Nd2+ Kxd4 Nxb1 White is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Nc5 was the mistake. After Nc5 Kxd4 White is down 1 points of material and equal. Nd2+ was better: after Nd2+ Kxd4 Nxb1 White is up 2 points of material and better. Nd2+ wins on the spot: after Nd2+ Kxd4 Nxb1 White is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

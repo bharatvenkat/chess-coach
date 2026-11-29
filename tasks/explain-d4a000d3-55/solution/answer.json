@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "e4",
+    "line": [
+      "e4",
+      "Rxd5"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "f6",
+      "line": [
+        "f6",
+        "b5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "f6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After f6 the move that punished e4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "e4 was the mistake. After e4 Rxd5 Black is down 1 points of material and worse. f6 was better: after f6 b5 material is level and Black is equal. After f6 the move that punished e4 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

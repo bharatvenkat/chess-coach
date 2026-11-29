@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "dxe5",
+    "line": [
+      "dxe5",
+      "fxe5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxg6",
+      "line": [
+        "Bxg6",
+        "f5",
+        "Qh5",
+        "Qxg6",
+        "Qxg6"
+      ],
+      "outcome": {
+        "material": 7,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Bxg6 wins on the spot: after Bxg6 f5 Qh5 Qxg6 Qxg6 White is up 7 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "dxe5 was the mistake. After dxe5 fxe5 material is level and White is equal. Bxg6 was better: after Bxg6 f5 Qh5 Qxg6 Qxg6 White is up 7 points of material and winning. Bxg6 wins on the spot: after Bxg6 f5 Qh5 Qxg6 Qxg6 White is up 7 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

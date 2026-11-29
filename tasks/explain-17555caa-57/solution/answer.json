@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "c3",
+    "line": [
+      "c3",
+      "Bd3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rc2",
+      "line": [
+        "Rc2",
+        "Kg1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rc2",
+          "Bd3",
+          "cxd3"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Rc2 the same idea Bd3 no longer works: after Rc2 Bd3 cxd3 Black is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "c3 was the mistake. After c3 Bd3 material is level and Black is equal. Rc2 was better: after Rc2 Kg1 material is level and Black is better. After Rc2 the same idea Bd3 no longer works: after Rc2 Bd3 cxd3 Black is up 3 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "dxc5",
+    "line": [
+      "dxc5",
+      "Bxa1"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "O-O",
+      "line": [
+        "O-O",
+        "Ngf6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "O-O"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After O-O the move that punished dxc5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "dxc5 was the mistake. After dxc5 Bxa1 White is down 4 points of material and worse. O-O was better: after O-O Ngf6 material is level and White is better. After O-O the move that punished dxc5 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

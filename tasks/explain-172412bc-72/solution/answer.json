@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "a7",
+    "line": [
+      "a7",
+      "Rd1+",
+      "Be1",
+      "Rxa1"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Kh2",
+      "line": [
+        "Kh2",
+        "Rd1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kh2",
+          "Rd1",
+          "Ra4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Kh2 the same idea Rd1 no longer works: after Kh2 Rd1 Ra4 material is level and White is winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "a7 was the mistake. After a7 Rd1+ Be1 Rxa1 White is down 5 points of material and worse. Kh2 was better: after Kh2 Rd1 material is level and White is winning. After Kh2 the same idea Rd1 no longer works: after Kh2 Rd1 Ra4 material is level and White is winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

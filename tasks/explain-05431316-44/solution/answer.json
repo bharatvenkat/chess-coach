@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Be3",
+    "line": [
+      "Be3",
+      "Nf7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "g5",
+      "line": [
+        "g5",
+        "Nf5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "g5",
+          "Nf7",
+          "Bxh7+"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After g5 the same idea Nf7 no longer works: after g5 Nf7 Bxh7+ White is up 1 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Be3 was the mistake. After Be3 Nf7 material is level and White is worse. g5 was better: after g5 Nf5 material is level and White is equal. After g5 the same idea Nf7 no longer works: after g5 Nf7 Bxh7+ White is up 1 points of material and better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

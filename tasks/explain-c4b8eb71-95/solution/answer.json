@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kf7",
+    "line": [
+      "Kf7",
+      "Nxd5"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nxe7",
+      "line": [
+        "Nxe7",
+        "Rb5"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nxe7"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nxe7 the move that punished Kf7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kf7 was the mistake. After Kf7 Nxd5 Black is down 3 points of material and losing. Nxe7 was better: after Nxe7 Rb5 Black is up 3 points of material and equal. After Nxe7 the move that punished Kf7 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

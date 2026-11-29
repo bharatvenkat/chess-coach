@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "d6",
+    "line": [
+      "d6",
+      "Ba4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxd3",
+      "line": [
+        "Qxd3",
+        "g3"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qxd3",
+          "Ba4",
+          "Rg5"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qxd3 the same idea Ba4 no longer works: after Qxd3 Ba4 Rg5 Black is up 1 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "d6 was the mistake. After d6 Ba4 material is level and Black is equal. Qxd3 was better: after Qxd3 g3 Black is up 1 points of material and better. After Qxd3 the same idea Ba4 no longer works: after Qxd3 Ba4 Rg5 Black is up 1 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

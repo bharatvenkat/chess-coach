@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Nc7",
+    "line": [
+      "Nc7",
+      "Nxc7"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Kg2",
+      "line": [
+        "Kg2",
+        "f5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kg2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Kg2 the move that punished Nc7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Nc7 was the mistake. After Nc7 Nxc7 White is down 3 points of material and losing. Kg2 was better: after Kg2 f5 material is level and White is equal. After Kg2 the move that punished Nc7 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

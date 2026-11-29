@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Qb6",
+    "line": [
+      "Qb6",
+      "b4",
+      "Bxb4",
+      "axb4"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "trappedPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "g6",
+      "line": [
+        "g6",
+        "Qg4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "g6",
+          "b4",
+          "Bb6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After g6 the same idea b4 no longer works: after g6 b4 Bb6 material is level and Black is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qb6 was the mistake. After Qb6 b4 Bxb4 axb4 Black is down 2 points of material and worse. g6 was better: after g6 Qg4 material is level and Black is better. After g6 the same idea b4 no longer works: after g6 b4 Bb6 material is level and Black is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

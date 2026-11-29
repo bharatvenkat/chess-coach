@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kf5",
+    "line": [
+      "Kf5",
+      "c3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kf3",
+      "line": [
+        "Kf3",
+        "Kd4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kf3",
+          "c3",
+          "Ke2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Kf3 the same idea c3 no longer works: after Kf3 c3 Ke2 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Kf5 was the mistake. After Kf5 c3 material is level and White is losing. Kf3 was better: after Kf3 Kd4 material is level and White is equal. After Kf3 the same idea c3 no longer works: after Kf3 c3 Ke2 material is level and White is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

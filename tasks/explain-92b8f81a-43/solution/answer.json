@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rxg4",
+    "line": [
+      "Rxg4",
+      "hxg4"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxg4",
+      "line": [
+        "Nxg4",
+        "hxg4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nxg4",
+          "hxg4",
+          "Rf8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Nxg4 the same idea hxg4 no longer works: after Nxg4 hxg4 Rf8 material is level and Black is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxg4 was the mistake. After Rxg4 hxg4 Black is down 2 points of material and equal. Nxg4 was better: after Nxg4 hxg4 material is level and Black is better. After Nxg4 the same idea hxg4 no longer works: after Nxg4 hxg4 Rf8 material is level and Black is better.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

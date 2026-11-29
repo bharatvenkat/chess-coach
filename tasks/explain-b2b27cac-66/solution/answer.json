@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Rc1",
+    "line": [
+      "Rc1",
+      "Rxd5"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ne3",
+      "line": [
+        "Ne3",
+        "Bxe3+",
+        "Kxe3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ne3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Ne3 the move that punished Rc1 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rc1 was the mistake. After Rc1 Rxd5 White is down 3 points of material and worse. Ne3 was better: after Ne3 Bxe3+ Kxe3 material is level and White is equal. After Ne3 the move that punished Rc1 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

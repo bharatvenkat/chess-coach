@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Nf5",
+    "line": [
+      "Nf5",
+      "Bxf2+",
+      "Kxf2",
+      "Rxd1"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "discoveredAttack"
+    ]
+  },
+  "better": [
+    {
+      "move": "h5",
+      "line": [
+        "h5",
+        "a4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "h5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After h5 the move that punished Nf5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nf5 was the mistake. After Nf5 Bxf2+ Kxf2 Rxd1 White is down 3 points of material and losing. h5 was better: after h5 a4 material is level and White is worse. After h5 the move that punished Nf5 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

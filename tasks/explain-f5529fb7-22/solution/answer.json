@@ -1,0 +1,40 @@
+{
+  "played": {
+    "move": "h4",
+    "line": [
+      "h4",
+      "Ne6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxd4",
+      "line": [
+        "Qxd4",
+        "Be6"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qxd4 wins on the spot: after Qxd4 Be6 White is up 3 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "h4 was the mistake. After h4 Ne6 material is level and White is worse. Qxd4 was better: after Qxd4 Be6 White is up 3 points of material and equal. Qxd4 wins on the spot: after Qxd4 Be6 White is up 3 points of material and equal.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

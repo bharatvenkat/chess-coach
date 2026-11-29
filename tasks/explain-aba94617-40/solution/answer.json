@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Nxd4",
+    "line": [
+      "Nxd4",
+      "Bc5"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rc1",
+      "line": [
+        "Rc1",
+        "Qe8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rc1",
+          "Bc5",
+          "Nf4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rc1 the same idea Bc5 no longer works: after Rc1 Bc5 Nf4 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Nxd4 was the mistake. After Nxd4 Bc5 White is up 1 points of material and worse. Rc1 was better: after Rc1 Qe8 material is level and White is equal. After Rc1 the same idea Bc5 no longer works: after Rc1 Bc5 Nf4 material is level and White is equal.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

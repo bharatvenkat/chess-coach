@@ -1,0 +1,39 @@
+{
+  "played": {
+    "move": "Ne3",
+    "line": [
+      "Ne3",
+      "Re2"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Re1#",
+      "line": [
+        "Re1#"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": "player",
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "mate",
+        "line": null,
+        "outcome": null,
+        "text": "Re1# wins on the spot: after Re1# Black delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Ne3 was the mistake. After Ne3 Re2 material is level and Black is worse. Re1# was better: after Re1# Black delivers checkmate. Re1# wins on the spot: after Re1# Black delivers checkmate.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

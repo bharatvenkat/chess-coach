@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rxh2",
+    "line": [
+      "Rxh2",
+      "Bxh2"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Re3",
+      "line": [
+        "Re3",
+        "Kd6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Re3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Re3 the move that punished Rxh2 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxh2 was the mistake. After Rxh2 Bxh2 White is down 4 points of material and losing. Re3 was better: after Re3 Kd6 material is level and White is equal. After Re3 the move that punished Rxh2 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

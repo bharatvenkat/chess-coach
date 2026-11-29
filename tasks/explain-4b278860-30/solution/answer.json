@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Qe2",
+    "line": [
+      "Qe2",
+      "Qxa5"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "f4",
+      "line": [
+        "f4",
+        "Bh6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "f4",
+          "Qxa5",
+          "Qxa5"
+        ],
+        "outcome": {
+          "material": 6,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After f4 the same idea Qxa5 no longer works: after f4 Qxa5 Qxa5 White is up 6 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Qe2 was the mistake. After Qe2 Qxa5 White is down 3 points of material and worse. f4 was better: after f4 Bh6 material is level and White is better. After f4 the same idea Qxa5 no longer works: after f4 Qxa5 Qxa5 White is up 6 points of material and winning.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

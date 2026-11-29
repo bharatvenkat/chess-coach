@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Qc7",
+    "line": [
+      "Qc7",
+      "Bxh7+"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "f5",
+      "line": [
+        "f5",
+        "exf6"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "f5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After f5 the move that punished Qc7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qc7 was the mistake. After Qc7 Bxh7+ Black is down 1 points of material and worse. f5 was better: after f5 exf6 Black is down 1 points of material and equal. After f5 the move that punished Qc7 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

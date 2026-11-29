@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kxh4",
+    "line": [
+      "Kxh4",
+      "Kd3"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "a4",
+      "line": [
+        "a4",
+        "Nc3",
+        "a3",
+        "Kd4",
+        "a2",
+        "Nxa2",
+        "b1=Q"
+      ],
+      "outcome": {
+        "material": 7,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "deflection",
+        "promotion"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "a4 wins on the spot: after a4 Nc3 a3 Kd4 a2 Nxa2 b1=Q Black is up 7 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Kxh4 was the mistake. After Kxh4 Kd3 Black is up 1 points of material and equal. a4 was better: after a4 Nc3 a3 Kd4 a2 Nxa2 b1=Q Black is up 7 points of material and winning. a4 wins on the spot: after a4 Nc3 a3 Kd4 a2 Nxa2 b1=Q Black is up 7 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

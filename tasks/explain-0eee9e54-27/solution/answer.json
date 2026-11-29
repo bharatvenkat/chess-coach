@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Nd7",
+    "line": [
+      "Nd7",
+      "gxf3"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qg5",
+      "line": [
+        "Qg5",
+        "g3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qg5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qg5 the move that punished Nd7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Nd7 was the mistake. After Nd7 gxf3 Black is down 3 points of material and better. Qg5 was better: after Qg5 g3 material is level and Black is winning. After Qg5 the move that punished Nd7 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

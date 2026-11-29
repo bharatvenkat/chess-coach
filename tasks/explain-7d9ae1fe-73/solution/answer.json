@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Re5",
+    "line": [
+      "Re5",
+      "Qxc8+"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qe4",
+      "line": [
+        "Qe4",
+        "Qd7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qe4",
+          "Qxc8",
+          "Rxc8"
+        ],
+        "outcome": {
+          "material": 4,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qe4 the same idea Qxc8 no longer works: after Qe4 Qxc8 Rxc8 Black is up 4 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Re5 was the mistake. After Re5 Qxc8+ Black is down 5 points of material and losing. Qe4 was better: after Qe4 Qd7 material is level and Black is equal. After Qe4 the same idea Qxc8 no longer works: after Qe4 Qxc8 Rxc8 Black is up 4 points of material and winning.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

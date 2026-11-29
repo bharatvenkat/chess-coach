@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Re8",
+    "line": [
+      "Re8",
+      "Nxe5",
+      "Rxe5",
+      "Qxb5"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "discoveredAttack"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rfb8",
+      "line": [
+        "Rfb8",
+        "Rc2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rfb8",
+          "Nxe5",
+          "Qxe5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rfb8 the same idea Nxe5 no longer works: after Rfb8 Nxe5 Qxe5 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Re8 was the mistake. After Re8 Nxe5 Rxe5 Qxb5 Black is down 5 points of material and worse. Rfb8 was better: after Rfb8 Rc2 material is level and Black is equal. After Rfb8 the same idea Nxe5 no longer works: after Rfb8 Nxe5 Qxe5 material is level and Black is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

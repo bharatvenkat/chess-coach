@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rf5+",
+    "line": [
+      "Rf5+",
+      "Rxf5",
+      "Bxf5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rg5",
+      "line": [
+        "Rg5",
+        "Nxe4",
+        "dxe4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rg5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rg5 the move that punished Rf5+ is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Rf5+ was the mistake. After Rf5+ Rxf5 Bxf5 material is level and Black is equal. Rg5 was better: after Rg5 Nxe4 dxe4 material is level and Black is better. After Rg5 the move that punished Rf5+ is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

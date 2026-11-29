@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "d4",
+    "line": [
+      "d4",
+      "Nxe4"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Be7",
+      "line": [
+        "Be7",
+        "fxe4"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Be7",
+          "Nxe4",
+          "dxe4"
+        ],
+        "outcome": {
+          "material": 2,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Be7 the same idea Nxe4 no longer works: after Be7 Nxe4 dxe4 Black is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "d4 was the mistake. After d4 Nxe4 Black is down 1 points of material and worse. Be7 was better: after Be7 fxe4 Black is down 1 points of material and worse. After Be7 the same idea Nxe4 no longer works: after Be7 Nxe4 dxe4 Black is up 2 points of material and better.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

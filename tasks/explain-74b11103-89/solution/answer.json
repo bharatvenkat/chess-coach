@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "e3",
+    "line": [
+      "e3",
+      "Rxb6",
+      "exf2+",
+      "Kh2",
+      "axb6"
+    ],
+    "outcome": {
+      "material": 3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxg3+",
+      "line": [
+        "Qxg3+",
+        "Kh1",
+        "Qg2#"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": "player",
+        "assessment": "winning"
+      },
+      "themes": [
+        "pin"
+      ],
+      "why_better": {
+        "kind": "mate",
+        "line": null,
+        "outcome": null,
+        "text": "Qxg3+ wins on the spot: after Qxg3+ Kh1 Qg2# Black delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "e3 was the mistake. After e3 Rxb6 exf2+ Kh2 axb6 Black is up 3 points of material and losing. Qxg3+ was better: after Qxg3+ Kh1 Qg2# Black delivers checkmate. Qxg3+ wins on the spot: after Qxg3+ Kh1 Qg2# Black delivers checkmate.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

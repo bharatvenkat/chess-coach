@@ -1,0 +1,54 @@
+{
+  "played": {
+    "move": "Rd8+",
+    "line": [
+      "Rd8+",
+      "Kh7",
+      "Qxf3",
+      "exf3+"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rf5",
+      "line": [
+        "Rf5",
+        "Qg6",
+        "Rxf3",
+        "exf3+",
+        "Kxf3",
+        "Qxg5"
+      ],
+      "outcome": {
+        "material": -2,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rf5",
+          "Kh7",
+          "Bf4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rf5 the same idea Kh7 no longer works: after Rf5 Kh7 Bf4 material is level and White is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rd8+ was the mistake. After Rd8+ Kh7 Qxf3 exf3+ White is down 4 points of material and worse. Rf5 was better: after Rf5 Qg6 Rxf3 exf3+ Kxf3 Qxg5 White is down 2 points of material and equal. After Rf5 the same idea Kh7 no longer works: after Rf5 Kh7 Bf4 material is level and White is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

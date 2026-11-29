@@ -1,0 +1,41 @@
+{
+  "played": {
+    "move": "Qxe5",
+    "line": [
+      "Qxe5",
+      "Bf4"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qb4",
+      "line": [
+        "Qb4",
+        "h4",
+        "Qxb7"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qb4 wins on the spot: after Qb4 h4 Qxb7 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Qxe5 was the mistake. After Qxe5 Bf4 Black is up 1 points of material and better. Qb4 was better: after Qb4 h4 Qxb7 Black is up 3 points of material and better. Qb4 wins on the spot: after Qb4 h4 Qxb7 Black is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

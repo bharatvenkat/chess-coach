@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "fxe3",
+    "line": [
+      "fxe3",
+      "Qxg3+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxe3",
+      "line": [
+        "Qxe3",
+        "Qxe3",
+        "fxe3"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qxe3",
+          "Qxg3+",
+          "fxg3",
+          "f2+"
+        ],
+        "outcome": {
+          "material": 9,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qxe3 the same idea Qxg3+ no longer works: after Qxe3 Qxg3+ fxg3 f2+ White is up 9 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "fxe3 was the mistake. After fxe3 Qxg3+ material is level and White is losing. Qxe3 was better: after Qxe3 Qxe3 fxe3 White is up 1 points of material and winning. After Qxe3 the same idea Qxg3+ no longer works: after Qxe3 Qxg3+ fxg3 f2+ White is up 9 points of material and winning.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

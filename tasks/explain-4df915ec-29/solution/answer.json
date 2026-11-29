@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Qxc3",
+    "line": [
+      "Qxc3",
+      "Bxe4"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kg8",
+      "line": [
+        "Kg8",
+        "f3",
+        "Rxf4",
+        "exf4"
+      ],
+      "outcome": {
+        "material": -2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kg8",
+          "Bxe4",
+          "dxe4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Kg8 the same idea Bxe4 no longer works: after Kg8 Bxe4 dxe4 material is level and Black is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Qxc3 was the mistake. After Qxc3 Bxe4 Black is down 2 points of material and worse. Kg8 was better: after Kg8 f3 Rxf4 exf4 Black is down 2 points of material and better. After Kg8 the same idea Bxe4 no longer works: after Kg8 Bxe4 dxe4 material is level and Black is better.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

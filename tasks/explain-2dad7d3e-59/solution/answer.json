@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Ke8",
+    "line": [
+      "Ke8",
+      "Rxg7"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxe6",
+      "line": [
+        "Rxe6",
+        "Rf7+"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxe6",
+          "Rxg7",
+          "Kxg7"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Rxe6 the same idea Rxg7 no longer works: after Rxe6 Rxg7 Kxg7 Black is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Ke8 was the mistake. After Ke8 Rxg7 Black is down 1 points of material and worse. Rxe6 was better: after Rxe6 Rf7+ Black is up 1 points of material and equal. After Rxe6 the same idea Rxg7 no longer works: after Rxe6 Rxg7 Kxg7 Black is up 5 points of material and winning.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

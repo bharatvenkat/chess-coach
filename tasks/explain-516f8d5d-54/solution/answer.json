@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "h3",
+    "line": [
+      "h3",
+      "b5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ra1",
+      "line": [
+        "Ra1",
+        "b5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ra1",
+          "b5",
+          "Bd1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Ra1 the same idea b5 no longer works: after Ra1 b5 Bd1 material is level and White is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "h3 was the mistake. After h3 b5 material is level and White is equal. Ra1 was better: after Ra1 b5 material is level and White is better. After Ra1 the same idea b5 no longer works: after Ra1 b5 Bd1 material is level and White is better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

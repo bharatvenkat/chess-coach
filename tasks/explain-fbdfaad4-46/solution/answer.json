@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Rc1",
+    "line": [
+      "Rc1",
+      "Ne2+",
+      "Kf1",
+      "Nxc1"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rf1",
+      "line": [
+        "Rf1",
+        "Nb4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rf1",
+          "Ne2+",
+          "Kh1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rf1 the same idea Ne2+ no longer works: after Rf1 Ne2+ Kh1 material is level and White is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rc1 was the mistake. After Rc1 Ne2+ Kf1 Nxc1 White is down 5 points of material and worse. Rf1 was better: after Rf1 Nb4 material is level and White is equal. After Rf1 the same idea Ne2+ no longer works: after Rf1 Ne2+ Kh1 material is level and White is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Ra8",
+    "line": [
+      "Ra8",
+      "Bxa8"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Ra4",
+      "line": [
+        "Ra4",
+        "f5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ra4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Ra4 the move that punished Ra8 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Ra8 was the mistake. After Ra8 Bxa8 White is down 5 points of material and losing. Ra4 was better: after Ra4 f5 material is level and White is equal. After Ra4 the move that punished Ra8 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

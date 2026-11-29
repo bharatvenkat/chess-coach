@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Rb3",
+    "line": [
+      "Rb3",
+      "Rxc4"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rfc1",
+      "line": [
+        "Rfc1",
+        "Qg5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rfc1",
+          "Rxc4",
+          "Rxc4"
+        ],
+        "outcome": {
+          "material": 2,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rfc1 the same idea Rxc4 no longer works: after Rfc1 Rxc4 Rxc4 White is up 2 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rb3 was the mistake. After Rb3 Rxc4 White is down 3 points of material and worse. Rfc1 was better: after Rfc1 Qg5 material is level and White is equal. After Rfc1 the same idea Rxc4 no longer works: after Rfc1 Rxc4 Rxc4 White is up 2 points of material and equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

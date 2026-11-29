@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Bg7",
+    "line": [
+      "Bg7",
+      "Qxg7#"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": "opponent",
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxb2",
+      "line": [
+        "Rxb2",
+        "Qxb2"
+      ],
+      "outcome": {
+        "material": -2,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxb2"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rxb2 the move that punished Bg7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Bg7 was the mistake. After Bg7 Qxg7# Black is checkmated. Rxb2 was better: after Rxb2 Qxb2 Black is down 2 points of material and equal. After Rxb2 the move that punished Bg7 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

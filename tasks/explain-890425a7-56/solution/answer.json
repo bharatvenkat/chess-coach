@@ -1,0 +1,40 @@
+{
+  "played": {
+    "move": "Kxf2",
+    "line": [
+      "Kxf2",
+      "Qc5+"
+    ],
+    "outcome": {
+      "material": 3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxf2",
+      "line": [
+        "Qxf2",
+        "a5"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qxf2 wins on the spot: after Qxf2 a5 White is up 3 points of material and worse."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Kxf2 was the mistake. After Kxf2 Qc5+ White is up 3 points of material and losing. Qxf2 was better: after Qxf2 a5 White is up 3 points of material and worse. Qxf2 wins on the spot: after Qxf2 a5 White is up 3 points of material and worse.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

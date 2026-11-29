@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Nf6",
+    "line": [
+      "Nf6",
+      "Rg6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ra1+",
+      "line": [
+        "Ra1+",
+        "Kg2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ra1+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Ra1+ the move that punished Nf6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nf6 was the mistake. After Nf6 Rg6 material is level and Black is worse. Ra1+ was better: after Ra1+ Kg2 material is level and Black is equal. After Ra1+ the move that punished Nf6 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

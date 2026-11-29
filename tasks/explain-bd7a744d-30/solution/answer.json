@@ -1,0 +1,42 @@
+{
+  "played": {
+    "move": "Kc2",
+    "line": [
+      "Kc2",
+      "bxc4"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxa8",
+      "line": [
+        "Bxa8",
+        "bxc4"
+      ],
+      "outcome": {
+        "material": 4,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "hangingPiece"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Bxa8 wins on the spot: after Bxa8 bxc4 White is up 4 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Kc2 was the mistake. After Kc2 bxc4 White is down 1 points of material and losing. Bxa8 was better: after Bxa8 bxc4 White is up 4 points of material and better. Bxa8 wins on the spot: after Bxa8 bxc4 White is up 4 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

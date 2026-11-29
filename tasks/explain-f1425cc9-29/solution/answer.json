@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Qxd5",
+    "line": [
+      "Qxd5",
+      "Bf3",
+      "Qxa2"
+    ],
+    "outcome": {
+      "material": 2,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxd5",
+      "line": [
+        "Nxd5",
+        "Nc4"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nxd5",
+          "Bf3",
+          "Ba6"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nxd5 the same idea Bf3 no longer works: after Nxd5 Bf3 Ba6 Black is up 1 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Qxd5 was the mistake. After Qxd5 Bf3 Qxa2 Black is up 2 points of material and losing. Nxd5 was better: after Nxd5 Nc4 Black is up 1 points of material and equal. After Nxd5 the same idea Bf3 no longer works: after Nxd5 Bf3 Ba6 Black is up 1 points of material and equal.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "exd4",
+    "line": [
+      "exd4",
+      "exd4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "f6",
+      "line": [
+        "f6",
+        "Qd1",
+        "Be6",
+        "Qxf3",
+        "exf3",
+        "Nf4",
+        "exf4"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "trappedPiece"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "f6 wins on the spot: after f6 Qd1 Be6 Qxf3 exf3 Nf4 exf4 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "exd4 was the mistake. After exd4 exd4 material is level and Black is equal. f6 was better: after f6 Qd1 Be6 Qxf3 exf3 Nf4 exf4 Black is up 3 points of material and better. f6 wins on the spot: after f6 Qd1 Be6 Qxf3 exf3 Nf4 exf4 Black is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "c3",
+    "line": [
+      "c3",
+      "Nd3+",
+      "Kd1",
+      "Nxf4"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "O-O-O",
+      "line": [
+        "O-O-O",
+        "Rfc8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "O-O-O",
+          "Nd3+",
+          "Rxd3"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After O-O-O the same idea Nd3+ no longer works: after O-O-O Nd3+ Rxd3 White is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "c3 was the mistake. After c3 Nd3+ Kd1 Nxf4 White is down 3 points of material and losing. O-O-O was better: after O-O-O Rfc8 material is level and White is equal. After O-O-O the same idea Nd3+ no longer works: after O-O-O Nd3+ Rxd3 White is up 3 points of material and better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

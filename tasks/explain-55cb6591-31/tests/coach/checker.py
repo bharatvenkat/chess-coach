@@ -19,7 +19,7 @@ import chess
 from coach import themes as themes_module
 from coach.engine import Engine, Line
 from coach.lines import LineError, move_mentions, parse_san, replay
-from coach.material import MATERIAL_SWING, follow, material
+from coach.material import MATERIAL_SWING, MAX_EXTENSION, follow_forcing, material
 from coach.schema import Answer, AnswerFormatError, MoveAnalysis, Outcome, parse_answer
 
 VERIFY_NODES = 200_000
@@ -28,7 +28,7 @@ DEFENDER_MARGIN = 0.10  # a defender's move may give up at most this much win pr
 DEMO_MARGIN = 0.10  # a line must reach within this of what the engine says is achievable
 BETTER_MARGIN = 0.10  # a "better" move must be within this of the engine's best
 BAND_MARGIN = 0.05  # tolerance at the edges of an assessment band
-QUIET_PLIES = 4  # how far ahead to look for pending captures
+QUIET_PLIES = 4  # plies of engine line fetched before looking for pending captures
 EXTRA_PENALTY = 0.10  # per false optional claim (second better move, other candidate)
 
 BANDS = {
@@ -131,6 +131,15 @@ class _Gate(Exception):
     pass
 
 
+def punisher_available(after_played: chess.Board, after_better: chess.Board, trick: chess.Move) -> bool:
+    """Whether the move that punished the mistake can still be played after
+    the better move. A capture only counts if it still captures something:
+    Nxh5 with nothing left on h5 is a different move, not the same idea."""
+    if trick not in after_better.legal_moves:
+        return False
+    return after_better.is_capture(trick) or not after_played.is_capture(trick)
+
+
 class Checker:
     def __init__(self, engine: Engine, nodes: int = VERIFY_NODES):
         self.engine, self.nodes = engine, nodes
@@ -155,7 +164,13 @@ class Checker:
         line = self.line_at(board)
         if len(line.pv) < QUIET_PLIES:
             line = self.engine.extend(board, line, QUIET_PLIES, self.nodes)
-        ahead = follow(board, line.pv, QUIET_PLIES)
+        # Only forcing moves continue an exchange; the first quiet move ends it.
+        limit = QUIET_PLIES + MAX_EXTENSION
+        ahead = follow_forcing(board, line.pv, limit)
+        played = len(ahead.move_stack) - len(board.move_stack)
+        if played == len(line.pv) < limit and not ahead.is_game_over():
+            line = self.engine.extend(board, line, limit, self.nodes)
+            ahead = follow_forcing(board, line.pv, limit)
         return abs(material(ahead, board.turn) - material(board, board.turn)) < MATERIAL_SWING
 
     def outcome_of(self, start: chess.Board, end: chess.Board, player: chess.Color) -> Outcome:
@@ -338,18 +353,27 @@ class Checker:
         if parse_san(board, why.line[0]) != main_move:
             report.details["why_better"] = "line must start with the better move"
             return 0.0
-        if trick not in after_better.legal_moves:
-            # The trick is not even playable any more: a one-move line is the whole proof.
-            if len(why.line) != 1:
-                report.details["why_better"] = "the punishing move is not playable here; line should be just the better move"
-                return 0.0
+        available = punisher_available(after_played, after_better, trick)
+        if not available and len(why.line) == 1:
+            # The punishing move is gone: the better move alone is the whole proof.
             check = self.check_line(
                 board, why.line, why.outcome, prover=player, player=player, target=main_value
             )
             report.details["why_better"] = asdict(check)
             return check.score(with_quiet=False)
-        if len(why.line) < 2 or parse_san(after_better, why.line[1]) != trick:
-            report.details["why_better"] = "line must continue with the same punishing move as played.line"
+        # Otherwise the same move must be tried and shown to fail. When it no
+        # longer captures anything this is optional, but still a fair proof.
+        tried = (
+            len(why.line) >= 2
+            and trick in after_better.legal_moves
+            and parse_san(after_better, why.line[1]) == trick
+        )
+        if not tried:
+            report.details["why_better"] = (
+                "line must continue with the same punishing move as played.line"
+                if available
+                else "the punishing move is gone; line should be just the better move"
+            )
             return 0.0
         check = self.check_line(
             board, why.line, why.outcome,

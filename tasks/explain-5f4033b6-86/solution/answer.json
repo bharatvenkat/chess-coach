@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Rad1",
+    "line": [
+      "Rad1",
+      "Qxg2#"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": "opponent",
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qe4",
+      "line": [
+        "Qe4",
+        "h5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qe4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qe4 the move that punished Rad1 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rad1 was the mistake. After Rad1 Qxg2# White is checkmated. Qe4 was better: after Qe4 h5 material is level and White is equal. After Qe4 the move that punished Rad1 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

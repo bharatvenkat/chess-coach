@@ -1,0 +1,55 @@
+{
+  "played": {
+    "move": "Qd7",
+    "line": [
+      "Qd7",
+      "Rxc8+",
+      "Ke7",
+      "Bb4+",
+      "Qd6",
+      "Bxd6+",
+      "Kxd6"
+    ],
+    "outcome": {
+      "material": -11,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nd7",
+      "line": [
+        "Nd7",
+        "O-O"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nd7",
+          "Rxc8",
+          "Qxc8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Nd7 the same idea Rxc8 no longer works: after Nd7 Rxc8 Qxc8 material is level and Black is worse."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qd7 was the mistake. After Qd7 Rxc8+ Ke7 Bb4+ Qd6 Bxd6+ Kxd6 Black is down 11 points of material and losing. Nd7 was better: after Nd7 O-O material is level and Black is worse. After Nd7 the same idea Rxc8 no longer works: after Nd7 Rxc8 Qxc8 material is level and Black is worse.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

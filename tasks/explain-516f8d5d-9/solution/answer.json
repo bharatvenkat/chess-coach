@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Ba5",
+    "line": [
+      "Ba5",
+      "b4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxc3+",
+      "line": [
+        "Bxc3+",
+        "bxc3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bxc3+"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bxc3+ the move that punished Ba5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Ba5 was the mistake. After Ba5 b4 material is level and Black is worse. Bxc3+ was better: after Bxc3+ bxc3 material is level and Black is equal. After Bxc3+ the move that punished Ba5 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Ra3",
+    "line": [
+      "Ra3",
+      "h3",
+      "Rxh2",
+      "Bxh2"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Re3",
+      "line": [
+        "Re3",
+        "Bxd5"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Re3",
+          "h3",
+          "Rxe4"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Re3 the same idea h3 no longer works: after Re3 h3 Rxe4 White is up 1 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Ra3 was the mistake. After Ra3 h3 Rxh2 Bxh2 White is down 4 points of material and losing. Re3 was better: after Re3 Bxd5 White is down 1 points of material and worse. After Re3 the same idea h3 no longer works: after Re3 h3 Rxe4 White is up 1 points of material and equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

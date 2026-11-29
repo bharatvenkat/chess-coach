@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Qe5",
+    "line": [
+      "Qe5",
+      "Qxe5",
+      "dxe5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qf4",
+      "line": [
+        "Qf4",
+        "Qg7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qf4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qf4 the move that punished Qe5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Qe5 was the mistake. After Qe5 Qxe5 dxe5 material is level and White is worse. Qf4 was better: after Qf4 Qg7 material is level and White is equal. After Qf4 the move that punished Qe5 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

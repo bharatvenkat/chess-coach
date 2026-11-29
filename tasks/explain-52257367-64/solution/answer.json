@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kf1",
+    "line": [
+      "Kf1",
+      "Bxe3"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nc2",
+      "line": [
+        "Nc2",
+        "f5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nc2",
+          "Bxe3+",
+          "Nxe3"
+        ],
+        "outcome": {
+          "material": 2,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Nc2 the same idea Bxe3+ no longer works: after Nc2 Bxe3+ Nxe3 White is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Kf1 was the mistake. After Kf1 Bxe3 White is down 1 points of material and worse. Nc2 was better: after Nc2 f5 material is level and White is equal. After Nc2 the same idea Bxe3+ no longer works: after Nc2 Bxe3+ Nxe3 White is up 2 points of material and better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

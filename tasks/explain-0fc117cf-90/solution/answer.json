@@ -1,0 +1,41 @@
+{
+  "played": {
+    "move": "Re1",
+    "line": [
+      "Re1",
+      "Kg7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nf6+",
+      "line": [
+        "Nf6+",
+        "Kh8",
+        "Rg8#"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": "player",
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "mate",
+        "line": null,
+        "outcome": null,
+        "text": "Nf6+ wins on the spot: after Nf6+ Kh8 Rg8# White delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Re1 was the mistake. After Re1 Kg7 material is level and White is losing. Nf6+ was better: after Nf6+ Kh8 Rg8# White delivers checkmate. Nf6+ wins on the spot: after Nf6+ Kh8 Rg8# White delivers checkmate.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

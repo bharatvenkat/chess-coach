@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Qd3",
+    "line": [
+      "Qd3",
+      "Qxa1+"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qf1",
+      "line": [
+        "Qf1",
+        "Re4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qf1",
+          "Qxa1",
+          "Qxa1"
+        ],
+        "outcome": {
+          "material": 4,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qf1 the same idea Qxa1 no longer works: after Qf1 Qxa1 Qxa1 White is up 4 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qd3 was the mistake. After Qd3 Qxa1+ White is down 5 points of material and losing. Qf1 was better: after Qf1 Re4 material is level and White is worse. After Qf1 the same idea Qxa1 no longer works: after Qf1 Qxa1 Qxa1 White is up 4 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

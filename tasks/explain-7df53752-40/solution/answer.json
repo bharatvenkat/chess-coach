@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "Kf2",
+    "line": [
+      "Kf2",
+      "Kg8"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "h4",
+      "line": [
+        "h4",
+        "Nxf3+",
+        "gxf3"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "trappedPiece"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "h4 wins on the spot: after h4 Nxf3+ gxf3 White is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Kf2 was the mistake. After Kf2 Kg8 material is level and White is equal. h4 was better: after h4 Nxf3+ gxf3 White is up 2 points of material and better. h4 wins on the spot: after h4 Nxf3+ gxf3 White is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

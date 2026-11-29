@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qxa7",
+    "line": [
+      "Qxa7",
+      "Rg5"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qf4",
+      "line": [
+        "Qf4",
+        "Rbd3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qf4",
+          "Rg5",
+          "g3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qf4 the same idea Rg5 no longer works: after Qf4 Rg5 g3 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Qxa7 was the mistake. After Qxa7 Rg5 White is up 1 points of material and losing. Qf4 was better: after Qf4 Rbd3 material is level and White is equal. After Qf4 the same idea Rg5 no longer works: after Qf4 Rg5 g3 material is level and White is equal.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

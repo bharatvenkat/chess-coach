@@ -1,0 +1,41 @@
+{
+  "played": {
+    "move": "Nh6",
+    "line": [
+      "Nh6",
+      "Rgf1"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "g5",
+      "line": [
+        "g5",
+        "Bxh7+",
+        "Kxh7"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "g5 wins on the spot: after g5 Bxh7+ Kxh7 Black is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Nh6 was the mistake. After Nh6 Rgf1 material is level and Black is worse. g5 was better: after g5 Bxh7+ Kxh7 Black is up 2 points of material and better. g5 wins on the spot: after g5 Bxh7+ Kxh7 Black is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

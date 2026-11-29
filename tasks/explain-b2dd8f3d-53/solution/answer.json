@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "Ng4",
+    "line": [
+      "Ng4",
+      "Qe4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nh7",
+      "line": [
+        "Nh7",
+        "Bf4",
+        "exf4"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "trappedPiece"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nh7 wins on the spot: after Nh7 Bf4 exf4 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Ng4 was the mistake. After Ng4 Qe4 material is level and Black is equal. Nh7 was better: after Nh7 Bf4 exf4 Black is up 3 points of material and better. Nh7 wins on the spot: after Nh7 Bf4 exf4 Black is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Qa5",
+    "line": [
+      "Qa5",
+      "Bb4+",
+      "Qxb4",
+      "Nxb4"
+    ],
+    "outcome": {
+      "material": -6,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nd6+",
+      "line": [
+        "Nd6+",
+        "Bxd6"
+      ],
+      "outcome": {
+        "material": -3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nd6+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Nd6+ the move that punished Qa5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qa5 was the mistake. After Qa5 Bb4+ Qxb4 Nxb4 White is down 6 points of material and losing. Nd6+ was better: after Nd6+ Bxd6 White is down 3 points of material and better. After Nd6+ the move that punished Qa5 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

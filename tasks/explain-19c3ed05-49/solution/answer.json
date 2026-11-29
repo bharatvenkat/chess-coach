@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qxa3",
+    "line": [
+      "Qxa3",
+      "Re3"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rab8",
+      "line": [
+        "Rab8",
+        "Qxa5"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rab8",
+          "Re3",
+          "Ne5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rab8 the same idea Re3 no longer works: after Rab8 Re3 Ne5 material is level and Black is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Qxa3 was the mistake. After Qxa3 Re3 Black is up 1 points of material and worse. Rab8 was better: after Rab8 Qxa5 Black is down 1 points of material and equal. After Rab8 the same idea Re3 no longer works: after Rab8 Re3 Ne5 material is level and Black is better.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

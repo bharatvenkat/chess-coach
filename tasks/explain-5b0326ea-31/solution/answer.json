@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "gxh6",
+    "line": [
+      "gxh6",
+      "Qxh6#"
+    ],
+    "outcome": {
+      "material": 2,
+      "mate": "opponent",
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bf6",
+      "line": [
+        "Bf6",
+        "Rg2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bf6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Bf6 the move that punished gxh6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "gxh6 was the mistake. After gxh6 Qxh6# Black is checkmated. Bf6 was better: after Bf6 Rg2 material is level and Black is worse. After Bf6 the move that punished gxh6 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

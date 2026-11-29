@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "f4",
+    "line": [
+      "f4",
+      "Qb2"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ba4",
+      "line": [
+        "Ba4",
+        "Rd8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ba4",
+          "Qb2",
+          "Qd7+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Ba4 the same idea Qb2 no longer works: after Ba4 Qb2 Qd7+ material is level and White is winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "f4 was the mistake. After f4 Qb2 material is level and White is losing. Ba4 was better: after Ba4 Rd8 material is level and White is equal. After Ba4 the same idea Qb2 no longer works: after Ba4 Qb2 Qd7+ material is level and White is winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

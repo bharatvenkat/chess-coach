@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Qb2",
+    "line": [
+      "Qb2",
+      "Qf6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qb1",
+      "line": [
+        "Qb1",
+        "Nxc4",
+        "bxc4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qb1",
+          "Qf6",
+          "Bxd5+"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Qb1 the same idea Qf6 no longer works: after Qb1 Qf6 Bxd5+ White is up 1 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qb2 was the mistake. After Qb2 Qf6 material is level and White is worse. Qb1 was better: after Qb1 Nxc4 bxc4 material is level and White is equal. After Qb1 the same idea Qf6 no longer works: after Qb1 Qf6 Bxd5+ White is up 1 points of material and better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

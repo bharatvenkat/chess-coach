@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "hxg4",
+    "line": [
+      "hxg4",
+      "Rxg4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "d4",
+      "line": [
+        "d4",
+        "Rh3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "d4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After d4 the move that punished hxg4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "hxg4 was the mistake. After hxg4 Rxg4 material is level and Black is equal. d4 was better: after d4 Rh3 material is level and Black is better. After d4 the move that punished hxg4 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

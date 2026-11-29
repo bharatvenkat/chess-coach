@@ -1,0 +1,41 @@
+{
+  "played": {
+    "move": "Ba3",
+    "line": [
+      "Ba3",
+      "Be6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxb6",
+      "line": [
+        "Qxb6",
+        "axb6",
+        "Rxa8+"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qxb6 wins on the spot: after Qxb6 axb6 Rxa8+ White is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Ba3 was the mistake. After Ba3 Be6 material is level and White is better. Qxb6 was better: after Qxb6 axb6 Rxa8+ White is up 5 points of material and winning. Qxb6 wins on the spot: after Qxb6 axb6 Rxa8+ White is up 5 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

@@ -1,0 +1,45 @@
+{
+  "played": {
+    "move": "Rd6",
+    "line": [
+      "Rd6",
+      "Rc1"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qd1+",
+      "line": [
+        "Qd1+",
+        "Kh2",
+        "Rxf2",
+        "Qg4",
+        "Qxa4"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "deflection"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qd1+ wins on the spot: after Qd1+ Kh2 Rxf2 Qg4 Qxa4 Black is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rd6 was the mistake. After Rd6 Rc1 material is level and Black is equal. Qd1+ was better: after Qd1+ Kh2 Rxf2 Qg4 Qxa4 Black is up 2 points of material and better. Qd1+ wins on the spot: after Qd1+ Kh2 Rxf2 Qg4 Qxa4 Black is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

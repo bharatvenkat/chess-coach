@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Nc3",
+    "line": [
+      "Nc3",
+      "Qxc1+"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qd4",
+      "line": [
+        "Qd4",
+        "Qxa2"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qd4",
+          "Qxc1+",
+          "Nxc1"
+        ],
+        "outcome": {
+          "material": 4,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Qd4 the same idea Qxc1+ no longer works: after Qd4 Qxc1+ Nxc1 White is up 4 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Nc3 was the mistake. After Nc3 Qxc1+ White is down 5 points of material and losing. Qd4 was better: after Qd4 Qxa2 White is down 1 points of material and equal. After Qd4 the same idea Qxc1+ no longer works: after Qd4 Qxc1+ Nxc1 White is up 4 points of material and better.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

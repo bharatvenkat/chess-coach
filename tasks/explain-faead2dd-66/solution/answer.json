@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Kxa6",
+    "line": [
+      "Kxa6",
+      "Nc5+",
+      "Kb5",
+      "Nxd7"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bc8",
+      "line": [
+        "Bc8",
+        "a5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bc8",
+          "Nc5",
+          "Kxc5"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Bc8 the same idea Nc5 no longer works: after Bc8 Nc5 Kxc5 White is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Kxa6 was the mistake. After Kxa6 Nc5+ Kb5 Nxd7 White is down 2 points of material and worse. Bc8 was better: after Bc8 a5 material is level and White is equal. After Bc8 the same idea Nc5 no longer works: after Bc8 Nc5 Kxc5 White is up 3 points of material and winning.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

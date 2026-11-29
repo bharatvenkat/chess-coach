@@ -1,0 +1,44 @@
+{
+  "played": {
+    "move": "Nxf6+",
+    "line": [
+      "Nxf6+",
+      "Rxf6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nf8+",
+      "line": [
+        "Nf8+",
+        "Kh8",
+        "Nxg6+"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "deflection",
+        "doubleCheck"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nf8+ wins on the spot: after Nf8+ Kh8 Nxg6+ White is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Nxf6+ was the mistake. After Nxf6+ Rxf6 material is level and White is worse. Nf8+ was better: after Nf8+ Kh8 Nxg6+ White is up 3 points of material and winning. Nf8+ wins on the spot: after Nf8+ Kh8 Nxg6+ White is up 3 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

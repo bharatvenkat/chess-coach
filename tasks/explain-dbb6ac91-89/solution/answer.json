@@ -1,0 +1,39 @@
+{
+  "played": {
+    "move": "Qg4",
+    "line": [
+      "Qg4",
+      "h5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rh1#",
+      "line": [
+        "Rh1#"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": "player",
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "mate",
+        "line": null,
+        "outcome": null,
+        "text": "Rh1# wins on the spot: after Rh1# Black delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Qg4 was the mistake. After Qg4 h5 material is level and Black is worse. Rh1# was better: after Rh1# Black delivers checkmate. Rh1# wins on the spot: after Rh1# Black delivers checkmate.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

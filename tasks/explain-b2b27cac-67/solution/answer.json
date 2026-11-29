@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Rxe4",
+    "line": [
+      "Rxe4",
+      "Rxe4",
+      "Rxe4"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxd5",
+      "line": [
+        "Rxd5",
+        "exd5",
+        "Be3+",
+        "Kd1",
+        "Bxc1"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxd5"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rxd5 the move that punished Rxe4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxe4 was the mistake. After Rxe4 Rxe4 Rxe4 Black is up 1 points of material and losing. Rxd5 was better: after Rxd5 exd5 Be3+ Kd1 Bxc1 Black is up 3 points of material and better. After Rxd5 the move that punished Rxe4 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

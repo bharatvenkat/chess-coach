@@ -1,0 +1,31 @@
+{
+  "id": "b7a70867-03e4-11f1-ae77-0d91e401000f:21",
+  "start_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "history": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "g8e7",
+    "b1c3",
+    "e7g6",
+    "c1g5",
+    "f8e7",
+    "g5e7",
+    "d8e7",
+    "c3d5",
+    "e7d8",
+    "e2e4",
+    "g6e5",
+    "f1b5",
+    "e8g8",
+    "e1g1",
+    "e5f3",
+    "d1f3"
+  ],
+  "played": "Ne5",
+  "shape": "missed_win",
+  "mistake_type": "missed_win",
+  "player_rating": 1558
+}

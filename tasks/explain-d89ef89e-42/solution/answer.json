@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Re5",
+    "line": [
+      "Re5",
+      "Qxe5"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rc4",
+      "line": [
+        "Rc4",
+        "e5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rc4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rc4 the move that punished Re5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Re5 was the mistake. After Re5 Qxe5 White is down 5 points of material and losing. Rc4 was better: after Rc4 e5 material is level and White is equal. After Rc4 the move that punished Re5 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

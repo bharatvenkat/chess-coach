@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "g6",
+    "line": [
+      "g6",
+      "h4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qe3",
+      "line": [
+        "Qe3",
+        "Qxe3",
+        "Rxe3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qe3",
+          "h4",
+          "Qxd4"
+        ],
+        "outcome": {
+          "material": 9,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qe3 the same idea h4 no longer works: after Qe3 h4 Qxd4 Black is up 9 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "g6 was the mistake. After g6 h4 material is level and Black is worse. Qe3 was better: after Qe3 Qxe3 Rxe3 material is level and Black is better. After Qe3 the same idea h4 no longer works: after Qe3 h4 Qxd4 Black is up 9 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

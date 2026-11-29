@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Rc6",
+    "line": [
+      "Rc6",
+      "Qd2+",
+      "Kf1",
+      "Qxa5"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rda6",
+      "line": [
+        "Rda6",
+        "Qd2+"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rda6",
+          "Qd2+",
+          "Kg1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rda6 the same idea Qd2+ no longer works: after Rda6 Qd2+ Kg1 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rc6 was the mistake. After Rc6 Qd2+ Kf1 Qxa5 White is down 5 points of material and worse. Rda6 was better: after Rda6 Qd2+ material is level and White is equal. After Rda6 the same idea Qd2+ no longer works: after Rda6 Qd2+ Kg1 material is level and White is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

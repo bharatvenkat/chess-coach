@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Ke1",
+    "line": [
+      "Ke1",
+      "Rh1+",
+      "Kd2",
+      "Rxb1"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "skewer"
+    ]
+  },
+  "better": [
+    {
+      "move": "Kg1",
+      "line": [
+        "Kg1",
+        "Kf5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kg1",
+          "Rh1+",
+          "Kxh1"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Kg1 the same idea Rh1+ no longer works: after Kg1 Rh1+ Kxh1 White is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Ke1 was the mistake. After Ke1 Rh1+ Kd2 Rxb1 White is down 5 points of material and losing. Kg1 was better: after Kg1 Kf5 material is level and White is equal. After Kg1 the same idea Rh1+ no longer works: after Kg1 Rh1+ Kxh1 White is up 5 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

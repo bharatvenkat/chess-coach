@@ -1,0 +1,40 @@
+{
+  "played": {
+    "move": "Qxc5",
+    "line": [
+      "Qxc5",
+      "Qxc5",
+      "Rxc5"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxg2#",
+      "line": [
+        "Qxg2#"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": "player",
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "mate",
+        "line": null,
+        "outcome": null,
+        "text": "Qxg2# wins on the spot: after Qxg2# Black delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Qxc5 was the mistake. After Qxc5 Qxc5 Rxc5 Black is up 1 points of material and equal. Qxg2# was better: after Qxg2# Black delivers checkmate. Qxg2# wins on the spot: after Qxg2# Black delivers checkmate.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

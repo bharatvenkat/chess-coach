@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Rb8",
+    "line": [
+      "Rb8",
+      "a6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ra6",
+      "line": [
+        "Ra6",
+        "Bb7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ra6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Ra6 the move that punished Rb8 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rb8 was the mistake. After Rb8 a6 material is level and Black is losing. Ra6 was better: after Ra6 Bb7 material is level and Black is equal. After Ra6 the move that punished Rb8 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

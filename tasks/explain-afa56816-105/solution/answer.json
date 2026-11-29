@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Re8+",
+    "line": [
+      "Re8+",
+      "Kf5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ba3",
+      "line": [
+        "Ba3",
+        "Ke5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ba3",
+          "Kf5",
+          "Ke7"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Ba3 the same idea Kf5 no longer works: after Ba3 Kf5 Ke7 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Re8+ was the mistake. After Re8+ Kf5 material is level and Black is losing. Ba3 was better: after Ba3 Ke5 material is level and Black is equal. After Ba3 the same idea Kf5 no longer works: after Ba3 Kf5 Ke7 material is level and Black is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

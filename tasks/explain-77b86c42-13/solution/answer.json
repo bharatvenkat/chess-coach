@@ -1,0 +1,59 @@
+{
+  "played": {
+    "move": "Nfd7",
+    "line": [
+      "Nfd7",
+      "Nxe5",
+      "Bxd1",
+      "Bxd7+",
+      "Qxd7",
+      "Nxd7",
+      "Bxc2",
+      "Nxc5",
+      "dxc5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "pin",
+      "sacrifice"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bd7",
+      "line": [
+        "Bd7",
+        "Nxe5",
+        "dxe5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bd7",
+          "Nxe5",
+          "dxe5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bd7 the same idea Nxe5 no longer works: after Bd7 Nxe5 dxe5 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nfd7 was the mistake. After Nfd7 Nxe5 Bxd1 Bxd7+ Qxd7 Nxd7 Bxc2 Nxc5 dxc5 material is level and Black is losing. Bd7 was better: after Bd7 Nxe5 dxe5 material is level and Black is equal. After Bd7 the same idea Nxe5 no longer works: after Bd7 Nxe5 dxe5 material is level and Black is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

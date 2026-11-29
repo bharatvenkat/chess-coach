@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "f4",
+    "line": [
+      "f4",
+      "exf4"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "e4",
+      "line": [
+        "e4",
+        "Kd6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "e4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After e4 the move that punished f4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "f4 was the mistake. After f4 exf4 White is down 1 points of material and equal. e4 was better: after e4 Kd6 material is level and White is better. After e4 the move that punished f4 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Qb3",
+    "line": [
+      "Qb3",
+      "Bf3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Be2",
+      "line": [
+        "Be2",
+        "Bh3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Be2",
+          "Bf3",
+          "Bxf3"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Be2 the same idea Bf3 no longer works: after Be2 Bf3 Bxf3 White is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qb3 was the mistake. After Qb3 Bf3 material is level and White is losing. Be2 was better: after Be2 Bh3 material is level and White is equal. After Be2 the same idea Bf3 no longer works: after Be2 Bf3 Bxf3 White is up 3 points of material and better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

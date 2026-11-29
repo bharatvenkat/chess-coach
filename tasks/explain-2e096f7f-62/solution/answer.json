@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Rd3",
+    "line": [
+      "Rd3",
+      "Bxf5"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bd3",
+      "line": [
+        "Bd3",
+        "Bd5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bd3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bd3 the move that punished Rd3 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rd3 was the mistake. After Rd3 Bxf5 White is down 3 points of material and worse. Bd3 was better: after Bd3 Bd5 material is level and White is equal. After Bd3 the move that punished Rd3 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

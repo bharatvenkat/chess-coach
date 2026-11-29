@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "Qe6",
+    "line": [
+      "Qe6",
+      "Rc6+",
+      "Kxc6",
+      "Qxe6+"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "attraction",
+      "deflection"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rf8",
+      "line": [
+        "Rf8",
+        "Qh7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rf8",
+          "Rc6+",
+          "Kxc6"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Rf8 the same idea Rc6+ no longer works: after Rf8 Rc6+ Kxc6 Black is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qe6 was the mistake. After Qe6 Rc6+ Kxc6 Qxe6+ Black is down 4 points of material and worse. Rf8 was better: after Rf8 Qh7 material is level and Black is better. After Rf8 the same idea Rc6+ no longer works: after Rf8 Rc6+ Kxc6 Black is up 5 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rxh3+",
+    "line": [
+      "Rxh3+",
+      "Kxh3"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rh6",
+      "line": [
+        "Rh6",
+        "Kg3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rh6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rh6 the move that punished Rxh3+ is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxh3+ was the mistake. After Rxh3+ Kxh3 Black is down 4 points of material and losing. Rh6 was better: after Rh6 Kg3 material is level and Black is equal. After Rh6 the move that punished Rxh3+ is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

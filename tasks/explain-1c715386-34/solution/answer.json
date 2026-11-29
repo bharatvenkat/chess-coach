@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "g4",
+    "line": [
+      "g4",
+      "Nf4",
+      "gxf5",
+      "Nxh5"
+    ],
+    "outcome": {
+      "material": -6,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "trappedPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rfe1",
+      "line": [
+        "Rfe1",
+        "Qc6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rfe1",
+          "Nf4",
+          "Qg4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rfe1 the same idea Nf4 no longer works: after Rfe1 Nf4 Qg4 material is level and White is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "g4 was the mistake. After g4 Nf4 gxf5 Nxh5 White is down 6 points of material and worse. Rfe1 was better: after Rfe1 Qc6 material is level and White is equal. After Rfe1 the same idea Nf4 no longer works: after Rfe1 Nf4 Qg4 material is level and White is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

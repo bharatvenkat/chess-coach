@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Qf5",
+    "line": [
+      "Qf5",
+      "Ra1"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rc1",
+      "line": [
+        "Rc1",
+        "Rfd8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rc1",
+          "Ra1",
+          "Rxa1"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rc1 the same idea Ra1 no longer works: after Rc1 Ra1 Rxa1 White is up 5 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qf5 was the mistake. After Qf5 Ra1 material is level and White is losing. Rc1 was better: after Rc1 Rfd8 material is level and White is worse. After Rc1 the same idea Ra1 no longer works: after Rc1 Ra1 Rxa1 White is up 5 points of material and better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

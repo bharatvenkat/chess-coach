@@ -1,0 +1,44 @@
+{
+  "played": {
+    "move": "Qg2",
+    "line": [
+      "Qg2",
+      "Qxg2+",
+      "Kxg2"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxc6+",
+      "line": [
+        "Qxc6+",
+        "Kd8",
+        "Qxa8+"
+      ],
+      "outcome": {
+        "material": 6,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "fork"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qxc6+ wins on the spot: after Qxc6+ Kd8 Qxa8+ White is up 6 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Qg2 was the mistake. After Qg2 Qxg2+ Kxg2 material is level and White is equal. Qxc6+ was better: after Qxc6+ Kd8 Qxa8+ White is up 6 points of material and winning. Qxc6+ wins on the spot: after Qxc6+ Kd8 Qxa8+ White is up 6 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

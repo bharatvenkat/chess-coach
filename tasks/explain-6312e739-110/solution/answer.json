@@ -1,0 +1,44 @@
+{
+  "played": {
+    "move": "axb4",
+    "line": [
+      "axb4"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "a6",
+      "line": [
+        "a6",
+        "b3",
+        "a7",
+        "b2",
+        "a8=R#"
+      ],
+      "outcome": {
+        "material": 4,
+        "mate": "player",
+        "assessment": "winning"
+      },
+      "themes": [
+        "promotion"
+      ],
+      "why_better": {
+        "kind": "mate",
+        "line": null,
+        "outcome": null,
+        "text": "a6 wins on the spot: after a6 b3 a7 b2 a8=R# White delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "axb4 was the mistake. After axb4 White is up 1 points of material and equal. a6 was better: after a6 b3 a7 b2 a8=R# White delivers checkmate. a6 wins on the spot: after a6 b3 a7 b2 a8=R# White delivers checkmate.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

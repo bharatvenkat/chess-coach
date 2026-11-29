@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Rb3",
+    "line": [
+      "Rb3",
+      "Nxd5"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxc5",
+      "line": [
+        "Nxc5",
+        "Ne4"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nxc5",
+          "Nxd5",
+          "Qxd2+",
+          "Nxd2",
+          "cxd5"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Nxc5 the same idea Nxd5 no longer works: after Nxc5 Nxd5 Qxd2+ Nxd2 cxd5 Black is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rb3 was the mistake. After Rb3 Nxd5 Black is down 1 points of material and worse. Nxc5 was better: after Nxc5 Ne4 Black is up 1 points of material and better. After Nxc5 the same idea Nxd5 no longer works: after Nxc5 Nxd5 Qxd2+ Nxd2 cxd5 Black is up 3 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

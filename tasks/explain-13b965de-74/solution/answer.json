@@ -1,0 +1,39 @@
+{
+  "played": {
+    "move": "Qg5+",
+    "line": [
+      "Qg5+",
+      "Kg7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qf8#",
+      "line": [
+        "Qf8#"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": "player",
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "mate",
+        "line": null,
+        "outcome": null,
+        "text": "Qf8# wins on the spot: after Qf8# White delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Qg5+ was the mistake. After Qg5+ Kg7 material is level and White is equal. Qf8# was better: after Qf8# White delivers checkmate. Qf8# wins on the spot: after Qf8# White delivers checkmate.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "h4",
+    "line": [
+      "h4",
+      "Rxg3+"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ra6+",
+      "line": [
+        "Ra6+",
+        "Kg7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ra6+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Ra6+ the move that punished h4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "h4 was the mistake. After h4 Rxg3+ White is down 1 points of material and equal. Ra6+ was better: after Ra6+ Kg7 material is level and White is better. After Ra6+ the move that punished h4 is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qf6",
+    "line": [
+      "Qf6",
+      "Qxe8"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "g6",
+      "line": [
+        "g6",
+        "Qh3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "g6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After g6 the move that punished Qf6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Qf6 was the mistake. After Qf6 Qxe8 Black is down 5 points of material and worse. g6 was better: after g6 Qh3 material is level and Black is better. After g6 the move that punished Qf6 is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

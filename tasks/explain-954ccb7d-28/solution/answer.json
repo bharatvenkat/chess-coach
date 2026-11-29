@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Ng4",
+    "line": [
+      "Ng4",
+      "Bxg4"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxd4",
+      "line": [
+        "Qxd4",
+        "c5"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qxd4"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Qxd4 the move that punished Ng4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Ng4 was the mistake. After Ng4 Bxg4 White is down 3 points of material and losing. Qxd4 was better: after Qxd4 c5 White is up 1 points of material and equal. After Qxd4 the move that punished Ng4 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

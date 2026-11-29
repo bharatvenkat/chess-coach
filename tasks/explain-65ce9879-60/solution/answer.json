@@ -1,0 +1,41 @@
+{
+  "played": {
+    "move": "Rxc2",
+    "line": [
+      "Rxc2",
+      "Qxc2+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nd1",
+      "line": [
+        "Nd1",
+        "Qg2",
+        "Qxd4"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nd1 wins on the spot: after Nd1 Qg2 Qxd4 White is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rxc2 was the mistake. After Rxc2 Qxc2+ material is level and White is worse. Nd1 was better: after Nd1 Qg2 Qxd4 White is up 3 points of material and better. Nd1 wins on the spot: after Nd1 Qg2 Qxd4 White is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kb1",
+    "line": [
+      "Kb1",
+      "Qf1+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kd2",
+      "line": [
+        "Kd2",
+        "Qb4+"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kd2",
+          "Qf1",
+          "Qxf8+"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Kd2 the same idea Qf1 no longer works: after Kd2 Qf1 Qxf8+ White is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kb1 was the mistake. After Kb1 Qf1+ material is level and White is equal. Kd2 was better: after Kd2 Qb4+ material is level and White is better. After Kd2 the same idea Qf1 no longer works: after Kd2 Qf1 Qxf8+ White is up 3 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

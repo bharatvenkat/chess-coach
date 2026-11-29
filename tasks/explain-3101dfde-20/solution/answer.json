@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Ne5",
+    "line": [
+      "Ne5",
+      "Bxe2",
+      "Nxe2"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rfd1",
+      "line": [
+        "Rfd1",
+        "Nfd7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rfd1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rfd1 the move that punished Ne5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Ne5 was the mistake. After Ne5 Bxe2 Nxe2 material is level and White is worse. Rfd1 was better: after Rfd1 Nfd7 material is level and White is better. After Rfd1 the move that punished Ne5 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

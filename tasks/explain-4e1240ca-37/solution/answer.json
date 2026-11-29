@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "f4",
+    "line": [
+      "f4",
+      "e4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bc8",
+      "line": [
+        "Bc8",
+        "Nd4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bc8",
+          "e4",
+          "fxe4"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bc8 the same idea e4 no longer works: after Bc8 e4 fxe4 Black is up 1 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "f4 was the mistake. After f4 e4 material is level and Black is worse. Bc8 was better: after Bc8 Nd4 material is level and Black is equal. After Bc8 the same idea e4 no longer works: after Bc8 e4 fxe4 Black is up 1 points of material and equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

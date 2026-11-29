@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "b4",
+    "line": [
+      "b4",
+      "Nxd4",
+      "Bxd4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rd1",
+      "line": [
+        "Rd1",
+        "O-O"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rd1",
+          "Nxd4",
+          "cxd4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rd1 the same idea Nxd4 no longer works: after Rd1 Nxd4 cxd4 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "b4 was the mistake. After b4 Nxd4 Bxd4 material is level and White is worse. Rd1 was better: after Rd1 O-O material is level and White is equal. After Rd1 the same idea Nxd4 no longer works: after Rd1 Nxd4 cxd4 material is level and White is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

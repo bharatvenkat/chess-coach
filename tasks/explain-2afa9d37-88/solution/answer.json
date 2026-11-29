@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Nxa6",
+    "line": [
+      "Nxa6",
+      "Nxb6"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bxa5",
+      "line": [
+        "Bxa5",
+        "Nxa5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bxa5"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bxa5 the move that punished Nxa6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Nxa6 was the mistake. After Nxa6 Nxb6 White is down 2 points of material and worse. Bxa5 was better: after Bxa5 Nxa5 material is level and White is equal. After Bxa5 the move that punished Nxa6 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kh6",
+    "line": [
+      "Kh6",
+      "Qxf6+"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kg8",
+      "line": [
+        "Kg8",
+        "h3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kg8",
+          "Qxf6",
+          "Qxc7"
+        ],
+        "outcome": {
+          "material": 2,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Kg8 the same idea Qxf6 no longer works: after Kg8 Qxf6 Qxc7 Black is up 2 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Kh6 was the mistake. After Kh6 Qxf6+ Black is down 1 points of material and losing. Kg8 was better: after Kg8 h3 material is level and Black is better. After Kg8 the same idea Qxf6 no longer works: after Kg8 Qxf6 Qxc7 Black is up 2 points of material and winning.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

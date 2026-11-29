@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "d7",
+    "line": [
+      "d7",
+      "Qxf8"
+    ],
+    "outcome": {
+      "material": -9,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qe7+",
+      "line": [
+        "Qe7+",
+        "Kf5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qe7+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Qe7+ the move that punished d7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "d7 was the mistake. After d7 Qxf8 White is down 9 points of material and losing. Qe7+ was better: after Qe7+ Kf5 material is level and White is winning. After Qe7+ the move that punished d7 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

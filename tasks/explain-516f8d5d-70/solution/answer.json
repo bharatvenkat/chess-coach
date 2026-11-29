@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Rf1",
+    "line": [
+      "Rf1",
+      "Bxf1",
+      "Kxf1"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bc3",
+      "line": [
+        "Bc3",
+        "Rd5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bc3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bc3 the move that punished Rf1 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Rf1 was the mistake. After Rf1 Bxf1 Kxf1 White is down 2 points of material and losing. Bc3 was better: after Bc3 Rd5 material is level and White is equal. After Bc3 the move that punished Rf1 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

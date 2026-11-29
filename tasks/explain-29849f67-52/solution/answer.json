@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qg4",
+    "line": [
+      "Qg4",
+      "Be7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Be3",
+      "line": [
+        "Be3",
+        "Be7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Be3",
+          "Be7",
+          "Rd5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Be3 the same idea Be7 no longer works: after Be3 Be7 Rd5 material is level and White is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qg4 was the mistake. After Qg4 Be7 material is level and White is worse. Be3 was better: after Be3 Be7 material is level and White is better. After Be3 the same idea Be7 no longer works: after Be3 Be7 Rd5 material is level and White is better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

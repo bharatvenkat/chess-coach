@@ -1,0 +1,56 @@
+{
+  "played": {
+    "move": "Be2",
+    "line": [
+      "Be2",
+      "Qxe1+",
+      "Kh2",
+      "Qxf2",
+      "Bc4+",
+      "Rxc4",
+      "Qxc4+"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qg6",
+      "line": [
+        "Qg6",
+        "Qxe1+",
+        "Rxe1"
+      ],
+      "outcome": {
+        "material": 4,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qg6",
+          "Qxe1+",
+          "Rxe1"
+        ],
+        "outcome": {
+          "material": 4,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qg6 the same idea Qxe1+ no longer works: after Qg6 Qxe1+ Rxe1 White is up 4 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Be2 was the mistake. After Be2 Qxe1+ Kh2 Qxf2 Bc4+ Rxc4 Qxc4+ White is down 4 points of material and worse. Qg6 was better: after Qg6 Qxe1+ Rxe1 White is up 4 points of material and winning. After Qg6 the same idea Qxe1+ no longer works: after Qg6 Qxe1+ Rxe1 White is up 4 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

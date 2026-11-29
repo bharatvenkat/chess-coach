@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "Nf4",
+    "line": [
+      "Nf4",
+      "Rf5+",
+      "Kg6",
+      "Rxf4"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nf6",
+      "line": [
+        "Nf6",
+        "Rh4",
+        "Rxf8"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nf6",
+          "Rf5",
+          "Rxf8"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nf6 the same idea Rf5 no longer works: after Nf6 Rf5 Rxf8 Black is up 3 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nf4 was the mistake. After Nf4 Rf5+ Kg6 Rxf4 Black is down 3 points of material and losing. Nf6 was better: after Nf6 Rh4 Rxf8 Black is up 3 points of material and equal. After Nf6 the same idea Rf5 no longer works: after Nf6 Rf5 Rxf8 Black is up 3 points of material and equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

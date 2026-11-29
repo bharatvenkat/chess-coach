@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Qf6",
+    "line": [
+      "Qf6",
+      "Rh1#"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": "opponent",
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kxg1",
+      "line": [
+        "Kxg1",
+        "a5"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kxg1"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Kxg1 the move that punished Qf6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qf6 was the mistake. After Qf6 Rh1# White is checkmated. Kxg1 was better: after Kxg1 a5 White is up 5 points of material and winning. After Kxg1 the move that punished Qf6 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

@@ -1,0 +1,44 @@
+{
+  "played": {
+    "move": "Qe8",
+    "line": [
+      "Qe8",
+      "Be1"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxc3",
+      "line": [
+        "Nxc3",
+        "Rxd8",
+        "Nxa2"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "fork",
+        "hangingPiece"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nxc3 wins on the spot: after Nxc3 Rxd8 Nxa2 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Qe8 was the mistake. After Qe8 Be1 material is level and Black is worse. Nxc3 was better: after Nxc3 Rxd8 Nxa2 Black is up 3 points of material and better. Nxc3 wins on the spot: after Nxc3 Rxd8 Nxa2 Black is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

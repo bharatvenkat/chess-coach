@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Ne3",
+    "line": [
+      "Ne3",
+      "a3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Na3",
+      "line": [
+        "Na3",
+        "Kb3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Na3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Na3 the move that punished Ne3 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Ne3 was the mistake. After Ne3 a3 material is level and White is worse. Na3 was better: after Na3 Kb3 material is level and White is equal. After Na3 the move that punished Ne3 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

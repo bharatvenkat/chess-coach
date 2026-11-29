@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Rxd6+",
+    "line": [
+      "Rxd6+",
+      "Kxd6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "f5+",
+      "line": [
+        "f5+",
+        "Ke7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "f5+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After f5+ the move that punished Rxd6+ is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxd6+ was the mistake. After Rxd6+ Kxd6 material is level and White is losing. f5+ was better: after f5+ Ke7 material is level and White is equal. After f5+ the move that punished Rxd6+ is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

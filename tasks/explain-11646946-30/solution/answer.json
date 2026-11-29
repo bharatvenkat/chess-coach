@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Ba3",
+    "line": [
+      "Ba3",
+      "Bg5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "cxd5",
+      "line": [
+        "cxd5",
+        "Bd3"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "cxd5",
+          "Bg5",
+          "Nc4"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After cxd5 the same idea Bg5 no longer works: after cxd5 Bg5 Nc4 White is up 1 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Ba3 was the mistake. After Ba3 Bg5 material is level and White is worse. cxd5 was better: after cxd5 Bd3 White is up 1 points of material and equal. After cxd5 the same idea Bg5 no longer works: after cxd5 Bg5 Nc4 White is up 1 points of material and better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

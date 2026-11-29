@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kf2",
+    "line": [
+      "Kf2",
+      "Rg7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kh2",
+      "line": [
+        "Kh2",
+        "Rg7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kh2",
+          "Rg7",
+          "Qf2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Kh2 the same idea Rg7 no longer works: after Kh2 Rg7 Qf2 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kf2 was the mistake. After Kf2 Rg7 material is level and White is losing. Kh2 was better: after Kh2 Rg7 material is level and White is equal. After Kh2 the same idea Rg7 no longer works: after Kh2 Rg7 Qf2 material is level and White is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

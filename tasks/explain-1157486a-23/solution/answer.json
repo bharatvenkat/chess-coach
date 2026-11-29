@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Nxe4",
+    "line": [
+      "Nxe4",
+      "Bxe4",
+      "Bxd4"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nbd7",
+      "line": [
+        "Nbd7",
+        "O-O"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nbd7"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nbd7 the move that punished Nxe4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Nxe4 was the mistake. After Nxe4 Bxe4 Bxd4 Black is up 1 points of material and worse. Nbd7 was better: after Nbd7 O-O material is level and Black is equal. After Nbd7 the move that punished Nxe4 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

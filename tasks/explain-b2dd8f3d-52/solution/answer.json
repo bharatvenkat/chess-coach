@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Rd1",
+    "line": [
+      "Rd1",
+      "Nh7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxf6+",
+      "line": [
+        "Bxf6+",
+        "Kxf6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bxf6+"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Bxf6+ the move that punished Rd1 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rd1 was the mistake. After Rd1 Nh7 material is level and White is worse. Bxf6+ was better: after Bxf6+ Kxf6 material is level and White is worse. After Bxf6+ the move that punished Rd1 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

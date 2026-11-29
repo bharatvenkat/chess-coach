@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "d4",
+    "line": [
+      "d4",
+      "Rxc6+",
+      "Kd5",
+      "Rxc2"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Be4",
+      "line": [
+        "Be4",
+        "Rxc6+"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Be4",
+          "Rxc6+",
+          "Ke7"
+        ],
+        "outcome": {
+          "material": -1,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Be4 the same idea Rxc6+ no longer works: after Be4 Rxc6+ Ke7 Black is down 1 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "d4 was the mistake. After d4 Rxc6+ Kd5 Rxc2 Black is down 4 points of material and equal. Be4 was better: after Be4 Rxc6+ Black is down 1 points of material and better. After Be4 the same idea Rxc6+ no longer works: after Be4 Rxc6+ Ke7 Black is down 1 points of material and better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

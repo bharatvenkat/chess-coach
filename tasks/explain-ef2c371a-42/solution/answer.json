@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "f3",
+    "line": [
+      "f3",
+      "Qxe3+"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "a4",
+      "line": [
+        "a4",
+        "Rb8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "a4",
+          "Qxe3",
+          "fxe3"
+        ],
+        "outcome": {
+          "material": 8,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After a4 the same idea Qxe3 no longer works: after a4 Qxe3 fxe3 White is up 8 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "f3 was the mistake. After f3 Qxe3+ White is down 1 points of material and worse. a4 was better: after a4 Rb8 material is level and White is equal. After a4 the same idea Qxe3 no longer works: after a4 Qxe3 fxe3 White is up 8 points of material and winning.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

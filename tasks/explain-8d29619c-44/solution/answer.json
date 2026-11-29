@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Bxg4",
+    "line": [
+      "Bxg4",
+      "Rxf2"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qb2",
+      "line": [
+        "Qb2",
+        "e5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qb2",
+          "Rxf2",
+          "Qxg7#"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": "player",
+          "assessment": "winning"
+        },
+        "text": "After Qb2 the same idea Rxf2 no longer works: after Qb2 Rxf2 Qxg7# White delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Bxg4 was the mistake. After Bxg4 Rxf2 material is level and White is worse. Qb2 was better: after Qb2 e5 material is level and White is better. After Qb2 the same idea Rxf2 no longer works: after Qb2 Rxf2 Qxg7# White delivers checkmate.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

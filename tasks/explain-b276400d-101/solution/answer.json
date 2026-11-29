@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Ra4",
+    "line": [
+      "Ra4",
+      "Be7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxf3",
+      "line": [
+        "Rxf3",
+        "Be7"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxf3",
+          "Be7",
+          "Kg5",
+          "Rxf6",
+          "Rxf6"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rxf3 the same idea Be7 no longer works: after Rxf3 Be7 Kg5 Rxf6 Rxf6 Black is up 3 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Ra4 was the mistake. After Ra4 Be7 material is level and Black is worse. Rxf3 was better: after Rxf3 Be7 Black is up 1 points of material and equal. After Rxf3 the same idea Be7 no longer works: after Rxf3 Be7 Kg5 Rxf6 Rxf6 Black is up 3 points of material and equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

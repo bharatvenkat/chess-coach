@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Bd7",
+    "line": [
+      "Bd7",
+      "b7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kxb6",
+      "line": [
+        "Kxb6",
+        "Nf3",
+        "Bxf3"
+      ],
+      "outcome": {
+        "material": 4,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kxb6"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Kxb6 the move that punished Bd7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Bd7 was the mistake. After Bd7 b7 material is level and Black is losing. Kxb6 was better: after Kxb6 Nf3 Bxf3 Black is up 4 points of material and equal. After Kxb6 the move that punished Bd7 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

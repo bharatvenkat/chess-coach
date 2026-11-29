@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Qc2",
+    "line": [
+      "Qc2",
+      "Rc1",
+      "Qxc1",
+      "Nxc1",
+      "Bxe1",
+      "Qxe1"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxe4",
+      "line": [
+        "Qxe4",
+        "Bf3"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qxe4",
+          "Rc1",
+          "Rxc1"
+        ],
+        "outcome": {
+          "material": 6,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qxe4 the same idea Rc1 no longer works: after Qxe4 Rc1 Rxc1 Black is up 6 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qc2 was the mistake. After Qc2 Rc1 Qxc1 Nxc1 Bxe1 Qxe1 Black is down 2 points of material and equal. Qxe4 was better: after Qxe4 Bf3 Black is up 1 points of material and better. After Qxe4 the same idea Rc1 no longer works: after Qxe4 Rc1 Rxc1 Black is up 6 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

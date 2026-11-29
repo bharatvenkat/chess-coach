@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Kg4",
+    "line": [
+      "Kg4",
+      "Rf4+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ke4",
+      "line": [
+        "Ke4",
+        "Rf6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ke4",
+          "Rf4+",
+          "Kd5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Ke4 the same idea Rf4+ no longer works: after Ke4 Rf4+ Kd5 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Kg4 was the mistake. After Kg4 Rf4+ material is level and Black is losing. Ke4 was better: after Ke4 Rf6 material is level and Black is equal. After Ke4 the same idea Rf4+ no longer works: after Ke4 Rf4+ Kd5 material is level and Black is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

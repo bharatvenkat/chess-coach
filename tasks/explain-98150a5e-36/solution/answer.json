@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Be1",
+    "line": [
+      "Be1",
+      "Bxe2"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bd3",
+      "line": [
+        "Bd3",
+        "Qd8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bd3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bd3 the move that punished Be1 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Be1 was the mistake. After Be1 Bxe2 White is down 3 points of material and worse. Bd3 was better: after Bd3 Qd8 material is level and White is equal. After Bd3 the move that punished Be1 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Ne5",
+    "line": [
+      "Ne5",
+      "dxe5",
+      "Rxd1",
+      "Rxd1"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "a6",
+      "line": [
+        "a6",
+        "Qa1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "a6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After a6 the move that punished Ne5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Ne5 was the mistake. After Ne5 dxe5 Rxd1 Rxd1 Black is up 1 points of material and worse. a6 was better: after a6 Qa1 material is level and Black is better. After a6 the move that punished Ne5 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

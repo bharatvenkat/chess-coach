@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Bg4",
+    "line": [
+      "Bg4",
+      "h3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bg6",
+      "line": [
+        "Bg6",
+        "h4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bg6",
+          "h3",
+          "Rac8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bg6 the same idea h3 no longer works: after Bg6 h3 Rac8 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Bg4 was the mistake. After Bg4 h3 material is level and Black is worse. Bg6 was better: after Bg6 h4 material is level and Black is equal. After Bg6 the same idea h3 no longer works: after Bg6 h3 Rac8 material is level and Black is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

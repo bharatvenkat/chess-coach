@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "d5",
+    "line": [
+      "d5",
+      "Qxg7",
+      "dxc4",
+      "Qxh8"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "pin",
+      "trappedPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nge7",
+      "line": [
+        "Nge7",
+        "Qxg7"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nge7",
+          "Qxg7",
+          "Rg8"
+        ],
+        "outcome": {
+          "material": -1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nge7 the same idea Qxg7 no longer works: after Nge7 Qxg7 Rg8 Black is down 1 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "d5 was the mistake. After d5 Qxg7 dxc4 Qxh8 Black is down 3 points of material and worse. Nge7 was better: after Nge7 Qxg7 Black is down 1 points of material and equal. After Nge7 the same idea Qxg7 no longer works: after Nge7 Qxg7 Rg8 Black is down 1 points of material and equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

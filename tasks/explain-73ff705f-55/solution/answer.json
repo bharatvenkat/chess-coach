@@ -1,0 +1,55 @@
+{
+  "played": {
+    "move": "Rb8",
+    "line": [
+      "Rb8",
+      "Qg3+",
+      "e5",
+      "Qxe5+",
+      "Kd7",
+      "Qxb8",
+      "Qf1+"
+    ],
+    "outcome": {
+      "material": -6,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": [
+      "skewer"
+    ]
+  },
+  "better": [
+    {
+      "move": "Kd7",
+      "line": [
+        "Kd7",
+        "Qe1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kd7",
+          "Qg3",
+          "Rc8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Kd7 the same idea Qg3 no longer works: after Kd7 Qg3 Rc8 material is level and Black is winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rb8 was the mistake. After Rb8 Qg3+ e5 Qxe5+ Kd7 Qxb8 Qf1+ Black is down 6 points of material and equal. Kd7 was better: after Kd7 Qe1 material is level and Black is better. After Kd7 the same idea Qg3 no longer works: after Kd7 Qg3 Rc8 material is level and Black is winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

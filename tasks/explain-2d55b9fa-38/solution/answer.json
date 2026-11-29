@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "g4",
+    "line": [
+      "g4",
+      "Rxe1"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxe5",
+      "line": [
+        "Rxe5",
+        "Nxe5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxe5"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rxe5 the move that punished g4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "g4 was the mistake. After g4 Rxe1 White is down 5 points of material and losing. Rxe5 was better: after Rxe5 Nxe5 material is level and White is equal. After Rxe5 the move that punished g4 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

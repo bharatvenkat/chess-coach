@@ -1,0 +1,51 @@
+{
+  "played": {
+    "move": "Qf6",
+    "line": [
+      "Qf6",
+      "Qxh3"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "a5",
+      "line": [
+        "a5",
+        "Qxh3",
+        "Bxg5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "a5",
+          "Qxh3",
+          "Bxg5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After a5 the same idea Qxh3 no longer works: after a5 Qxh3 Bxg5 material is level and Black is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qf6 was the mistake. After Qf6 Qxh3 Black is down 3 points of material and worse. a5 was better: after a5 Qxh3 Bxg5 material is level and Black is better. After a5 the same idea Qxh3 no longer works: after a5 Qxh3 Bxg5 material is level and Black is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

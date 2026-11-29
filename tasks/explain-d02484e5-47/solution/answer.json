@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "a4",
+    "line": [
+      "a4",
+      "Nxg6",
+      "hxg6"
+    ],
+    "outcome": {
+      "material": -6,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qg5",
+      "line": [
+        "Qg5",
+        "h3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qg5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qg5 the move that punished a4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "a4 was the mistake. After a4 Nxg6 hxg6 Black is down 6 points of material and losing. Qg5 was better: after Qg5 h3 material is level and Black is equal. After Qg5 the move that punished a4 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Ba5",
+    "line": [
+      "Ba5",
+      "Qa1+",
+      "Kh2",
+      "Qxa5"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "f3",
+      "line": [
+        "f3",
+        "Qb1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "f3",
+          "Qa1",
+          "Kf2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After f3 the same idea Qa1 no longer works: after f3 Qa1 Kf2 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Ba5 was the mistake. After Ba5 Qa1+ Kh2 Qxa5 White is down 3 points of material and worse. f3 was better: after f3 Qb1 material is level and White is equal. After f3 the same idea Qa1 no longer works: after f3 Qa1 Kf2 material is level and White is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

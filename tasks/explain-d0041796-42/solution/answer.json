@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rxd6",
+    "line": [
+      "Rxd6",
+      "Qxa1+"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rab1",
+      "line": [
+        "Rab1",
+        "Qxa3"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rab1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rab1 the move that punished Rxd6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxd6 was the mistake. After Rxd6 Qxa1+ White is down 4 points of material and losing. Rab1 was better: after Rab1 Qxa3 White is down 1 points of material and equal. After Rab1 the move that punished Rxd6 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

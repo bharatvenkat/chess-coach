@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "c4",
+    "line": [
+      "c4",
+      "Bb4",
+      "Qxb4",
+      "axb4"
+    ],
+    "outcome": {
+      "material": -6,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Ne2",
+      "line": [
+        "Ne2",
+        "Nf6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ne2",
+          "Bb4",
+          "cxb4"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Ne2 the same idea Bb4 no longer works: after Ne2 Bb4 cxb4 White is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "c4 was the mistake. After c4 Bb4 Qxb4 axb4 White is down 6 points of material and losing. Ne2 was better: after Ne2 Nf6 material is level and White is worse. After Ne2 the same idea Bb4 no longer works: after Ne2 Bb4 cxb4 White is up 3 points of material and better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

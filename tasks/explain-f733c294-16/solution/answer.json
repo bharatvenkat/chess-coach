@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "b3",
+    "line": [
+      "b3",
+      "Nxc3"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Na4",
+      "line": [
+        "Na4",
+        "Nf6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Na4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Na4 the move that punished b3 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "b3 was the mistake. After b3 Nxc3 White is down 3 points of material and worse. Na4 was better: after Na4 Nf6 material is level and White is better. After Na4 the move that punished b3 is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

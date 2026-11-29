@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Bxa6",
+    "line": [
+      "Bxa6",
+      "Qxa6"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "O-O",
+      "line": [
+        "O-O",
+        "Nd7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "O-O"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After O-O the move that punished Bxa6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Bxa6 was the mistake. After Bxa6 Qxa6 White is down 2 points of material and equal. O-O was better: after O-O Nd7 material is level and White is winning. After O-O the move that punished Bxa6 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

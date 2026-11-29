@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Nb6",
+    "line": [
+      "Nb6",
+      "Bc7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nf6",
+      "line": [
+        "Nf6",
+        "Bf3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nf6",
+          "Bc7",
+          "Qd7"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nf6 the same idea Bc7 no longer works: after Nf6 Bc7 Qd7 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nb6 was the mistake. After Nb6 Bc7 material is level and Black is worse. Nf6 was better: after Nf6 Bf3 material is level and Black is equal. After Nf6 the same idea Bc7 no longer works: after Nf6 Bc7 Qd7 material is level and Black is equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

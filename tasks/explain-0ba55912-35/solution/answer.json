@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "h5",
+    "line": [
+      "h5",
+      "gxh5"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxc3",
+      "line": [
+        "Rxc3",
+        "Qxh7+"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxc3"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Rxc3 the move that punished h5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "h5 was the mistake. After h5 gxh5 Black is down 1 points of material and losing. Rxc3 was better: after Rxc3 Qxh7+ Black is up 2 points of material and worse. After Rxc3 the move that punished h5 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

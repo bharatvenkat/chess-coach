@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "Kf5",
+    "line": [
+      "Kf5",
+      "Kd2"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rh1+",
+      "line": [
+        "Rh1+",
+        "Kd2",
+        "Rxb1"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "skewer"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Rh1+ wins on the spot: after Rh1+ Kd2 Rxb1 Black is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Kf5 was the mistake. After Kf5 Kd2 material is level and Black is equal. Rh1+ was better: after Rh1+ Kd2 Rxb1 Black is up 5 points of material and winning. Rh1+ wins on the spot: after Rh1+ Kd2 Rxb1 Black is up 5 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

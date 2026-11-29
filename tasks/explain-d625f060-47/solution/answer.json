@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Qxa2",
+    "line": [
+      "Qxa2",
+      "Bxh7+",
+      "Kxh7",
+      "Qxa2"
+    ],
+    "outcome": {
+      "material": -6,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "discoveredAttack"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qxc1+",
+      "line": [
+        "Qxc1+",
+        "Qf1"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qxc1+"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qxc1+ the move that punished Qxa2 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qxa2 was the mistake. After Qxa2 Bxh7+ Kxh7 Qxa2 Black is down 6 points of material and losing. Qxc1+ was better: after Qxc1+ Qf1 Black is up 5 points of material and winning. After Qxc1+ the move that punished Qxa2 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

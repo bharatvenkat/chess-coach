@@ -1,0 +1,51 @@
+{
+  "played": {
+    "move": "Nxa6+",
+    "line": [
+      "Nxa6+",
+      "Kb6"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rexg6",
+      "line": [
+        "Rexg6",
+        "hxg6",
+        "Ne6+",
+        "Kb6",
+        "Nxf8"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rexg6",
+          "Kb6",
+          "Rxg4"
+        ],
+        "outcome": {
+          "material": 8,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Rexg6 the same idea Kb6 no longer works: after Rexg6 Kb6 Rxg4 White is up 8 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Nxa6+ was the mistake. After Nxa6+ Kb6 White is up 1 points of material and worse. Rexg6 was better: after Rexg6 hxg6 Ne6+ Kb6 Nxf8 White is up 3 points of material and better. After Rexg6 the same idea Kb6 no longer works: after Rexg6 Kb6 Rxg4 White is up 8 points of material and winning.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

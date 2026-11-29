@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "c5",
+    "line": [
+      "c5",
+      "Nf5",
+      "Nxf5",
+      "Bxd8"
+    ],
+    "outcome": {
+      "material": -6,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Be5",
+      "line": [
+        "Be5",
+        "O-O"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Be5",
+          "Nf5",
+          "Bxc3+"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Be5 the same idea Nf5 no longer works: after Be5 Nf5 Bxc3+ Black is up 1 points of material and worse."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "c5 was the mistake. After c5 Nf5 Nxf5 Bxd8 Black is down 6 points of material and worse. Be5 was better: after Be5 O-O material is level and Black is worse. After Be5 the same idea Nf5 no longer works: after Be5 Nf5 Bxc3+ Black is up 1 points of material and worse.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

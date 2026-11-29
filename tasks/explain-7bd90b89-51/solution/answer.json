@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Nd2",
+    "line": [
+      "Nd2",
+      "Rd1"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxa5",
+      "line": [
+        "Nxa5",
+        "bxa5"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nxa5",
+          "Rd1",
+          "Nc4"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Nxa5 the same idea Rd1 no longer works: after Nxa5 Rd1 Nc4 Black is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nd2 was the mistake. After Nd2 Rd1 material is level and Black is worse. Nxa5 was better: after Nxa5 bxa5 Black is up 2 points of material and better. After Nxa5 the same idea Rd1 no longer works: after Nxa5 Rd1 Nc4 Black is up 5 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

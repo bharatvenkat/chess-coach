@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Ra5",
+    "line": [
+      "Ra5",
+      "Nxa5",
+      "bxa5"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ra6",
+      "line": [
+        "Ra6",
+        "Rb8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ra6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Ra6 the move that punished Ra5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Ra5 was the mistake. After Ra5 Nxa5 bxa5 White is down 2 points of material and worse. Ra6 was better: after Ra6 Rb8 material is level and White is better. After Ra6 the move that punished Ra5 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "Nf4",
+    "line": [
+      "Nf4",
+      "Rc3",
+      "Qxc3",
+      "bxc3"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxg4",
+      "line": [
+        "Qxg4",
+        "Qxe2",
+        "Qxg5"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qxg4",
+          "Rc3",
+          "Nxc3+",
+          "bxc3",
+          "Qxd1+"
+        ],
+        "outcome": {
+          "material": 12,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qxg4 the same idea Rc3 no longer works: after Qxg4 Rc3 Nxc3+ bxc3 Qxd1+ Black is up 12 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nf4 was the mistake. After Nf4 Rc3 Qxc3 bxc3 Black is down 4 points of material and worse. Qxg4 was better: after Qxg4 Qxe2 Qxg5 Black is up 1 points of material and better. After Qxg4 the same idea Rc3 no longer works: after Qxg4 Rc3 Nxc3+ bxc3 Qxd1+ Black is up 12 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

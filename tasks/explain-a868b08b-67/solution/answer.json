@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "bxc3",
+    "line": [
+      "bxc3",
+      "Qb4",
+      "Rxa2",
+      "Rxa2"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "trappedPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rxc3",
+      "line": [
+        "Rxc3",
+        "Rxc3",
+        "bxc3"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxc3",
+          "Qxb4",
+          "Rxc2"
+        ],
+        "outcome": {
+          "material": 7,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Rxc3 the same idea Qxb4 no longer works: after Rxc3 Qxb4 Rxc2 Black is up 7 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "bxc3 was the mistake. After bxc3 Qb4 Rxa2 Rxa2 Black is down 1 points of material and worse. Rxc3 was better: after Rxc3 Rxc3 bxc3 Black is up 3 points of material and equal. After Rxc3 the same idea Qxb4 no longer works: after Rxc3 Qxb4 Rxc2 Black is up 7 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

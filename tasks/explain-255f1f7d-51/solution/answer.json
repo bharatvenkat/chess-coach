@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Nc6",
+    "line": [
+      "Nc6",
+      "Qc3+",
+      "Ne5",
+      "Qxe5+"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qe4+",
+      "line": [
+        "Qe4+",
+        "Qd3",
+        "Qxh1+"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qe4+"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Qe4+ the move that punished Nc6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nc6 was the mistake. After Nc6 Qc3+ Ne5 Qxe5+ Black is down 3 points of material and losing. Qe4+ was better: after Qe4+ Qd3 Qxh1+ Black is up 5 points of material and worse. After Qe4+ the move that punished Nc6 is no longer playable.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

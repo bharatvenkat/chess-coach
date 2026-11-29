@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Re1",
+    "line": [
+      "Re1",
+      "f5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxc5",
+      "line": [
+        "Nxc5",
+        "Be7"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nxc5",
+          "f5",
+          "b4"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nxc5 the same idea f5 no longer works: after Nxc5 f5 b4 White is up 1 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Re1 was the mistake. After Re1 f5 material is level and White is worse. Nxc5 was better: after Nxc5 Be7 White is up 1 points of material and equal. After Nxc5 the same idea f5 no longer works: after Nxc5 f5 b4 White is up 1 points of material and equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "b3",
+    "line": [
+      "b3",
+      "Bxa3"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nc2",
+      "line": [
+        "Nc2",
+        "Ke2"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nc2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nc2 the move that punished b3 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "b3 was the mistake. After b3 Bxa3 Black is down 3 points of material and losing. Nc2 was better: after Nc2 Ke2 material is level and Black is equal. After Nc2 the move that punished b3 is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

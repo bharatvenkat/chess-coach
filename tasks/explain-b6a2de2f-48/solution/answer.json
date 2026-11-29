@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Bd7",
+    "line": [
+      "Bd7",
+      "Rd8",
+      "Bxe6",
+      "Rxd4"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Be2",
+      "line": [
+        "Be2",
+        "Rd8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Be2",
+          "Rd8",
+          "Nf3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Be2 the same idea Rd8 no longer works: after Be2 Rd8 Nf3 material is level and White is winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Bd7 was the mistake. After Bd7 Rd8 Bxe6 Rxd4 White is down 2 points of material and equal. Be2 was better: after Be2 Rd8 material is level and White is winning. After Be2 the same idea Rd8 no longer works: after Be2 Rd8 Nf3 material is level and White is winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

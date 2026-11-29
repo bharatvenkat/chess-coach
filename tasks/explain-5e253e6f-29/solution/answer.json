@@ -1,0 +1,42 @@
+{
+  "played": {
+    "move": "Bxd5",
+    "line": [
+      "Bxd5",
+      "Qa4+",
+      "Kf8",
+      "Qxb4+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxd5",
+      "line": [
+        "Qxd5",
+        "Re5"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qxd5 wins on the spot: after Qxd5 Re5 Black is up 3 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Bxd5 was the mistake. After Bxd5 Qa4+ Kf8 Qxb4+ material is level and Black is losing. Qxd5 was better: after Qxd5 Re5 Black is up 3 points of material and equal. Qxd5 wins on the spot: after Qxd5 Re5 Black is up 3 points of material and equal.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

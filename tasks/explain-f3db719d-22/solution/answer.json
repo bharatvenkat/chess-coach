@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qa4",
+    "line": [
+      "Qa4",
+      "Bxd3"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bxh7",
+      "line": [
+        "Bxh7",
+        "Rxh7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bxh7"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bxh7 the move that punished Qa4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Qa4 was the mistake. After Qa4 Bxd3 White is down 3 points of material and worse. Bxh7 was better: after Bxh7 Rxh7 material is level and White is equal. After Bxh7 the move that punished Qa4 is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

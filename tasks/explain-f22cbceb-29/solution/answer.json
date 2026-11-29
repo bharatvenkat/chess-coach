@@ -1,0 +1,45 @@
+{
+  "played": {
+    "move": "Be7",
+    "line": [
+      "Be7",
+      "h4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Kd8",
+      "line": [
+        "Kd8",
+        "h4",
+        "Qg6",
+        "Qe2",
+        "f5",
+        "cxd5",
+        "hxg4"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Kd8 wins on the spot: after Kd8 h4 Qg6 Qe2 f5 cxd5 hxg4 Black is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Be7 was the mistake. After Be7 h4 material is level and Black is equal. Kd8 was better: after Kd8 h4 Qg6 Qe2 f5 cxd5 hxg4 Black is up 2 points of material and better. Kd8 wins on the spot: after Kd8 h4 Qg6 Qe2 f5 cxd5 hxg4 Black is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

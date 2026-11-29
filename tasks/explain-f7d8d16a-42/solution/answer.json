@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Nb5",
+    "line": [
+      "Nb5",
+      "Rxd1+",
+      "Rxd1"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nf5",
+      "line": [
+        "Nf5",
+        "Qe6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nf5",
+          "Rxd1+",
+          "Rxd1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Nf5 the same idea Rxd1+ no longer works: after Nf5 Rxd1+ Rxd1 material is level and White is better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nb5 was the mistake. After Nb5 Rxd1+ Rxd1 material is level and White is equal. Nf5 was better: after Nf5 Qe6 material is level and White is better. After Nf5 the same idea Rxd1+ no longer works: after Nf5 Rxd1+ Rxd1 material is level and White is better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

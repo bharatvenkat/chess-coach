@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "f4",
+    "line": [
+      "f4",
+      "Kxe4"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rh2",
+      "line": [
+        "Rh2",
+        "Nf4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rh2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Rh2 the move that punished f4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "f4 was the mistake. After f4 Kxe4 Black is down 1 points of material and worse. Rh2 was better: after Rh2 Nf4 material is level and Black is equal. After Rh2 the move that punished f4 is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Be4",
+    "line": [
+      "Be4",
+      "Nxc3",
+      "Bxb7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bc2",
+      "line": [
+        "Bc2",
+        "Nxc3",
+        "Qxc3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bc2",
+          "Nxc3",
+          "Qxc3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bc2 the same idea Nxc3 no longer works: after Bc2 Nxc3 Qxc3 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Be4 was the mistake. After Be4 Nxc3 Bxb7 material is level and White is worse. Bc2 was better: after Bc2 Nxc3 Qxc3 material is level and White is equal. After Bc2 the same idea Nxc3 no longer works: after Bc2 Nxc3 Qxc3 material is level and White is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

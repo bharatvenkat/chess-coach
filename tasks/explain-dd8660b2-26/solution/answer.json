@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Bxf7",
+    "line": [
+      "Bxf7",
+      "Nxb5"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nxd4",
+      "line": [
+        "Nxd4",
+        "Bxd4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nxd4"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nxd4 the move that punished Bxf7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Bxf7 was the mistake. After Bxf7 Nxb5 White is down 2 points of material and losing. Nxd4 was better: after Nxd4 Bxd4 material is level and White is equal. After Nxd4 the move that punished Bxf7 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

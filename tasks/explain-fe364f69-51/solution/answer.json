@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Ne7",
+    "line": [
+      "Ne7",
+      "Rxd8"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Nd4",
+      "line": [
+        "Nd4",
+        "c3",
+        "Ne2+",
+        "Kf1",
+        "Nxc3",
+        "Rxd8"
+      ],
+      "outcome": {
+        "material": -2,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nd4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Nd4 the move that punished Ne7 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Ne7 was the mistake. After Ne7 Rxd8 Black is down 3 points of material and worse. Nd4 was better: after Nd4 c3 Ne2+ Kf1 Nxc3 Rxd8 Black is down 2 points of material and worse. After Nd4 the move that punished Ne7 is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

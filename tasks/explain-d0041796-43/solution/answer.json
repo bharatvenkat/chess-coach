@@ -1,0 +1,42 @@
+{
+  "played": {
+    "move": "Rfe8",
+    "line": [
+      "Rfe8",
+      "Qf1"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxa1+",
+      "line": [
+        "Qxa1+",
+        "Kh2"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "hangingPiece"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qxa1+ wins on the spot: after Qxa1+ Kh2 Black is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rfe8 was the mistake. After Rfe8 Qf1 material is level and Black is better. Qxa1+ was better: after Qxa1+ Kh2 Black is up 5 points of material and winning. Qxa1+ wins on the spot: after Qxa1+ Kh2 Black is up 5 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

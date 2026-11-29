@@ -1,0 +1,26 @@
+{
+  "id": "f733c294-9c2a-11f1-9e5c-2e6ccd01000f:16",
+  "start_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "history": [
+    "c2c4",
+    "g8f6",
+    "b1c3",
+    "e7e6",
+    "g2g3",
+    "d7d5",
+    "c4d5",
+    "f6d5",
+    "f1g2",
+    "c7c6",
+    "g1f3",
+    "f8c5",
+    "e1g1",
+    "e8g8",
+    "d2d4",
+    "c5b6"
+  ],
+  "played": "b3",
+  "shape": "blunder",
+  "mistake_type": "removed_defender",
+  "player_rating": 1672
+}

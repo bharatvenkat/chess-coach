@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qe2",
+    "line": [
+      "Qe2",
+      "hxg4"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "h4",
+      "line": [
+        "h4",
+        "Qxh4"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "h4",
+          "hxg4",
+          "hxg5"
+        ],
+        "outcome": {
+          "material": 6,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After h4 the same idea hxg4 no longer works: after h4 hxg4 hxg5 White is up 6 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Qe2 was the mistake. After Qe2 hxg4 White is down 3 points of material and worse. h4 was better: after h4 Qxh4 White is down 1 points of material and equal. After h4 the same idea hxg4 no longer works: after h4 hxg4 hxg5 White is up 6 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

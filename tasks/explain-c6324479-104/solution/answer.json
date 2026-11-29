@@ -1,0 +1,40 @@
+{
+  "played": {
+    "move": "Kh3",
+    "line": [
+      "Kh3",
+      "Rh1+",
+      "Kg3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "g4#",
+      "line": [
+        "g4#"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": "player",
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "mate",
+        "line": null,
+        "outcome": null,
+        "text": "g4# wins on the spot: after g4# White delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Kh3 was the mistake. After Kh3 Rh1+ Kg3 material is level and White is equal. g4# was better: after g4# White delivers checkmate. g4# wins on the spot: after g4# White delivers checkmate.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

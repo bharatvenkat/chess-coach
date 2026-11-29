@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qg5",
+    "line": [
+      "Qg5",
+      "f3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxd5",
+      "line": [
+        "Bxd5",
+        "Bc3"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bxd5",
+          "f3",
+          "e4"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Bxd5 the same idea f3 no longer works: after Bxd5 f3 e4 Black is up 1 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Qg5 was the mistake. After Qg5 f3 material is level and Black is worse. Bxd5 was better: after Bxd5 Bc3 Black is up 1 points of material and better. After Bxd5 the same idea f3 no longer works: after Bxd5 f3 e4 Black is up 1 points of material and better.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

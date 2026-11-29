@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qa6",
+    "line": [
+      "Qa6",
+      "Bxc6"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qc7",
+      "line": [
+        "Qc7",
+        "Qa3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qc7",
+          "Bxc6",
+          "Qxc6"
+        ],
+        "outcome": {
+          "material": 2,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qc7 the same idea Bxc6 no longer works: after Qc7 Bxc6 Qxc6 Black is up 2 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Qa6 was the mistake. After Qa6 Bxc6 Black is down 1 points of material and worse. Qc7 was better: after Qc7 Qa3 material is level and Black is better. After Qc7 the same idea Bxc6 no longer works: after Qc7 Bxc6 Qxc6 Black is up 2 points of material and winning.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

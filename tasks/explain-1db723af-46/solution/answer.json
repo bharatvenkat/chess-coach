@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "h3",
+    "line": [
+      "h3",
+      "Bg3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "g3",
+      "line": [
+        "g3",
+        "Rf6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "g3",
+          "Bxg3",
+          "hxg3"
+        ],
+        "outcome": {
+          "material": 2,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After g3 the same idea Bxg3 no longer works: after g3 Bxg3 hxg3 White is up 2 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "h3 was the mistake. After h3 Bg3 material is level and White is worse. g3 was better: after g3 Rf6 material is level and White is equal. After g3 the same idea Bxg3 no longer works: after g3 Bxg3 hxg3 White is up 2 points of material and winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

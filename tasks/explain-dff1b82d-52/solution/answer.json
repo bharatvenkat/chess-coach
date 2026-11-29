@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rxg4",
+    "line": [
+      "Rxg4",
+      "Kg6"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rh7+",
+      "line": [
+        "Rh7+",
+        "Kf8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rh7+",
+          "Kg6",
+          "Rxe7"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Rh7+ the same idea Kg6 no longer works: after Rh7+ Kg6 Rxe7 White is up 3 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Rxg4 was the mistake. After Rxg4 Kg6 White is up 1 points of material and worse. Rh7+ was better: after Rh7+ Kf8 material is level and White is better. After Rh7+ the same idea Kg6 no longer works: after Rh7+ Kg6 Rxe7 White is up 3 points of material and winning.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

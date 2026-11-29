@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Bf8",
+    "line": [
+      "Bf8",
+      "Rxf8"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bb6",
+      "line": [
+        "Bb6",
+        "Rc2+"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bb6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Bb6 the move that punished Bf8 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Bf8 was the mistake. After Bf8 Rxf8 White is down 3 points of material and better. Bb6 was better: after Bb6 Rc2+ material is level and White is winning. After Bb6 the move that punished Bf8 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

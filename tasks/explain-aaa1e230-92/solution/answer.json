@@ -1,0 +1,47 @@
+{
+  "played": {
+    "move": "Rg4",
+    "line": [
+      "Rg4",
+      "Rxg4",
+      "hxg4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rb4",
+      "line": [
+        "Rb4",
+        "Bc3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rb4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rb4 the move that punished Rg4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Rg4 was the mistake. After Rg4 Rxg4 hxg4 material is level and White is worse. Rb4 was better: after Rb4 Bc3 material is level and White is equal. After Rb4 the move that punished Rg4 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

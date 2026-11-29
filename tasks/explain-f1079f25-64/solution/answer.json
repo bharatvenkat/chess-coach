@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Bxc4",
+    "line": [
+      "Bxc4",
+      "Rxc4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bf5",
+      "line": [
+        "Bf5",
+        "Re8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bf5"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Bf5 the move that punished Bxc4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Bxc4 was the mistake. After Bxc4 Rxc4 material is level and White is equal. Bf5 was better: after Bf5 Re8 material is level and White is better. After Bf5 the move that punished Bxc4 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Nxc4",
+    "line": [
+      "Nxc4",
+      "Bxc4"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rg8",
+      "line": [
+        "Rg8",
+        "Kg1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rg8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rg8 the move that punished Nxc4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Nxc4 was the mistake. After Nxc4 Bxc4 Black is down 2 points of material and losing. Rg8 was better: after Rg8 Kg1 material is level and Black is equal. After Rg8 the move that punished Nxc4 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rac1",
+    "line": [
+      "Rac1",
+      "Rxg4"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Bd1",
+      "line": [
+        "Bd1",
+        "Nc5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bd1"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bd1 the move that punished Rac1 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rac1 was the mistake. After Rac1 Rxg4 White is down 3 points of material and losing. Bd1 was better: after Bd1 Nc5 material is level and White is equal. After Bd1 the move that punished Rac1 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

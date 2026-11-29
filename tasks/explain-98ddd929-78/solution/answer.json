@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "axb5",
+    "line": [
+      "axb5",
+      "Bb6"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rd7",
+      "line": [
+        "Rd7",
+        "bxa4"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rd7",
+          "Bb6+",
+          "Kg2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rd7 the same idea Bb6+ no longer works: after Rd7 Bb6+ Kg2 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "axb5 was the mistake. After axb5 Bb6 White is up 1 points of material and losing. Rd7 was better: after Rd7 bxa4 White is down 1 points of material and equal. After Rd7 the same idea Bb6+ no longer works: after Rd7 Bb6+ Kg2 material is level and White is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

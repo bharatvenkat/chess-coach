@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Nxc6",
+    "line": [
+      "Nxc6",
+      "Qxd3",
+      "Nxe7+"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rxc6",
+      "line": [
+        "Rxc6",
+        "e5"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rxc6"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rxc6 the move that punished Nxc6 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Nxc6 was the mistake. After Nxc6 Qxd3 Nxe7+ White is down 3 points of material and losing. Rxc6 was better: after Rxc6 e5 White is up 3 points of material and equal. After Rxc6 the move that punished Nxc6 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

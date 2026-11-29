@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Nxa3",
+    "line": [
+      "Nxa3",
+      "Bxf1",
+      "Kxf1"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nc7",
+      "line": [
+        "Nc7",
+        "Bxf1",
+        "Nxa8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nc7",
+          "Bxf1",
+          "Nxa8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Nc7 the same idea Bxf1 no longer works: after Nc7 Bxf1 Nxa8 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Nxa3 was the mistake. After Nxa3 Bxf1 Kxf1 White is down 1 points of material and worse. Nc7 was better: after Nc7 Bxf1 Nxa8 material is level and White is equal. After Nc7 the same idea Bxf1 no longer works: after Nc7 Bxf1 Nxa8 material is level and White is equal.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

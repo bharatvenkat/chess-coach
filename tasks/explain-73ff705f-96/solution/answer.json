@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Ra7",
+    "line": [
+      "Ra7",
+      "Nb5+",
+      "Kc4",
+      "Nxa7"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "b4",
+      "line": [
+        "b4",
+        "Kc6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "b4",
+          "Nb5+",
+          "Kc4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After b4 the same idea Nb5+ no longer works: after b4 Nb5+ Kc4 material is level and White is winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Ra7 was the mistake. After Ra7 Nb5+ Kc4 Nxa7 White is down 5 points of material and losing. b4 was better: after b4 Kc6 material is level and White is better. After b4 the same idea Nb5+ no longer works: after b4 Nb5+ Kc4 material is level and White is winning.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

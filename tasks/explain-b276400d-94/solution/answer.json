@@ -1,0 +1,42 @@
+{
+  "played": {
+    "move": "Kg2",
+    "line": [
+      "Kg2",
+      "Ra2+"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxa1",
+      "line": [
+        "Bxa1",
+        "e5"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "hangingPiece"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Bxa1 wins on the spot: after Bxa1 e5 White is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Kg2 was the mistake. After Kg2 Ra2+ material is level and White is equal. Bxa1 was better: after Bxa1 e5 White is up 5 points of material and winning. Bxa1 wins on the spot: after Bxa1 e5 White is up 5 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

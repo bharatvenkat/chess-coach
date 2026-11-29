@@ -1,0 +1,28 @@
+{
+  "id": "0106d7b7-1da9-11f1-9488-a7a5d001000f:18",
+  "start_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "history": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "g7g6",
+    "b1c3",
+    "g8f6",
+    "g1f3",
+    "f8g7",
+    "c1g5",
+    "c7c6",
+    "e2e3",
+    "e8g8",
+    "f1d3",
+    "b8d7",
+    "e1g1",
+    "d8b6",
+    "b2b3",
+    "b6a5"
+  ],
+  "played": "Re1",
+  "shape": "blunder",
+  "mistake_type": "missed_threat",
+  "player_rating": 1628
+}

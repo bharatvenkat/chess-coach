@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Bc4",
+    "line": [
+      "Bc4",
+      "Qxg2"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "a3",
+      "line": [
+        "a3",
+        "Be7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "a3",
+          "Qxg2",
+          "Bxg2"
+        ],
+        "outcome": {
+          "material": 8,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After a3 the same idea Qxg2 no longer works: after a3 Qxg2 Bxg2 White is up 8 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Bc4 was the mistake. After Bc4 Qxg2 White is down 1 points of material and worse. a3 was better: after a3 Be7 material is level and White is equal. After a3 the same idea Qxg2 no longer works: after a3 Qxg2 Bxg2 White is up 8 points of material and winning.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}

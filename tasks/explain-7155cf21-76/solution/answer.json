@@ -1,0 +1,43 @@
+{
+  "played": {
+    "move": "Ra8",
+    "line": [
+      "Ra8",
+      "Rg6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nf7+",
+      "line": [
+        "Nf7+",
+        "Kg7",
+        "Nxg5"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [
+        "pin"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nf7+ wins on the spot: after Nf7+ Kg7 Nxg5 White is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Ra8 was the mistake. After Ra8 Rg6 material is level and White is equal. Nf7+ was better: after Nf7+ Kg7 Nxg5 White is up 5 points of material and winning. Nf7+ wins on the spot: after Nf7+ Kg7 Nxg5 White is up 5 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

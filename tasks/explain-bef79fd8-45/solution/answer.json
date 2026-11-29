@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Qxd4",
+    "line": [
+      "Qxd4",
+      "Qxe6"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qc8",
+      "line": [
+        "Qc8",
+        "Qa4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qc8",
+          "Qxe6",
+          "Qxe6"
+        ],
+        "outcome": {
+          "material": 6,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qc8 the same idea Qxe6 no longer works: after Qc8 Qxe6 Qxe6 Black is up 6 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Qxd4 was the mistake. After Qxd4 Qxe6 Black is down 2 points of material and worse. Qc8 was better: after Qc8 Qa4 material is level and Black is better. After Qc8 the same idea Qxe6 no longer works: after Qc8 Qxe6 Qxe6 Black is up 6 points of material and winning.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

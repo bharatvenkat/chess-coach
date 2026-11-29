@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Nh6+",
+    "line": [
+      "Nh6+",
+      "Kg7"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Ng3",
+      "line": [
+        "Ng3",
+        "Rc6"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ng3",
+          "Kg7",
+          "Rxd5"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Ng3 the same idea Kg7 no longer works: after Ng3 Kg7 Rxd5 White is up 1 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Nh6+ was the mistake. After Nh6+ Kg7 material is level and White is worse. Ng3 was better: after Ng3 Rc6 material is level and White is worse. After Ng3 the same idea Kg7 no longer works: after Ng3 Kg7 Rxd5 White is up 1 points of material and equal.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

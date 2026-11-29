@@ -1,0 +1,45 @@
+{
+  "played": {
+    "move": "Kd8",
+    "line": [
+      "Kd8",
+      "Nf3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxg5",
+      "line": [
+        "Nxg5",
+        "Qe2",
+        "Qb6+",
+        "Kh2",
+        "Qf6",
+        "a4",
+        "Bxa4"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Nxg5 wins on the spot: after Nxg5 Qe2 Qb6+ Kh2 Qf6 a4 Bxa4 Black is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Kd8 was the mistake. After Kd8 Nf3 material is level and Black is equal. Nxg5 was better: after Nxg5 Qe2 Qb6+ Kh2 Qf6 a4 Bxa4 Black is up 2 points of material and better. Nxg5 wins on the spot: after Nxg5 Qe2 Qb6+ Kh2 Qf6 a4 Bxa4 Black is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

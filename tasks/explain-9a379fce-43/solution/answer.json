@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Bf6",
+    "line": [
+      "Bf6",
+      "Nc4",
+      "dxc4",
+      "Bxb8"
+    ],
+    "outcome": {
+      "material": -2,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "discoveredAttack"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rb2",
+      "line": [
+        "Rb2",
+        "Bf1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rb2",
+          "Nc4",
+          "dxc4"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Rb2 the same idea Nc4 no longer works: after Rb2 Nc4 dxc4 Black is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Bf6 was the mistake. After Bf6 Nc4 dxc4 Bxb8 Black is down 2 points of material and worse. Rb2 was better: after Rb2 Bf1 material is level and Black is better. After Rb2 the same idea Nc4 no longer works: after Rb2 Nc4 dxc4 Black is up 3 points of material and better.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

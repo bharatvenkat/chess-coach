@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Rd8",
+    "line": [
+      "Rd8",
+      "Rc8"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rf8",
+      "line": [
+        "Rf8",
+        "Rc7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rf8",
+          "Rc8",
+          "Rd6"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Rf8 the same idea Rc8 no longer works: after Rf8 Rc8 Rd6 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Rd8 was the mistake. After Rd8 Rc8 material is level and Black is losing. Rf8 was better: after Rf8 Rc7 material is level and Black is equal. After Rf8 the same idea Rc8 no longer works: after Rf8 Rc8 Rd6 material is level and Black is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

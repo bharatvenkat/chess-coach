@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "Rc8",
+    "line": [
+      "Rc8",
+      "Qxh5",
+      "R2xc3"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qb8",
+      "line": [
+        "Qb8",
+        "g3"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qb8",
+          "Qxh5",
+          "Rc1+",
+          "Nd1",
+          "Rxd1#"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": "player",
+          "assessment": "winning"
+        },
+        "text": "After Qb8 the same idea Qxh5 no longer works: after Qb8 Qxh5 Rc1+ Nd1 Rxd1# Black delivers checkmate."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "walked_into_tactic",
+  "explanation": "Rc8 was the mistake. After Rc8 Qxh5 R2xc3 material is level and Black is equal. Qb8 was better: after Qb8 g3 material is level and Black is better. After Qb8 the same idea Qxh5 no longer works: after Qb8 Qxh5 Rc1+ Nd1 Rxd1# Black delivers checkmate.",
+  "takeaway": "After picking a move, look for the opponent's checks, captures and threats in the new position."
+}

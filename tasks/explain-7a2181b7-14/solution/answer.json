@@ -1,0 +1,51 @@
+{
+  "played": {
+    "move": "b3",
+    "line": [
+      "b3",
+      "cxd4"
+    ],
+    "outcome": {
+      "material": -1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Na4",
+      "line": [
+        "Na4",
+        "Qd8"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Na4",
+          "cxd4",
+          "Nxb6",
+          "dxe3",
+          "Bxe3",
+          "axb6"
+        ],
+        "outcome": {
+          "material": 5,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Na4 the same idea cxd4 no longer works: after Na4 cxd4 Nxb6 dxe3 Bxe3 axb6 White is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "b3 was the mistake. After b3 cxd4 White is down 1 points of material and worse. Na4 was better: after Na4 Qd8 material is level and White is equal. After Na4 the same idea cxd4 no longer works: after Na4 cxd4 Nxb6 dxe3 Bxe3 axb6 White is up 5 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

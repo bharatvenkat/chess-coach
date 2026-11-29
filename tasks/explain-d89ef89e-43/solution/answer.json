@@ -1,0 +1,40 @@
+{
+  "played": {
+    "move": "Rfe8",
+    "line": [
+      "Rfe8",
+      "Qc4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qxe5",
+      "line": [
+        "Qxe5",
+        "Rc1"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qxe5 wins on the spot: after Qxe5 Rc1 Black is up 5 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Rfe8 was the mistake. After Rfe8 Qc4 material is level and Black is equal. Qxe5 was better: after Qxe5 Rc1 Black is up 5 points of material and winning. Qxe5 wins on the spot: after Qxe5 Rc1 Black is up 5 points of material and winning.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

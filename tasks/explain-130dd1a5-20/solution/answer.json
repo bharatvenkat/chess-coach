@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "O-O",
+    "line": [
+      "O-O",
+      "Bxb5"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxd7+",
+      "line": [
+        "Bxd7+",
+        "Qxd7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bxd7+"
+        ],
+        "outcome": {
+          "material": 3,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bxd7+ the move that punished O-O is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "O-O was the mistake. After O-O Bxb5 White is down 3 points of material and worse. Bxd7+ was better: after Bxd7+ Qxd7 material is level and White is equal. After Bxd7+ the move that punished O-O is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

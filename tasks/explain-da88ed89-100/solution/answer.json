@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "Be5",
+    "line": [
+      "Be5",
+      "Rxe5"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Be3",
+      "line": [
+        "Be3",
+        "h5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Be3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Be3 the move that punished Be5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Be5 was the mistake. After Be5 Rxe5 White is down 3 points of material and worse. Be3 was better: after Be3 h5 material is level and White is equal. After Be3 the move that punished Be5 is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

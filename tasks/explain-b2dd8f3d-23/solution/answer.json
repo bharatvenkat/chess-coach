@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Nxc5",
+    "line": [
+      "Nxc5",
+      "Nxe7+",
+      "Qxe7"
+    ],
+    "outcome": {
+      "material": 3,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nxf4",
+      "line": [
+        "Nxf4",
+        "exf4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nxf4",
+          "Nxe7+",
+          "Qxe7",
+          "exf4"
+        ],
+        "outcome": {
+          "material": 2,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Nxf4 the same idea Nxe7+ no longer works: after Nxf4 Nxe7+ Qxe7 exf4 Black is up 2 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "Nxc5 was the mistake. After Nxc5 Nxe7+ Qxe7 Black is up 3 points of material and worse. Nxf4 was better: after Nxf4 exf4 material is level and Black is equal. After Nxf4 the same idea Nxe7+ no longer works: after Nxf4 Nxe7+ Qxe7 exf4 Black is up 2 points of material and winning.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "47c2d5d6-8c96-11f1-91da-1f3fb001000f:16",
+  "start_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "history": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "c7c6",
+    "c1f4",
+    "g8f6",
+    "e2e3",
+    "c8f5",
+    "c4d5",
+    "c6d5",
+    "b1c3",
+    "e7e6",
+    "d1a4",
+    "d8d7",
+    "c3b5",
+    "b8a6"
+  ],
+  "played": "Qa5",
+  "shape": "blunder",
+  "mistake_type": "walked_into_tactic",
+  "player_rating": 1689
+}

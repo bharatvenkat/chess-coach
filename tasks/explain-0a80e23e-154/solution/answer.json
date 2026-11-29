@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "Rd3+",
+    "line": [
+      "Rd3+",
+      "Qxd3"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rf3",
+      "line": [
+        "Rf3",
+        "Qb5+"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rf3"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Rf3 the move that punished Rd3+ is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "hung_piece",
+  "explanation": "Rd3+ was the mistake. After Rd3+ Qxd3 White is down 5 points of material and losing. Rf3 was better: after Rf3 Qb5+ material is level and White is worse. After Rf3 the move that punished Rd3+ is no longer playable.",
+  "takeaway": "Before letting go of a piece, check that the square it lands on is safe."
+}

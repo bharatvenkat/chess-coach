@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "b4",
+    "line": [
+      "b4",
+      "e4"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "bxa4",
+      "line": [
+        "bxa4",
+        "Kf7"
+      ],
+      "outcome": {
+        "material": 1,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "bxa4",
+          "e4",
+          "Kf2"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After bxa4 the same idea e4 no longer works: after bxa4 e4 Kf2 White is up 1 points of material and equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "b4 was the mistake. After b4 e4 material is level and White is losing. bxa4 was better: after bxa4 Kf7 White is up 1 points of material and worse. After bxa4 the same idea e4 no longer works: after bxa4 e4 Kf2 White is up 1 points of material and equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

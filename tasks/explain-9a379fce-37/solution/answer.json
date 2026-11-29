@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "bxa4",
+    "line": [
+      "bxa4",
+      "Bc7"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "c4",
+      "line": [
+        "c4",
+        "Ne5"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "c4",
+          "Bc7",
+          "Rxa4"
+        ],
+        "outcome": {
+          "material": 1,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After c4 the same idea Bc7 no longer works: after c4 Bc7 Rxa4 Black is up 1 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "bxa4 was the mistake. After bxa4 Bc7 Black is up 1 points of material and worse. c4 was better: after c4 Ne5 material is level and Black is equal. After c4 the same idea Bc7 no longer works: after c4 Bc7 Rxa4 Black is up 1 points of material and better.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

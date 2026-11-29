@@ -1,0 +1,46 @@
+{
+  "played": {
+    "move": "bxa4",
+    "line": [
+      "bxa4",
+      "Rb7"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Nc8",
+      "line": [
+        "Nc8",
+        "axb5"
+      ],
+      "outcome": {
+        "material": -1,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Nc8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "better"
+        },
+        "text": "After Nc8 the move that punished bxa4 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "miscalculated_capture",
+  "explanation": "bxa4 was the mistake. After bxa4 Rb7 Black is up 1 points of material and worse. Nc8 was better: after Nc8 axb5 Black is down 1 points of material and better. After Nc8 the move that punished bxa4 is no longer playable.",
+  "takeaway": "Before starting an exchange, count attackers and defenders to the end of the sequence."
+}

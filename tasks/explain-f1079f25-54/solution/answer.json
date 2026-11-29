@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Raxe3",
+    "line": [
+      "Raxe3",
+      "Bxd5"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rg3+",
+      "line": [
+        "Rg3+",
+        "Kf5",
+        "Bd3+",
+        "Ne4",
+        "Rxe3",
+        "Bxd5",
+        "Ra5",
+        "Kf6",
+        "Rxd5"
+      ],
+      "outcome": {
+        "material": 3,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "pin"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Rg3+ wins on the spot: after Rg3+ Kf5 Bd3+ Ne4 Rxe3 Bxd5 Ra5 Kf6 Rxd5 White is up 3 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Raxe3 was the mistake. After Raxe3 Bxd5 material is level and White is better. Rg3+ was better: after Rg3+ Kf5 Bd3+ Ne4 Rxe3 Bxd5 Ra5 Kf6 Rxd5 White is up 3 points of material and better. Rg3+ wins on the spot: after Rg3+ Kf5 Bd3+ Ne4 Rxe3 Bxd5 Ra5 Kf6 Rxd5 White is up 3 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

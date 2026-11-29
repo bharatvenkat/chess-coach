@@ -1,0 +1,50 @@
+{
+  "played": {
+    "move": "Bd5",
+    "line": [
+      "Bd5",
+      "Rf8"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "better"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Rxf7",
+      "line": [
+        "Rxf7",
+        "Rxf7",
+        "Rxf7",
+        "Qxf7",
+        "Bd5",
+        "Rf8",
+        "Bxf7+",
+        "Rxf7"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "attraction",
+        "pin",
+        "sacrifice"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Rxf7 wins on the spot: after Rxf7 Rxf7 Rxf7 Qxf7 Bd5 Rf8 Bxf7+ Rxf7 White is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "Bd5 was the mistake. After Bd5 Rf8 material is level and White is better. Rxf7 was better: after Rxf7 Rxf7 Rxf7 Qxf7 Bd5 Rf8 Bxf7+ Rxf7 White is up 2 points of material and better. Rxf7 wins on the spot: after Rxf7 Rxf7 Rxf7 Qxf7 Bd5 Rf8 Bxf7+ Rxf7 White is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

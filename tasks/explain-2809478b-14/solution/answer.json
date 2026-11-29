@@ -1,0 +1,52 @@
+{
+  "played": {
+    "move": "Be3",
+    "line": [
+      "Be3",
+      "Bb4+",
+      "Bd2",
+      "Qxd4"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "deflection"
+    ]
+  },
+  "better": [
+    {
+      "move": "e3",
+      "line": [
+        "e3",
+        "Bd7"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "e3",
+          "Bb4+",
+          "Bd2"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After e3 the same idea Bb4+ no longer works: after e3 Bb4+ Bd2 material is level and White is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Be3 was the mistake. After Be3 Bb4+ Bd2 Qxd4 White is down 3 points of material and losing. e3 was better: after e3 Bd7 material is level and White is equal. After e3 the same idea Bb4+ no longer works: after e3 Bb4+ Bd2 material is level and White is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

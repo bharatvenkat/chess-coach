@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "dxe4",
+    "line": [
+      "dxe4",
+      "Qxg6+",
+      "Kf3",
+      "Qxh5+"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": [
+      "deflection"
+    ]
+  },
+  "better": [
+    {
+      "move": "Kf3",
+      "line": [
+        "Kf3",
+        "Qxg6",
+        "Qxg6"
+      ],
+      "outcome": {
+        "material": 8,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Kf3",
+          "Qxg6",
+          "Qxg6"
+        ],
+        "outcome": {
+          "material": 8,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Kf3 the same idea Qxg6 no longer works: after Kf3 Qxg6 Qxg6 Black is up 8 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "dxe4 was the mistake. After dxe4 Qxg6+ Kf3 Qxh5+ Black is down 3 points of material and equal. Kf3 was better: after Kf3 Qxg6 Qxg6 Black is up 8 points of material and winning. After Kf3 the same idea Qxg6 no longer works: after Kf3 Qxg6 Qxg6 Black is up 8 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

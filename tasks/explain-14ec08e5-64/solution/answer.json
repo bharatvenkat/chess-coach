@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "Ra5",
+    "line": [
+      "Ra5",
+      "Nxd3"
+    ],
+    "outcome": {
+      "material": -5,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rdd4",
+      "line": [
+        "Rdd4",
+        "Nxa4",
+        "Rxa4"
+      ],
+      "outcome": {
+        "material": -2,
+        "mate": null,
+        "assessment": "worse"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rdd4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "worse"
+        },
+        "text": "After Rdd4 the move that punished Ra5 is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Ra5 was the mistake. After Ra5 Nxd3 White is down 5 points of material and losing. Rdd4 was better: after Rdd4 Nxa4 Rxa4 White is down 2 points of material and worse. After Rdd4 the move that punished Ra5 is no longer playable.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

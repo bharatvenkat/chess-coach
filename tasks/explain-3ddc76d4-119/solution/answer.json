@@ -1,0 +1,48 @@
+{
+  "played": {
+    "move": "f3",
+    "line": [
+      "f3",
+      "g6"
+    ],
+    "outcome": {
+      "material": 0,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bd6",
+      "line": [
+        "Bd6",
+        "Bg4+"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Bd6",
+          "g6",
+          "Bf8"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "equal"
+        },
+        "text": "After Bd6 the same idea g6 no longer works: after Bd6 g6 Bf8 material is level and Black is equal."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "f3 was the mistake. After f3 g6 material is level and Black is losing. Bd6 was better: after Bd6 Bg4+ material is level and Black is equal. After Bd6 the same idea g6 no longer works: after Bd6 g6 Bf8 material is level and Black is equal.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

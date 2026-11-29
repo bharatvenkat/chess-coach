@@ -1,0 +1,58 @@
+{
+  "played": {
+    "move": "b2",
+    "line": [
+      "b2",
+      "Qb8",
+      "Ra3+",
+      "f3",
+      "Rxf3+",
+      "Kxf3"
+    ],
+    "outcome": {
+      "material": -4,
+      "mate": null,
+      "assessment": "worse"
+    },
+    "themes": [
+      "pin"
+    ]
+  },
+  "better": [
+    {
+      "move": "Ra2",
+      "line": [
+        "Ra2",
+        "Kh4"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Ra2",
+          "Qb8",
+          "Qxf2+",
+          "Kg4",
+          "Qf5+",
+          "Kh4",
+          "Rxg2"
+        ],
+        "outcome": {
+          "material": 4,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Ra2 the same idea Qb8 no longer works: after Ra2 Qb8 Qxf2+ Kg4 Qf5+ Kh4 Rxg2 Black is up 4 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "b2 was the mistake. After b2 Qb8 Ra3+ f3 Rxf3+ Kxf3 Black is down 4 points of material and worse. Ra2 was better: after Ra2 Kh4 material is level and Black is winning. After Ra2 the same idea Qb8 no longer works: after Ra2 Qb8 Qxf2+ Kg4 Qf5+ Kh4 Rxg2 Black is up 4 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

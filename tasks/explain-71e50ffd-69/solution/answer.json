@@ -1,0 +1,49 @@
+{
+  "played": {
+    "move": "exf5",
+    "line": [
+      "exf5",
+      "Nd5+"
+    ],
+    "outcome": {
+      "material": 1,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Bxb4",
+      "line": [
+        "Bxb4",
+        "Ne2",
+        "Nf3+",
+        "Kf2",
+        "Be1+",
+        "Kf1",
+        "Bxg3",
+        "Nxg3",
+        "exf5"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [
+        "deflection"
+      ],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Bxb4 wins on the spot: after Bxb4 Ne2 Nf3+ Kf2 Be1+ Kf1 Bxg3 Nxg3 exf5 Black is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "exf5 was the mistake. After exf5 Nd5+ Black is up 1 points of material and equal. Bxb4 was better: after Bxb4 Ne2 Nf3+ Kf2 Be1+ Kf1 Bxg3 Nxg3 exf5 Black is up 2 points of material and better. Bxb4 wins on the spot: after Bxb4 Ne2 Nf3+ Kf2 Be1+ Kf1 Bxg3 Nxg3 exf5 Black is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

@@ -1,0 +1,42 @@
+{
+  "played": {
+    "move": "d5",
+    "line": [
+      "d5",
+      "Rxf4",
+      "gxf4"
+    ],
+    "outcome": {
+      "material": 2,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": []
+  },
+  "better": [
+    {
+      "move": "Qc1",
+      "line": [
+        "Qc1",
+        "Rxf4",
+        "exf4"
+      ],
+      "outcome": {
+        "material": 2,
+        "mate": null,
+        "assessment": "better"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "wins_material",
+        "line": null,
+        "outcome": null,
+        "text": "Qc1 wins on the spot: after Qc1 Rxf4 exf4 White is up 2 points of material and better."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_win",
+  "explanation": "d5 was the mistake. After d5 Rxf4 gxf4 White is up 2 points of material and equal. Qc1 was better: after Qc1 Rxf4 exf4 White is up 2 points of material and better. Qc1 wins on the spot: after Qc1 Rxf4 exf4 White is up 2 points of material and better.",
+  "takeaway": "When the opponent's pieces are loose or the king is exposed, look for forcing moves before a quiet one."
+}

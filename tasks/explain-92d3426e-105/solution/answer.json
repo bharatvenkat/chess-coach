@@ -1,0 +1,51 @@
+{
+  "played": {
+    "move": "Qf6+",
+    "line": [
+      "Qf6+",
+      "Kxe4"
+    ],
+    "outcome": {
+      "material": -3,
+      "mate": null,
+      "assessment": "equal"
+    },
+    "themes": [
+      "hangingPiece"
+    ]
+  },
+  "better": [
+    {
+      "move": "Qf4",
+      "line": [
+        "Qf4",
+        "b5",
+        "Rd8+",
+        "Kc5",
+        "Qxc7+"
+      ],
+      "outcome": {
+        "material": 5,
+        "mate": null,
+        "assessment": "winning"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Qf4"
+        ],
+        "outcome": {
+          "material": 0,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Qf4 the move that punished Qf6+ is no longer playable."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "removed_defender",
+  "explanation": "Qf6+ was the mistake. After Qf6+ Kxe4 Black is down 3 points of material and equal. Qf4 was better: after Qf4 b5 Rd8+ Kc5 Qxc7+ Black is up 5 points of material and winning. After Qf4 the move that punished Qf6+ is no longer playable.",
+  "takeaway": "Before moving a piece, check what it is guarding."
+}
