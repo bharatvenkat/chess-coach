@@ -249,6 +249,11 @@ def main() -> None:
             if i % 25 == 0 or i == len(todo):
                 print(f"{i}/{len(todo)} games, {n_moments} moments, {n_skipped} skipped", file=sys.stderr)
 
+    # Workers finish in any order. Sort so the output is the same every run.
+    for path, key in ((games_path, lambda r: r["uuid"]), (moments_path, lambda r: (r["game"], r["ply"]))):
+        rows = sorted(map(json.loads, path.open()), key=key)
+        path.write_text("".join(json.dumps(row) + "\n" for row in rows))
+
 
 if __name__ == "__main__":
     main()
