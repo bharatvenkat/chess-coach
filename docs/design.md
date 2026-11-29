@@ -125,6 +125,41 @@ between 0 and 1, give partial credit, warm-start with supervised
 fine-tuning, and move up the difficulty knobs as a curriculum. Knobs: the
 analysis level, position complexity, and how many fields are required.
 
+## Scoring (as implemented in `coach/checker.py`)
+
+Gates, any of which scores 0: the answer is not valid JSON in the schema;
+any line anywhere contains an illegal move; `played.move` is not the move
+from the game; a "better" move is the played move.
+
+Then weighted components:
+
+| Component | Weight | Full credit when |
+|---|---|---|
+| `played_line` | 0.25 | The line is a valid demonstration and its outcome claims are true |
+| `better_move` | 0.15 | The move is within 0.10 win probability of the engine's best |
+| `better_line` | 0.20 | As for `played_line` |
+| `why_better` | 0.20 | The stated reason checks out (`other` earns 0) |
+| `themes` | 0.10 | F1 against the tagger run on the answer's own line |
+| `mistake_type` | 0.05 | Matches the rule-based label |
+| `prose_grounded` | 0.05 | Every move mentioned in prose appears in a line or the game |
+
+A line is a valid demonstration when the defender's moves each give up at
+most 0.10 win probability, the defender never steps into a forced mate
+that was not already there, and the line reaches within 0.10 of what the
+engine says is achievable. An invalid demonstration scores 0 for that
+line. A valid one scores 0.5, plus up to 0.5 for its claims: material,
+mate, assessment (bands with a 0.05 margin) and ending quiet.
+
+Optional claims (a second better move, other candidates) earn nothing and
+cost 0.10 each when false.
+
+Known simplification: "a false claim costs more than a true one earns"
+is only applied to optional claims so far. A false required claim just
+forfeits its component.
+
+The verifier runs the engine at 200,000 nodes per position, sees only the
+FEN (never move history), and caches by FEN.
+
 ## Answer schema
 
 Defined in code in `coach/schema.py`; `coach.schema.json_schema()` exports

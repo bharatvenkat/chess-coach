@@ -1,0 +1,53 @@
+{
+  "played": {
+    "move": "Ng4",
+    "line": [
+      "Ng4",
+      "Qxc6+",
+      "Kd8",
+      "Qxa8+"
+    ],
+    "outcome": {
+      "material": -6,
+      "mate": null,
+      "assessment": "losing"
+    },
+    "themes": [
+      "fork"
+    ]
+  },
+  "better": [
+    {
+      "move": "Rc8",
+      "line": [
+        "Rc8",
+        "Qh1"
+      ],
+      "outcome": {
+        "material": 0,
+        "mate": null,
+        "assessment": "equal"
+      },
+      "themes": [],
+      "why_better": {
+        "kind": "refutation_fails",
+        "line": [
+          "Rc8",
+          "Qxc6+",
+          "Rxc6",
+          "f3"
+        ],
+        "outcome": {
+          "material": 8,
+          "mate": null,
+          "assessment": "winning"
+        },
+        "text": "After Rc8 the same idea Qxc6+ no longer works: after Rc8 Qxc6+ Rxc6 f3 Black is up 8 points of material and winning."
+      }
+    }
+  ],
+  "other_candidates": [],
+  "mistake_type": "missed_threat",
+  "explanation": "Ng4 was the mistake. After Ng4 Qxc6+ Kd8 Qxa8+ Black is down 6 points of material and losing. Rc8 was better: after Rc8 Qh1 material is level and Black is equal. After Rc8 the same idea Qxc6+ no longer works: after Rc8 Qxc6+ Rxc6 f3 Black is up 8 points of material and winning.",
+  "takeaway": "Before choosing a move, ask what the opponent's last move threatens and deal with it first."
+}

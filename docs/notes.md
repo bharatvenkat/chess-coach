@@ -26,6 +26,16 @@
 
 ## Sandbox quirk (Claude Code cloud container only)
 
-Containers here can't reach PyPI through the egress proxy. For local runs,
-`python:3.12-slim` is shadowed by a locally built image with pytest
-preinstalled. The task Dockerfiles in this repo are unchanged and portable.
+Containers here cannot reach the network through the egress proxy. For
+local runs, `python:3.12-slim` is shadowed by a locally built image with
+the task images' dependencies preinstalled (python-chess, pydantic,
+Stockfish 17.1, the Lichess tagger). The task Dockerfiles install the same
+things themselves and skip what is already present, so they are unchanged
+and portable.
+
+## Known limits
+
+- The task images download the x86-64 AVX2 build of Stockfish. On an ARM
+  machine (Apple Silicon) set `STOCKFISH_ARCH` or build for linux/amd64.
+- Tasks are generated at analysis level L3 only. L0-L2 are not built yet.
+- The mistake-type rules have not been checked against hand labels yet.

@@ -8,28 +8,33 @@ Every chess fact in an answer is checked by a program (legality, lines,
 outcomes, themes). Only clarity and teaching quality go to an LLM judge, and
 only at evaluation time.
 
-Status: mining pipeline works; first task not built yet. See [docs/design.md](docs/design.md).
+Status: the first task is built and validated (oracle 1.0, do-nothing 0).
+No model has been run on it yet. See [docs/design.md](docs/design.md).
 
 ## Layout
 
 ```
-coach/                   Python package: data pipeline, tagger, checker (shared by everything)
+coach/                   Python package shared by everything
+  engine.py              pinned, deterministic Stockfish access
+  mine.py                games -> mistake moments
+  schema.py              the answer format
+  lines.py               lenient move parsing, line replay
+  checker.py             verifies and scores an answer
+  oracle.py              builds a full-credit answer from engine output
+  themes.py              tactical themes via Lichess's tagger
+  mistakes.py            mistake types via rules
+  tool.py                the agent's `analyze` command
+  verify.py              verifier entry point
 generator/               mined moments -> Harbor task folders
-tasks/<name>/            one Harbor task per directory
-  task.toml              config: timeouts, network, verifier mode, artifacts
-  instruction.md         what the agent is told
-  environment/Dockerfile the agent's container
-  solution/solve.sh      oracle solution (must score 1.0)
-  tests/                 verifier: Dockerfile, test.sh, tests (writes /logs/verifier/reward.txt)
-evals/                   frontier-model runs, judge calibration
-rl/                      warm start + GRPO training
-scripts/validate_task.sh lint + oracle==1 + nop==0 check
+tasks/explain-*/         one Harbor task per moment (generated)
+data/mined/              mined games and moments
+tests/                   unit tests and the checker's hack suite
+evals/                   frontier-model runs, judge calibration (not built yet)
+rl/                      warm start + GRPO training (not built yet)
+scripts/                 installers and validate_task.sh
 docs/design.md           design decisions
 docs/notes.md            Harbor facts, task-quality checklist
 ```
-
-`tasks/hello-file` is a placeholder that only proves the Harbor pipeline
-works. It goes away when the first real chess task lands.
 
 ## Setup
 
@@ -74,17 +79,38 @@ points of win probability, tagged tactical or other). About 25 minutes for
 The mined output is committed (it has no usernames, only moves, ratings,
 clocks and game links). The raw download is gitignored.
 
+## Build a task
+
+```bash
+uv run python -m generator.build --id 55cb6591-eb75-11f1-9f97-59e84101000f:31
+```
+
+The id is `GAME_UUID:PLY` from `data/mined/moments.jsonl`. The generator
+computes the hidden labels, builds the oracle answer, and writes the task
+folder only if the oracle scores 1.0 against the verifier. Each task
+folder is self-contained: it carries its own copy of the checker and of
+the `analyze` tool.
+
 ## Validate a task
 
 ```bash
-scripts/validate_task.sh tasks/hello-file
+scripts/validate_task.sh tasks/explain-55cb6591-31
 ```
+
+Lint, then the oracle must score 1 and the do-nothing agent 0.
 
 ## Run a real model on a task
 
 ```bash
-harbor run -p tasks/hello-file -a terminus-2 -m anthropic/claude-sonnet-5-5 -k 5
+harbor run -p tasks/explain-55cb6591-31 -a terminus-2 -m anthropic/claude-sonnet-5-5 -k 5
 ```
 
 `-k` is attempts per task. Use several to estimate the pass rate.
-Results go to `jobs/`. Browse them with `harbor view jobs`.
+Results go to `jobs/`. Browse them with `harbor view jobs`. Each trial's
+`verifier/report.json` has the score breakdown.
+
+## Tests
+
+```bash
+uv run pytest
+```
