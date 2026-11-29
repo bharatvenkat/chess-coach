@@ -1,7 +1,8 @@
 import chess
 
 from coach.engine import Engine, Line
-from coach.mine import analyse_game, classify, follow, material
+from coach.material import follow, material
+from coach.mine import analyse_game, classify
 
 
 def _moves(sans):

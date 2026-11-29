@@ -27,6 +27,11 @@ Assessment = Literal[taxonomy.ASSESSMENTS]  # type: ignore[valid-type]
 Line = list[str]
 
 
+def _bare(san: str) -> str:
+    """A move without check marks or annotations, for comparing two spellings."""
+    return san.strip().rstrip("+#!?")
+
+
 class _Strict(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
@@ -62,7 +67,7 @@ class MoveAnalysis(_Strict):
 
     @model_validator(mode="after")
     def _line_starts_with_move(self):
-        if self.line[0] != self.move:
+        if _bare(self.line[0]) != _bare(self.move):
             raise ValueError(f"line must start with the move itself ({self.move!r})")
         return self
 

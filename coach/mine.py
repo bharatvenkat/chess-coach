@@ -21,7 +21,8 @@ from pathlib import Path
 import chess
 import chess.pgn
 
-from coach.engine import Engine, Line, win_prob
+from coach.engine import Engine, Line
+from coach.material import MATERIAL_SWING, follow, material
 
 FAST_NODES = 40_000  # first pass over every position
 DEEP_NODES = 400_000  # confirmation pass on candidates
@@ -30,35 +31,8 @@ MIN_DROP = 0.20  # win probability lost by the move
 MIN_WP_BEFORE = 0.30  # skip positions that were already lost
 PASS1_SLACK = 0.05  # first pass is noisy; let borderline candidates through
 HORIZON = 10  # plies of engine line used to measure material
-MAX_EXTENSION = 6  # extra plies allowed to finish a capture sequence
-MATERIAL_SWING = 2  # pawns; smaller swings are not called tactical
 MIN_PLIES = 20
 LINE_PLIES = 12  # length of engine lines stored with a moment
-
-PIECE_VALUE = {chess.PAWN: 1, chess.KNIGHT: 3, chess.BISHOP: 3, chess.ROOK: 5, chess.QUEEN: 9}
-
-
-def material(board: chess.Board, color: chess.Color) -> int:
-    """Material balance in pawns from `color`'s point of view."""
-    total = 0
-    for piece_type, value in PIECE_VALUE.items():
-        total += value * len(board.pieces(piece_type, color))
-        total -= value * len(board.pieces(piece_type, not color))
-    return total
-
-
-def follow(board: chess.Board, moves, horizon: int) -> chess.Board:
-    """Play `moves` for `horizon` plies, then keep going while the line is
-    still capturing, so material is not counted mid-exchange."""
-    end = board.copy()
-    for i, move in enumerate(moves):
-        if i >= horizon + MAX_EXTENSION:
-            break
-        if i >= horizon and not end.is_capture(move):
-            break
-        end.push(move)
-    return end
-
 
 def san_line(board: chess.Board, moves, limit: int = LINE_PLIES) -> list[str]:
     out, b = [], board.copy()

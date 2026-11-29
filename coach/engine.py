@@ -67,6 +67,9 @@ class Engine:
         if board.is_game_over():
             cp = -MATE_CP if board.is_checkmate() else 0
             return [Line(cp=cp, mate=0 if board.is_checkmate() else None, pv=())]
+        # The engine sees only the position, never the moves that led to it,
+        # so a result depends on the FEN alone and can be cached by it.
+        board = chess.Board(board.fen())
         # A fresh `game` object makes python-chess send ucinewgame, which
         # clears the hash table. Without it, results depend on what was
         # searched before.
