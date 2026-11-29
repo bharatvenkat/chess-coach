@@ -6,6 +6,7 @@ __pycache__/
 checkpoints/
 wandb/
 
-# Local data and tools (games contain other players' usernames)
-data/
+# Raw downloads contain other players' usernames; mined output does not.
+data/*
+!data/mined/
 .tools/

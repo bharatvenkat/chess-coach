@@ -71,7 +71,8 @@ This writes `data/mined/games.jsonl` (every game with a quick eval of every
 position) and `data/mined/moments.jsonl` (every move that lost at least 20
 points of win probability, tagged tactical or other). About 25 minutes for
 600 rapid games on 4 cores. The run can be interrupted and resumed.
-`data/` is gitignored.
+The mined output is committed (it has no usernames, only moves, ratings,
+clocks and game links). The raw download is gitignored.
 
 ## Validate a task
 
