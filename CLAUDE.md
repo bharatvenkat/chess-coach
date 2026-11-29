@@ -54,7 +54,7 @@ Next:
 1. Run a frontier model on the first task and read its answers against
    the verifier breakdown (first red-team pass). The owner has a Claude
    Code subscription token from `claude setup-token`, stored in the
-   environment variable `HARBOR_CLAUDE_CODE_OATH_TOKEN` (spelled exactly so, "OATH"). Pass it to Harbor's
+   environment variable `HARBOR_CLAUDE_OAUTH_TOKEN`. Pass it to Harbor's
    `claude-code` agent as `CLAUDE_CODE_OAUTH_TOKEN` with
    `CLAUDE_FORCE_OAUTH=1`. Never print the token. The task is
    `no-network`, so the agent phase needs an allowlist for the API host.
