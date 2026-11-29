@@ -45,7 +45,7 @@ scripts/validate_task.sh tasks/explain-55cb6591-31
 
 ## Status (update this section as work lands)
 
-Done: mining (570 rapid games, 1,235 moments, 825 tactical), answer
+Done: mining (570 rapid games, 1,232 moments, 823 tactical), answer
 schema, checker with a hack suite, oracle, generator, first task
 `tasks/explain-55cb6591-31` (oracle 1.0, do-nothing 0 through Harbor).
 
