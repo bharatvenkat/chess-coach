@@ -8,6 +8,7 @@ Writes data/rl/<level>.jsonl, one row per task:
   split    "train" or "eval", by game, never by position (docs/design.md)
   prompt   the user message
   task     the hidden reference (tests/task.json), for the reward only
+  reference  the oracle answer (solution/answer.json), for the SFT warm start only
 """
 
 from __future__ import annotations
@@ -39,6 +40,7 @@ def _row(task_dir: str) -> dict:
         "split": split_of(moment_id),
         "prompt": l0_prompt(d, pool.engine),
         "task": hidden,
+        "reference": json.dumps(json.loads((d / "solution" / "answer.json").read_text()), indent=2),
     }
 
 

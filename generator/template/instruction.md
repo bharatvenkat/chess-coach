@@ -25,19 +25,19 @@ Write a JSON file to `/app/answer.json` with exactly this structure:
 {{
   "played": {{
     "move": "<the mistake>",
-    "line": ["<the mistake>", "<opponent's reply>", "..."],
+    "line": ["<the mistake>", "<opponent's reply>", "<next move>"],
     "outcome": {{"material": -3, "mate": null, "assessment": "losing"}},
     "themes": ["fork"]
   }},
   "better": [
     {{
       "move": "<a better move>",
-      "line": ["<the better move>", "<opponent's reply>", "..."],
+      "line": ["<the better move>", "<opponent's reply>", "<next move>"],
       "outcome": {{"material": 0, "mate": null, "assessment": "equal"}},
       "themes": [],
       "why_better": {{
         "kind": "refutation_fails",
-        "line": ["<the better move>", "<the same reply that punished the mistake>", "..."],
+        "line": ["<the better move>", "<the same reply that punished the mistake>", "<next move>"],
         "outcome": {{"material": 3, "mate": null, "assessment": "winning"}},
         "text": "One or two sentences on why the punishing idea does not work here."
       }}
@@ -55,6 +55,7 @@ Everything is from {side}'s point of view, since {side} made the mistake.
 ### Lines
 
 - Every line starts from the position before the mistake, and its first move is the move being discussed.
+- A line is a list of moves in SAN, one move per entry, both sides alternating, with no move numbers (`"Nxe5"`, not `"12. Nxe5"` or `"12...Nxe5"`). It can be as long as it needs to be, up to the limit below.
 - A line is evidence only if the side it argues against plays well. In `played.line`, {side}'s moves after the mistake must be good defensive moves. In `better[].line` and `why_better.line`, the opponent's moves must be good moves. The exception is the opponent's punishing move in `why_better.line`, which is the move being tested.
 - `played.line` must show the opponent getting as much out of the mistake as the engine says is possible. `better[].line` must show {side} holding what the engine says the better move is worth.
 - End each line at a quiet position, after any exchange of pieces has finished. At most 12 moves per line, counting both sides' moves (a line longer than 12 makes the whole answer invalid).

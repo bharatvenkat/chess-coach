@@ -1,0 +1,50 @@
+# Run 2: SFT warm start on the oracle answers, then GRPO.
+# Changes from run 1: the template no longer shows "..." as a move; a warm
+# start so most samples are valid from step 1 (run 1: 3.4% valid, ~1 group
+# in 4 with any reward variance); vLLM generation (run 1: ~270 s/step);
+# shorter answers (run 1 never exceeded ~600 tokens); watchdog + reward
+# timeouts (run 1 hung at step 7 for two hours).
+name: run2-l0-qwen3-1.7b-sft-grpo
+model: Qwen/Qwen3-1.7B
+data: data/rl/L0.jsonl
+
+# Warm start: 2 x 8 = 16 examples per step; 40 steps = one pass over the
+# 646 training prompts. Loss on the answer tokens only.
+sft_steps: 40
+sft_batch_size: 2
+sft_gradient_accumulation_steps: 8
+sft_learning_rate: 1.0e-4
+sft_warmup_steps: 2
+sft_max_length: 4096
+
+# GRPO: 4 prompts x 8 samples = 32 completions per step.
+max_steps: 100
+num_generations: 8
+per_device_train_batch_size: 4
+gradient_accumulation_steps: 8
+max_completion_length: 1024
+temperature: 1.0
+beta: 0.0
+learning_rate: 1.0e-5
+lr_scheduler_type: constant_with_warmup
+warmup_steps: 5
+save_steps: 50
+seed: 0
+
+# LoRA on all linear layers (shared by SFT and GRPO).
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.05
+
+# Generation and reward.
+use_vllm: true
+vllm_gpu_memory_utilization: 0.3
+gradient_checkpointing: true
+reward_workers: 14  # ml.g5.4xlarge has 16 vCPUs; leave 2 for the trainer
+reward_timeout_seconds: 600
+watchdog_minutes: 20
+
+# Held-out evaluation: base, after SFT, after GRPO (greedy). null = whole split.
+eval_n: null
+eval_max_new_tokens: 1024
+eval_batch_size: 16

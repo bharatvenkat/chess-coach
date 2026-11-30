@@ -8,3 +8,7 @@ trl==1.19.0
 peft==0.22.0
 accelerate==1.16.0
 datasets==5.2.0
+# vLLM for GRPO generation. It pins torch 2.14 and replaces the image's torch.
+vllm==0.34.0
+# Stack dumps of stuck processes (used by rl/watchdog.py).
+py-spy==0.4.4

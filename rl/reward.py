@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import os
 import re
+from concurrent.futures import wait
 from dataclasses import dataclass
 
 from coach.checker import Checker, Task
@@ -52,15 +53,53 @@ def _score_one(args: tuple[str, str]) -> Score:
     return Score(total=report.total, valid=report.gate is None, gate=report.gate, components=dict(report.components))
 
 
-class Scorer:
-    """A pool of checker processes. Use as a context manager."""
+TIMEOUT = Score(total=0.0, valid=False, gate="timeout: scoring did not finish", components={})
 
-    def __init__(self, workers: int | None = None):
+
+class Scorer:
+    """A pool of checker processes. Use as a context manager.
+
+    A batch that does not finish within `batch_timeout` seconds does not
+    block training: unfinished answers score 0, their inputs are appended
+    to `stuck_log` for reproduction, and the pool is replaced."""
+
+    def __init__(self, workers: int | None = None, batch_timeout: float = 600.0, stuck_log=None):
         self.workers = workers or max(1, (os.cpu_count() or 2) - 2)
+        self.batch_timeout = batch_timeout
+        self.stuck_log = stuck_log
         self._pool = pool.engine_pool(self.workers, extra=_init)
 
     def score(self, tasks: list[str], replies: list[str]) -> list[Score]:
-        return list(self._pool.map(_score_one, zip(tasks, replies)))
+        futures = [self._pool.submit(_score_one, (t, r)) for t, r in zip(tasks, replies)]
+        done, pending = wait(futures, timeout=self.batch_timeout)
+        results, failed = [], []
+        for f, t, r in zip(futures, tasks, replies):
+            if f in pending:
+                results.append(TIMEOUT)
+                failed.append((t, r))
+                continue
+            try:
+                results.append(f.result())
+            except Exception as exc:  # a dead worker (BrokenProcessPool) or a checker crash
+                results.append(Score(total=0.0, valid=False, gate=f"scoring error: {type(exc).__name__}", components={}))
+                failed.append((t, r))
+        if failed:
+            self._log_stuck(failed)
+            self._restart()
+        return results
+
+    def _log_stuck(self, items) -> None:
+        print(f"[reward] {len(items)} answers timed out (>{self.batch_timeout:.0f}s) or failed scoring; restarting the pool", flush=True)
+        if self.stuck_log is not None:
+            with open(self.stuck_log, "a") as f:
+                for task, reply in items:
+                    f.write(json.dumps({"task": task, "reply": reply}) + "\n")
+
+    def _restart(self) -> None:
+        for proc in list(getattr(self._pool, "_processes", {}).values()):
+            proc.kill()
+        self._pool.shutdown(wait=False, cancel_futures=True)
+        self._pool = pool.engine_pool(self.workers, extra=_init)
 
     def close(self) -> None:
         self._pool.shutdown()

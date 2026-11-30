@@ -40,6 +40,30 @@ def _score(line, board: chess.Board, player: chess.Color) -> str:
     return f"{win:.0%} win probability for {chess.COLOR_NAMES[player]} ({pawns:+.1f} pawns)"
 
 
+def analysis_text(engine: Engine, start: chess.Board, moves: list[str], n_lines: int = 3) -> str:
+    """What `analyze MOVE ...` prints, for `moves` played from `start`.
+    Shared with the RL prompts, so both see the engine the same way."""
+    player = start.turn
+    positions = replay(start, moves)
+    board = positions[-1] if positions else start
+    out = [
+        f"Position after: {' '.join(moves) or '(no moves: the position before the mistake)'}",
+        f"FEN: {board.fen()}",
+    ]
+    if board.is_game_over():
+        out.append(f"Game over: {board.result()} ({'checkmate' if board.is_checkmate() else 'draw'})")
+        return "\n".join(out)
+    out.append(f"{chess.COLOR_NAMES[board.turn].capitalize()} to move.")
+    lines = engine.analyse(board, TOOL_NODES, multipv=n_lines)
+    lines[0] = engine.extend(board, lines[0], SHOWN_PLIES, TOOL_NODES // 4)
+    out.append(f"Evaluation: {_score(lines[0], board, player)}")
+    out.append(f"Best moves for {chess.COLOR_NAMES[board.turn]}:")
+    for rank, line in enumerate(lines, 1):
+        out.append(f"  {rank}. {board.variation_san(line.pv[:SHOWN_PLIES])}")
+        out.append(f"     {_score(line, board, player)}")
+    return "\n".join(out)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="analyze", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("moves", nargs="*", metavar="MOVE")
@@ -48,27 +72,11 @@ def main() -> None:
 
     task = json.loads(Path(os.environ.get("COACH_TASK", "/app/task.json")).read_text())
     start = chess.Board(task["fen"])
-    player = start.turn
-    try:
-        positions = replay(start, args.moves)
-    except LineError as exc:
-        sys.exit(f"cannot play that line from the task position: {exc}")
-    board = positions[-1] if positions else start
-
-    print(f"Position after: {' '.join(args.moves) or '(no moves: the position before the mistake)'}")
-    print(f"FEN: {board.fen()}")
-    if board.is_game_over():
-        print(f"Game over: {board.result()} ({'checkmate' if board.is_checkmate() else 'draw'})")
-        return
-    print(f"{chess.COLOR_NAMES[board.turn].capitalize()} to move.")
     with Engine() as engine:
-        lines = engine.analyse(board, TOOL_NODES, multipv=args.lines)
-        lines[0] = engine.extend(board, lines[0], SHOWN_PLIES, TOOL_NODES // 4)
-    print(f"Evaluation: {_score(lines[0], board, player)}")
-    print(f"Best moves for {chess.COLOR_NAMES[board.turn]}:")
-    for rank, line in enumerate(lines, 1):
-        print(f"  {rank}. {board.variation_san(line.pv[:SHOWN_PLIES])}")
-        print(f"     {_score(line, board, player)}")
+        try:
+            print(analysis_text(engine, start, args.moves, args.lines))
+        except LineError as exc:
+            sys.exit(f"cannot play that line from the task position: {exc}")
 
 
 if __name__ == "__main__":

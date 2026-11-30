@@ -18,6 +18,7 @@ from pathlib import Path
 import torch
 
 from rl.reward import Scorer, summarize
+from rl.watchdog import NULL
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -45,7 +46,7 @@ def chat_text(tokenizer, prompt: str) -> str:
 
 
 @torch.no_grad()
-def generate(model, tokenizer, prompts: list[str], max_new_tokens: int, batch_size: int) -> list[str]:
+def generate(model, tokenizer, prompts: list[str], max_new_tokens: int, batch_size: int, watchdog=NULL) -> list[str]:
     """Greedy replies, in order."""
     was_training = model.training
     model.eval()
@@ -63,15 +64,18 @@ def generate(model, tokenizer, prompts: list[str], max_new_tokens: int, batch_si
         )
         replies += tokenizer.batch_decode(out[:, enc["input_ids"].shape[1] :], skip_special_tokens=True)
         print(f"  generated {min(i + batch_size, len(prompts))}/{len(prompts)}", flush=True)
+        watchdog.beat("eval generation")
     if was_training:
         model.train()
     return replies
 
 
-def evaluate(model, tokenizer, rows: list[dict], scorer: Scorer, max_new_tokens: int, batch_size: int, out: Path | None, tag: str) -> dict:
+def evaluate(model, tokenizer, rows: list[dict], scorer: Scorer, max_new_tokens: int, batch_size: int, out: Path | None, tag: str, watchdog=NULL) -> dict:
     t0 = time.time()
-    replies = generate(model, tokenizer, [r["prompt"] for r in rows], max_new_tokens, batch_size)
+    replies = generate(model, tokenizer, [r["prompt"] for r in rows], max_new_tokens, batch_size, watchdog)
+    watchdog.beat("eval scoring")
     scores = scorer.score([r["task"] for r in rows], replies)
+    watchdog.beat("eval scored")
     metrics = summarize(scores) | {"seconds": round(time.time() - t0, 1)}
     if out is not None:
         out.mkdir(parents=True, exist_ok=True)
