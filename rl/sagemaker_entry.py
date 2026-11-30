@@ -22,6 +22,10 @@ def main() -> None:
     args, _ = parser.parse_known_args()
 
     os.chdir(CODE)
+    # The image's flash-attn is built for its own torch (2.10); vLLM's pin
+    # replaces torch with 2.14, so the binary no longer loads, and vLLM
+    # imports it when it is present. Without it vLLM uses its own kernels.
+    subprocess.run([sys.executable, "-m", "pip", "uninstall", "-y", "flash-attn", "flash_attn"], check=False)
     for script in ("scripts/install_stockfish.sh", "scripts/install_tagger.sh"):
         subprocess.run(["bash", script], check=True)
     env = os.environ | {
