@@ -140,8 +140,35 @@ Next:
    (bootstrap.sh, then `cp -L ~/.local/bin/claude`), then add
    `--mounts '[{"type":"bind","source":"<repo>/.tools/claude-code/claude","target":"/root/.local/bin/claude","read_only":true}]'`.
    Harbor then skips the install, and no setup hosts are needed.
-4. Baselines table, then RL as SageMaker training jobs on `ml.g5.4xlarge`
-   (see `rl/README.md`).
+4. RL pipeline built 2026-11-29 (`rl/`, see `rl/README.md`): L0 prompts
+   (`data/rl/L0.jsonl`, 646 train / 117 eval, split by game), reward =
+   `Checker.verify`, GRPO + LoRA with TRL 1.19 on Qwen3-1.7B, one
+   SageMaker job per run (eval before, train, eval after). Run 1 submitted
+   2026-11-29: `run1-l0-qwen3-1-7b-20261129-183330`, ml.g5.4xlarge, 8 h cap.
+   Run 1 result (stopped after 6 steps, ~2.75 h billed, ~$5.60; the
+   smoke job added ~$2): base Qwen3-1.7B at L0, greedy, 117 eval tasks:
+   valid 4/117 (3.4%), score on valid 0.43. Failures: 77 illegal moves
+   (invents lines instead of copying the engine's), 21 copied the
+   template's "..." placeholder into a line, 15 wrong structure. GRPO
+   steps took ~270 s (HF generation; 150 steps would be ~11 h); only ~1
+   group in 4 had any reward variance. The job then hung at step 7 with
+   GPU and CPU idle for 2 h (cause unknown; not the earlier fork hang).
+   Outputs: s3://sagemaker-us-east-1-<acct>/chess-coach/runs/<job>/,
+   local copy in runs/run1-sagemaker/ (gitignored).
+   Next (run 2): remove "..." from the template's example lines; SFT warm
+   start on oracle answers (train split) before GRPO; vLLM for
+   generation; a watchdog with stack dumps and per-batch reward timeouts
+   so a hang fails fast instead of billing; max_completion_length 1024.
+   Gotchas found on the way:
+   - Stockfish worker pools must close their engines (python-chess runs a
+     non-daemon thread) and must be spawned, not forked, once CUDA is up;
+     the first cloud smoke job hung at exit for an hour. See `rl/pool.py`.
+   - SageMaker job names allow only letters, digits and hyphens.
+   - The AWS account allows one ml.g5.4xlarge training job at a time.
+   - vLLM 0.34 pins torch 2.14 / transformers <5.23; run 1 uses plain HF
+     generation on the stock PyTorch 2.10 image instead.
+   - The Mac is too slow for full-length generation with the 1.7B model
+     (an hour for 4 answers); use it only for smoke tests.
 
 Not yet decided or done: an API key from the Claude Console for judge
 calibration and warm-start data; ARM support for the task images.

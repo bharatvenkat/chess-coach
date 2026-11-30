@@ -10,3 +10,5 @@ wandb/
 data/*
 !data/mined/
 .tools/
+!data/rl/
+runs/

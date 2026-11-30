@@ -1,0 +1,35 @@
+# Run 1: first end-to-end GRPO run, to see the whole pipeline work.
+# L0 prompts, no warm start, no task filtering. Expect format to move first.
+name: run1-l0-qwen3-1.7b
+model: Qwen/Qwen3-1.7B
+data: data/rl/L0.jsonl
+
+# GRPO: 4 prompts x 8 samples = 32 completions per step (4 sequences per forward pass).
+max_steps: 150
+num_generations: 8
+per_device_train_batch_size: 4
+gradient_accumulation_steps: 8
+max_completion_length: 1536
+temperature: 1.0
+beta: 0.0
+learning_rate: 2.0e-5
+lr_scheduler_type: constant_with_warmup
+warmup_steps: 5
+save_steps: 50
+seed: 0
+
+# LoRA on all linear layers.
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.05
+
+# Generation and reward.
+use_vllm: false  # run 1: plain HF generation on the stock image; vLLM needs torch 2.14
+vllm_gpu_memory_utilization: 0.35
+gradient_checkpointing: true
+reward_workers: 14  # ml.g5.4xlarge has 16 vCPUs; leave 2 for the trainer
+
+# Held-out evaluation before and after (greedy). null = the whole eval split.
+eval_n: null
+eval_max_new_tokens: 1536
+eval_batch_size: 16

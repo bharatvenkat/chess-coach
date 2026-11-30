@@ -10,6 +10,16 @@ dependencies = [
 
 [dependency-groups]
 dev = ["pytest>=8"]
+rl = [
+    "torch==2.14.0",  # vllm 0.34 pins torch 2.14.0
+    "transformers==5.22.2",  # vllm 0.34 needs <5.23
+    "trl==1.19.0",
+    "peft==0.22.0",
+    "accelerate==1.16.0",
+    "datasets==5.2.0",
+    "pyyaml>=6",
+    "boto3>=1.35",
+]
 
 [build-system]
 requires = ["hatchling"]

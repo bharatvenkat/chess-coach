@@ -1,0 +1,10 @@
+# Installed on top of the AWS PyTorch training image (torch 2.10, CUDA 13.0).
+# Same versions as the `rl` group in pyproject.toml, minus torch.
+chess==1.11.2
+pydantic==2.14.4
+pyyaml==6.0.4
+transformers==5.22.2
+trl==1.19.0
+peft==0.22.0
+accelerate==1.16.0
+datasets==5.2.0
