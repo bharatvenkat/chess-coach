@@ -10,6 +10,8 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
+import traceback
 from concurrent.futures import wait
 from dataclasses import dataclass
 
@@ -96,18 +98,25 @@ class Scorer:
                     f.write(json.dumps({"task": task, "reply": reply}) + "\n")
 
     def _restart(self) -> None:
-        for proc in list(getattr(self._pool, "_processes", {}).values()):
-            proc.kill()
-        self._pool.shutdown(wait=False, cancel_futures=True)
+        self.close()
         self._pool = pool.engine_pool(self.workers, extra=_init)
 
     def close(self) -> None:
-        self._pool.shutdown()
+        """Kill the workers rather than wait for them: they hold no state,
+        and a graceful shutdown hung on SageMaker (workers stuck at exit on
+        python-chess's engine thread). Each Stockfish exits when its
+        worker's pipe closes."""
+        for proc in list((getattr(self._pool, "_processes", None) or {}).values()):
+            proc.kill()
+        self._pool.shutdown(wait=False, cancel_futures=True)
 
     def __enter__(self) -> "Scorer":
         return self
 
-    def __exit__(self, *exc) -> None:
+    def __exit__(self, exc_type, exc, tb) -> None:
+        if exc is not None:  # print it now, in case anything below hangs
+            traceback.print_exception(exc_type, exc, tb)
+            sys.stderr.flush()
         self.close()
 
 

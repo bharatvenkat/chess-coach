@@ -27,6 +27,9 @@ def main() -> None:
     env = os.environ | {
         "PYTHONPATH": CODE,
         "PYTHONUNBUFFERED": "1",
+        "VLLM_NO_USAGE_STATS": "1",
+        "DO_NOT_TRACK": "1",
+        "HF_HUB_DISABLE_TELEMETRY": "1",
         "COACH_TAGGER_DIR": os.path.join(CODE, ".tools", "lichess-puzzler", "tagger"),
     }
     cmd = [sys.executable, "-m", "rl.train", "--config", args.config]
