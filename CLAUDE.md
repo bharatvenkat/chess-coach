@@ -159,7 +159,15 @@ Next:
    start on oracle answers (train split) before GRPO; vLLM for
    generation; a watchdog with stack dumps and per-batch reward timeouts
    so a hang fails fast instead of billing; max_completion_length 1024.
+   Run 2 code built 2026-11-30 (`rl/configs/run2.yaml`): eval base ->
+   SFT warm start (40 steps, completion-only loss on oracle answers) ->
+   eval -> GRPO 100 steps with vLLM colocate -> eval. Watchdog (20 min
+   without progress: stack dump, kill children, exit 3) and per-batch
+   reward timeouts. SFT on the Mac made no step in 20 minutes (the
+   watchdog stopped it); smoke-test on SageMaker instead.
    Gotchas found on the way:
+   - If the trainer dies, orphaned pool workers keep its stdout pipe
+     open (locally 45 minutes). The watchdog now kills its children.
    - Stockfish worker pools must close their engines (python-chess runs a
      non-daemon thread) and must be spawned, not forked, once CUDA is up;
      the first cloud smoke job hung at exit for an hour. See `rl/pool.py`.
