@@ -34,6 +34,10 @@ def main() -> None:
         "VLLM_NO_USAGE_STATS": "1",
         "DO_NOT_TRACK": "1",
         "HF_HUB_DISABLE_TELEMETRY": "1",
+        # vLLM's torch.compile failed with "Attempting to use a closed pool"
+        # (inductor's compile-worker subprocesses). One thread compiles
+        # in-process and never creates that pool.
+        "TORCHINDUCTOR_COMPILE_THREADS": "1",
         "COACH_TAGGER_DIR": os.path.join(CODE, ".tools", "lichess-puzzler", "tagger"),
     }
     cmd = [sys.executable, "-m", "rl.train", "--config", args.config]
