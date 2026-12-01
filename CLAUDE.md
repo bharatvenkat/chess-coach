@@ -165,6 +165,13 @@ Next:
    without progress: stack dump, kill children, exit 3) and per-batch
    reward timeouts. SFT on the Mac made no step in 20 minutes (the
    watchdog stopped it); smoke-test on SageMaker instead.
+   SageMaker smoke passed end to end on 2026-12-01
+   (`run2-...-smoke-20261130-192229`, 527 s) after three fixes, each
+   found by a failed smoke job: the image's flash-attn is built for
+   torch 2.10 and breaks under vLLM's torch 2.14 (uninstalled in
+   `sagemaker_entry.py`); inductor's compile-worker pool was closed
+   when vLLM compiled (`TORCHINDUCTOR_COMPILE_THREADS=1`); the scorer
+   pool hung at close (workers are now killed). Smoke jobs cost ~$3.
    Gotchas found on the way:
    - If the trainer dies, orphaned pool workers keep its stdout pipe
      open (locally 45 minutes). The watchdog now kills its children.
