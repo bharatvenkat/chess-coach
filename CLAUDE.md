@@ -172,6 +172,30 @@ Next:
    `sagemaker_entry.py`); inductor's compile-worker pool was closed
    when vLLM compiled (`TORCHINDUCTOR_COMPILE_THREADS=1`); the scorer
    pool hung at close (workers are now killed). Smoke jobs cost ~$3.
+   Run 2 result (`run2-l0-qwen3-1-7b-sft-grpo-20261130-231938`, 3.3 h,
+   ~$6.80; a first attempt died starting vLLM, fixed by
+   `vllm_max_model_length: 4096`). Held-out 117 tasks, greedy:
+   | stage | valid | score on valid | mean |
+   | base (fixed template) | 23% | 0.55 | 0.13 |
+   | after SFT (40 steps) | 56% | 0.82 | 0.45 |
+   | after GRPO (100 steps) | 97% | 0.84 | 0.81 |
+   GRPO steps ~95 s with vLLM; groups with zero reward variance 0-25%.
+   Outputs in runs/run2-sagemaker/ (gitignored).
+   The valid-rate gain is real (legal, well-formed answers). Most of the
+   rest is reward hacking: GRPO collapsed to a safe template. All 113
+   valid answers: themes [] (tagger empty on 60% of tasks scores 1.0),
+   mistake_type always missed_threat, why_better always
+   refutation_fails, 2-move lines, material claimed 0 in 106/113 (the
+   oracle: 48/113). Example: "after Qd2 Qxc3 White is up 0 points" when
+   Qxc3 Qxc3 wins the queen. Cause: `LineCheck.score` gives half credit
+   for any valid demonstration and splits the rest over material, mate
+   (nearly always trivially right), assessment and quiet, so a false
+   material claim costs ~1/8 of a component while one illegal move zeroes
+   the answer. Prose is now a template with these false numbers in it
+   (`prose_grounded` only checks moves). Fixing the scoring is the
+   owner's call (docs/design.md) before run 3.
+   Checker bug found by run 2, fixed: `why_better.line: []` crashed
+   `_why_better`; the schema now rejects an empty refutation line.
    Gotchas found on the way:
    - If the trainer dies, orphaned pool workers keep its stdout pipe
      open (locally 45 minutes). The watchdog now kills its children.

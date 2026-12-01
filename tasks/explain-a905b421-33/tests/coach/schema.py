@@ -90,7 +90,7 @@ class WhyBetter(_Strict):
 
     @model_validator(mode="after")
     def _refutation_fails_needs_evidence(self):
-        if self.kind == "refutation_fails" and (self.line is None or self.outcome is None):
+        if self.kind == "refutation_fails" and (not self.line or self.outcome is None):
             raise ValueError("kind 'refutation_fails' requires a line and an outcome")
         return self
 

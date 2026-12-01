@@ -53,6 +53,8 @@ def test_good_answer_parses():
         (lambda d: d.update(mistake_type="bad_luck"), "mistake_type"),
         (lambda d: d["played"]["outcome"].update(assessment="fine"), "assessment"),
         (lambda d: d["better"][0]["why_better"].pop("line"), "refutation_fails"),
+        # Found in RL run 2: an empty line crashed the checker instead of failing the gate.
+        (lambda d: d["better"][0]["why_better"].update(line=[]), "refutation_fails"),
         (lambda d: d["played"].update(line=["Nf6"] * 13), "line"),
     ],
 )
