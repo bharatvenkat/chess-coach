@@ -218,6 +218,9 @@ def main() -> None:
                 use_vllm=on_gpu and cfg.get("use_vllm", False),
                 vllm_mode="colocate",
                 vllm_gpu_memory_utilization=cfg.get("vllm_gpu_memory_utilization", 0.35),
+                # Qwen3's default context (40,960) does not fit vLLM's share of
+                # the GPU; prompts are <= 2,937 tokens, answers <= 1,024.
+                vllm_max_model_length=cfg.get("vllm_max_model_length", 4096),
                 gradient_checkpointing=cfg.get("gradient_checkpointing", on_gpu),
                 logging_steps=1,
                 save_steps=cfg.get("save_steps", 50),

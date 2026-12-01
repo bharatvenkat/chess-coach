@@ -39,6 +39,7 @@ lora_dropout: 0.05
 # Generation and reward.
 use_vllm: true
 vllm_gpu_memory_utilization: 0.3
+vllm_max_model_length: 4096  # longest prompt 2,937 tokens + 1,024 answer
 gradient_checkpointing: true
 reward_workers: 14  # ml.g5.4xlarge has 16 vCPUs; leave 2 for the trainer
 reward_timeout_seconds: 600
